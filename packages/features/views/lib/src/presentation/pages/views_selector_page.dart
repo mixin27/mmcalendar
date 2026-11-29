@@ -106,6 +106,15 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
               onTap: () => context.go('/views/day'),
             ),
             AppRow(
+              key: const ValueKey('views-lent'),
+              icon: Icons.brightness_3_outlined,
+              iconColor: context.tokens.sabbath,
+              title: l10n?.lentTitle ?? 'Buddhist Lent',
+              subtitle: l10n?.lentViewsSubtitle,
+              chevron: true,
+              onTap: () => context.go('${RoutePaths.views}/${RoutePaths.lent}'),
+            ),
+            AppRow(
               key: const ValueKey('views-merit'),
               icon: Icons.spa_outlined,
               iconColor: const Color(0xFFD4881C),

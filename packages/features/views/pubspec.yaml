@@ -22,6 +22,8 @@ dependencies:
     path: ../../shared/localizations
   holidays:
     path: ../holidays
+  notes:
+    path: ../notes
 
   # Myanmar Calendar Package
   myanmar_calendar_dart: ^3.0.3
@@ -45,6 +47,7 @@ dependencies:
 
   material_ui: ^1.11.1
 dev_dependencies:
+  drift: ^2.35.0
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0

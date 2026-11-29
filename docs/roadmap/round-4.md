@@ -6,8 +6,8 @@ Ideas that weren't picked are in [ideas.md](ideas.md).
 
 | # | Item | Size | Status |
 |---|---|---|---|
-| 1 | Web storage fixes | M | In progress |
-| 2 | Buddhist Lent tracker | S | To do |
+| 1 | Web storage fixes | M | Done (#99) |
+| 2 | Buddhist Lent tracker | S | In review |
 | 3 | Sunrise, sunset and moonrise | M | To do |
 | 4 | People & birthdays | M | To do |
 | 5 | Holiday calendar feed | S–M | To do |
@@ -54,6 +54,10 @@ On web, settings, events and Studio projects are all stored in the drift (SQLite
 - **Home card / day details:** "Lent day X of N", a progress bar, the next Sabbath, the Sabbaths left, and the coming key days (Dhammasakya, Thadingyut).
 - **Views › Buddhist Lent:** each Sabbath in this year's Lent, with merit-diary ticks where the user logged merit (reuses the Merit diary).
 - **Widget payload:** an optional Lent line on the Today widget.
+- **As built:**
+  - The card also shows on the Waso full moon itself ("Lent begins today", day 0). Day 1 is the next day, and the Thadingyut full moon is the last day (89 in 2023–2027).
+  - The key days are Lent's four full moons (Waso, Wagaung, Tawthalin, Thadingyut).
+  - The Lent page steps through years, and the medium and large Today widgets on Android and iOS show the Lent line.
 
 ## 3. Sunrise, sunset and moonrise (M)
 - **Location:** the user picks a city in Settings › Location, from a bundled list of Myanmar cities and townships with coordinates, plus a few abroad (Bangkok, Singapore, Kuala Lumpur, Tokyo, Seoul). No GPS and no location permission, so the privacy policy stays true.

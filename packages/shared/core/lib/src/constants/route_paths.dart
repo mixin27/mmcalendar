@@ -28,6 +28,7 @@ class RoutePaths {
   static const String notes = 'notes';
   static const String merit = 'merit';
   static const String goodDays = 'good-days';
+  static const String lent = 'lent';
   static const String holidays = 'holidays';
   static const String holidayDetail = ':id';
   static const String longWeekends = 'long-weekends';

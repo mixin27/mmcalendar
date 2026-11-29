@@ -67,7 +67,8 @@ final Map<String, Set<String>> _allowedFeatureDependencies =
       'home_widgets': <String>{'calendar', 'holidays'},
       // Settings previews the calendar grids and themes.
       'settings': <String>{'calendar', 'home_widgets', 'promo'},
-      'views': <String>{'holidays'},
+      // Views › Buddhist Lent ticks the Sabbaths kept in the Merit diary.
+      'views': <String>{'holidays', 'notes'},
     };
 
 /// Package-level dependency bans by layer.

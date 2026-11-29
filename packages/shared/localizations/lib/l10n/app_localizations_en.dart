@@ -3265,4 +3265,62 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get dismiss => 'Dismiss';
+
+  @override
+  String get lentTitle => 'Buddhist Lent';
+
+  @override
+  String get lentViewsSubtitle => 'Days, Sabbaths and full moons';
+
+  @override
+  String lentDayOf(String day, String total) {
+    return 'Day $day of $total';
+  }
+
+  @override
+  String get lentBeginsToday => 'Lent begins today';
+
+  @override
+  String get lentEndsToday => 'Lent ends today';
+
+  @override
+  String lentBeginsIn(String days) {
+    return 'Lent begins in $days days';
+  }
+
+  @override
+  String lentDaysLeft(String days) {
+    return '$days days until Lent ends';
+  }
+
+  @override
+  String get lentNextSabbath => 'Next Sabbath';
+
+  @override
+  String lentSabbathsLeft(String count) {
+    return '$count Sabbaths left';
+  }
+
+  @override
+  String get lentNextFullMoon => 'Next full moon';
+
+  @override
+  String get lentSabbaths => 'Sabbaths in Lent';
+
+  @override
+  String get lentSabbathsFooter => 'A tick means you logged precepts or meditation in the Merit diary.';
+
+  @override
+  String lentKept(String kept, String total) {
+    return '$kept of $total kept';
+  }
+
+  @override
+  String get lentFullMoons => 'Full moons';
+
+  @override
+  String get lentBegins => 'Lent begins';
+
+  @override
+  String get lentEnds => 'Lent ends';
 }

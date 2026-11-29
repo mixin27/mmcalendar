@@ -157,6 +157,10 @@ final GoRouter router = GoRouter(
                   builder: (context, state) => const GoodDaysPage(),
                 ),
                 GoRoute(
+                  path: RoutePaths.lent,
+                  builder: (context, state) => const LentPage(),
+                ),
+                GoRoute(
                   path: RoutePaths.merit,
                   builder: (context, state) => const MeritDiaryPage(),
                 ),

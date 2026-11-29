@@ -21,6 +21,20 @@ void main() {
   );
 
   group('days', () {
+    test('days in Buddhist Lent say how far through it they are', () {
+      Map<Object?, Map> days(Language language) => {
+        for (final d in build(language)['days']! as List) (d as Map)['d']: d,
+      };
+      final en = days(Language.english);
+      expect(en['2026-10-18']!['lt'], 'Lent day 81 of 89');
+      expect(en['2026-10-26']!['lt'], 'Lent ends today');
+      expect(en['2026-10-27']!.containsKey('lt'), isFalse);
+      expect(
+        days(Language.myanmar)['2026-10-18']!['lt'],
+        'ဝါတွင်း ၈၉ ရက်အနက် ၈၁ ရက်မြောက်',
+      );
+    });
+
     test('180 days from today, Sunday first', () {
       final days = build(Language.english)['days']! as List;
       expect(days, hasLength(180));

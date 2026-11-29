@@ -84,6 +84,9 @@ class WidgetPayload private constructor(json: JSONObject) {
         val good: List<String> = o.getJSONArray("good").strings()
         val avoid: List<String> = o.getJSONArray("avoid").strings()
 
+        /** "Lent day 45 of 89", only during Buddhist Lent. */
+        val lt: String? = o.optString("lt").takeIf { it.isNotEmpty() }
+
         val isSabbath get() = sab == 1
         val isSabbathEve get() = sab == 2
     }

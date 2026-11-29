@@ -81,7 +81,7 @@ class TodayWidget : CalendarWidget() {
                     Spacer(GlanceModifier.width(8.dp))
                     Column {
                         WText(day.my, 14f, w.p.ink, bold = true, maxLines = 2)
-                        WText("${w.s.myanmarYear} ${w.payload.year.n}", 11.5f, w.p.muted)
+                        WText(day.lt ?: "${w.s.myanmarYear} ${w.payload.year.n}", 11.5f, w.p.muted)
                     }
                 }
                 Spacer(GlanceModifier.defaultWeight())
@@ -109,6 +109,7 @@ class TodayWidget : CalendarWidget() {
             Column(modifier = GlanceModifier.fillMaxWidth()) {
                 WText(day.my, 15f, w.p.ink, bold = true)
                 WText("${w.s.myanmarYear} ${w.payload.year.n}", 12f, w.p.muted)
+                day.lt?.let { WText(it, 12f, w.p.sabbath) }
                 Spacer(GlanceModifier.height(4.dp))
                 TodayChips(w, day)
             }

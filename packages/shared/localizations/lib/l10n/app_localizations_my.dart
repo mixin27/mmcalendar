@@ -3198,4 +3198,62 @@ class AppLocalizationsMy extends AppLocalizations {
 
   @override
   String get dismiss => 'ပိတ်ရန်';
+
+  @override
+  String get lentTitle => 'ဝါတွင်း';
+
+  @override
+  String get lentViewsSubtitle => 'ဝါတွင်းရက်၊ ဥပုသ်နေ့နှင့် လပြည့်နေ့များ';
+
+  @override
+  String lentDayOf(String day, String total) {
+    return '$total ရက်အနက် $day ရက်မြောက်';
+  }
+
+  @override
+  String get lentBeginsToday => 'ယနေ့ ဝါဆိုနေ့ ဖြစ်ပါသည်';
+
+  @override
+  String get lentEndsToday => 'ယနေ့ ဝါကျွတ်နေ့ ဖြစ်ပါသည်';
+
+  @override
+  String lentBeginsIn(String days) {
+    return 'ဝါဆိုရန် $days ရက် လိုပါသည်';
+  }
+
+  @override
+  String lentDaysLeft(String days) {
+    return 'ဝါကျွတ်ရန် $days ရက် လိုပါသည်';
+  }
+
+  @override
+  String get lentNextSabbath => 'နောက်ဥပုသ်နေ့';
+
+  @override
+  String lentSabbathsLeft(String count) {
+    return 'ဥပုသ်နေ့ $count ရက် ကျန်ပါသည်';
+  }
+
+  @override
+  String get lentNextFullMoon => 'နောက်လပြည့်နေ့';
+
+  @override
+  String get lentSabbaths => 'ဝါတွင်း ဥပုသ်နေ့များ';
+
+  @override
+  String get lentSabbathsFooter => 'အမှန်ခြစ်ပါသောနေ့များမှာ ကုသိုလ်မှတ်တမ်းတွင် သီလ သို့မဟုတ် ဘာဝနာ မှတ်ထားသောနေ့များ ဖြစ်ပါသည်။';
+
+  @override
+  String lentKept(String kept, String total) {
+    return '$total ရက်အနက် $kept ရက် ဆောက်တည်ပြီး';
+  }
+
+  @override
+  String get lentFullMoons => 'လပြည့်နေ့များ';
+
+  @override
+  String get lentBegins => 'ဝါဆို';
+
+  @override
+  String get lentEnds => 'ဝါကျွတ်';
 }

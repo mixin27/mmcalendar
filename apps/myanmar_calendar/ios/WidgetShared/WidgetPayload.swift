@@ -51,6 +51,8 @@ struct WidgetPayload: Decodable {
         let good: [String]
         let avoid: [String]
         let info: [String]
+        /// "Lent day 45 of 89", only during Buddhist Lent.
+        let lt: String?
 
         var isSabbath: Bool { sab == 1 }
         var isSabbathEve: Bool { sab == 2 }

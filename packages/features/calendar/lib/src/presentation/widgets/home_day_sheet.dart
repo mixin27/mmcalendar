@@ -11,6 +11,7 @@ import 'astro_phrases.dart';
 import 'calendar_colors.dart';
 import 'day_cells.dart';
 import 'day_share_card.dart';
+import 'lent_group.dart';
 
 /// The pull-up sheet under the month on phones.
 ///
@@ -139,6 +140,10 @@ class _HomeDaySheetState extends State<HomeDaySheet> {
               ),
               _DayBadges(day: widget.day, options: widget.options),
               _HolidayAbout(day: widget.day, options: widget.options),
+              if (BuddhistLent.containing(_date(widget.day)) != null) ...[
+                const SizedBox(height: 14),
+                LentGroup(date: _date(widget.day)),
+              ],
               const SizedBox(height: 14),
               AppGroup(
                 label: l10n?.events ?? 'Events',

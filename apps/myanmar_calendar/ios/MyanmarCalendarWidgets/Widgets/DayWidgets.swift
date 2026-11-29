@@ -61,7 +61,7 @@ struct TodayView: View {
                             MoonView(day: day, palette: p).frame(width: 30, height: 30)
                             VStack(alignment: .leading, spacing: 0) {
                                 Text(day.my).calendarText(14, weight: .bold).lineLimit(2).minimumScaleFactor(0.8)
-                                Text("\(payload.s.myanmarYear) \(payload.year.n)").calendarText(11.5).foregroundStyle(p.muted)
+                                Text(day.lt ?? "\(payload.s.myanmarYear) \(payload.year.n)").calendarText(11.5).foregroundStyle(p.muted)
                             }
                         }
                         Spacer(minLength: 0)
@@ -83,6 +83,9 @@ struct TodayView: View {
                     }
                     Text(day.my).calendarText(15, weight: .bold)
                     Text("\(payload.s.myanmarYear) \(payload.year.n)").calendarText(12).foregroundStyle(p.muted)
+                    if let lent = day.lt {
+                        Text(lent).calendarText(12, weight: .semibold).foregroundStyle(p.sabbath)
+                    }
                     chips.padding(.top, 2)
                     Spacer(minLength: 4)
                     ForEach(Array(comingUp(payload).prefix(2).enumerated()), id: \.offset) { _, item in
