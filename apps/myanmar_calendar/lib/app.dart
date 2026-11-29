@@ -13,6 +13,8 @@ import 'package:events/events.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:material_ui/material_ui.dart';
 import 'package:holidays/holidays.dart';
+import 'package:integrations_database/integrations_database.dart'
+    show webStorageIsTemporary;
 import 'package:onboarding/onboarding.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:home_widget/home_widget.dart';
@@ -78,8 +80,11 @@ class _AppContentState extends State<_AppContent> {
   void initState() {
     super.initState();
     // Widget taps open the app at the right place (mmcalendar:// links).
-    HomeWidget.initiallyLaunchedFromHomeWidget().then(_openWidgetLink);
-    _widgetClicks = HomeWidget.widgetClicked.listen(_openWidgetLink);
+    // There are no home-screen widgets on the web, and no plugin to ask.
+    if (!kIsWeb) {
+      HomeWidget.initiallyLaunchedFromHomeWidget().then(_openWidgetLink);
+      _widgetClicks = HomeWidget.widgetClicked.listen(_openWidgetLink);
+    }
     // Shared event links (mmcalendar://add-event?e=…) opened from a chat or
     // a scanned QR code. Widget links arrive above, so only these are taken
     // here. On the web the link is the page's own address.
@@ -244,7 +249,9 @@ class _AppContentState extends State<_AppContent> {
                 ),
               ),
             );
-            return _AppStartupGuard(child: content);
+            return _AppStartupGuard(
+              child: kIsWeb ? _WebStorageWarning(child: content) : content,
+            );
           },
           routerConfig: router,
         );
@@ -462,4 +469,74 @@ TextScaler appTextScaler(
   return TextScaler.linear(
     factor < floor ? floor : factor,
   ).clamp(maxScaleFactor: narrow ? 1.3 : 1.5);
+}
+
+/// Web only: a strip above the app while the browser keeps nothing (see
+/// [webStorageIsTemporary]), so people don't lose work without warning.
+class _WebStorageWarning extends StatefulWidget {
+  const _WebStorageWarning({required this.child});
+
+  final Widget child;
+
+  @override
+  State<_WebStorageWarning> createState() => _WebStorageWarningState();
+}
+
+class _WebStorageWarningState extends State<_WebStorageWarning> {
+  var _dismissed = false;
+
+  @override
+  Widget build(BuildContext context) {
+    return ValueListenableBuilder<bool>(
+      valueListenable: webStorageIsTemporary,
+      child: widget.child,
+      builder: (context, temporary, child) {
+        if (!temporary || _dismissed) return child!;
+        final l10n = AppLocalizations.of(context);
+        final colors = Theme.of(context).colorScheme;
+        return Column(
+          children: [
+            Material(
+              color: colors.errorContainer,
+              child: SafeArea(
+                bottom: false,
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 8, 4, 8),
+                  child: Row(
+                    children: [
+                      Icon(
+                        Icons.warning_amber_rounded,
+                        color: colors.onErrorContainer,
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Text(
+                          l10n?.webStorageTemporary ??
+                              "This browser isn't keeping your data.",
+                          style: TextStyle(color: colors.onErrorContainer),
+                        ),
+                      ),
+                      IconButton(
+                        tooltip: l10n?.dismiss ?? 'Dismiss',
+                        color: colors.onErrorContainer,
+                        icon: const Icon(Icons.close_rounded),
+                        onPressed: () => setState(() => _dismissed = true),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+            Expanded(
+              child: MediaQuery.removePadding(
+                context: context,
+                removeTop: true,
+                child: child!,
+              ),
+            ),
+          ],
+        );
+      },
+    );
+  }
 }

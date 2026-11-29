@@ -4256,5 +4256,13 @@
   "watchSwipeHint": "Swipe for other days",
   "@watchSwipeHint": {
     "description": "Watch app: hint under the day that swiping sideways changes the day."
+  },
+  "webStorageTemporary": "This browser isn't keeping your data: anything you add is lost when you close this tab. Back up in Settings › Privacy & Data, or use another browser.",
+  "@webStorageTemporary": {
+    "description": "Web only: banner when the browser gives the app no lasting storage (private window, blocked site data)."
+  },
+  "dismiss": "Dismiss",
+  "@dismiss": {
+    "description": "Button that hides a banner."
   }
 }

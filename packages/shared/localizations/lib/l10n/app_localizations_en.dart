@@ -3259,4 +3259,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get watchSwipeHint => 'Swipe for other days';
+
+  @override
+  String get webStorageTemporary => 'This browser isn\'t keeping your data: anything you add is lost when you close this tab. Back up in Settings › Privacy & Data, or use another browser.';
+
+  @override
+  String get dismiss => 'Dismiss';
 }

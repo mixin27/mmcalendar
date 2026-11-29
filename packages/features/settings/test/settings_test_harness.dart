@@ -41,11 +41,19 @@ class RecordingSettingsRepository implements SettingsRepository {
   Future<Either<Failure, AppSettingsEntity>> getSettings() async =>
       Right(settings);
 
+  /// The next this many display-preference saves fail, as a browser that
+  /// blocks storage would.
+  int failingSaves = 0;
+
   @override
   Future<Either<Failure, void>> updateDisplayPreference(
     String key,
     bool value,
   ) async {
+    if (failingSaves > 0) {
+      failingSaves--;
+      return const Left(CacheFailure('storage blocked'));
+    }
     preferences[key] = value;
     return _ok;
   }

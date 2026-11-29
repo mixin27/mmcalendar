@@ -20,14 +20,29 @@ final class SettingsLoading extends SettingsState {
 final class SettingsLoaded extends SettingsState {
   final AppSettingsEntity settings;
 
-  const SettingsLoaded(this.settings);
+  /// Why the last change couldn't be saved; [settings] still hold the values
+  /// that were saved. The settings stay loaded, so the next change is tried
+  /// again instead of being ignored.
+  final String? saveError;
+
+  /// Counts failed saves, so the same error twice is still a new state.
+  final int failedSaves;
+
+  const SettingsLoaded(this.settings, {this.saveError, this.failedSaves = 0});
 
   SettingsLoaded copyWith({AppSettingsEntity? settings}) {
     return SettingsLoaded(settings ?? this.settings);
   }
 
+  /// The same settings, with [message] for the change that wasn't saved.
+  SettingsLoaded failedToSave(String message) => SettingsLoaded(
+    settings,
+    saveError: message,
+    failedSaves: failedSaves + 1,
+  );
+
   @override
-  List<Object?> get props => [settings];
+  List<Object?> get props => [settings, saveError, failedSaves];
 }
 
 final class SettingsError extends SettingsState {

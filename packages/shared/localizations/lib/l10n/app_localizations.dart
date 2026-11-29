@@ -5777,6 +5777,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Swipe for other days'**
   String get watchSwipeHint;
+
+  /// Web only: banner when the browser gives the app no lasting storage (private window, blocked site data).
+  ///
+  /// In en, this message translates to:
+  /// **'This browser isn\'t keeping your data: anything you add is lost when you close this tab. Back up in Settings › Privacy & Data, or use another browser.'**
+  String get webStorageTemporary;
+
+  /// Button that hides a banner.
+  ///
+  /// In en, this message translates to:
+  /// **'Dismiss'**
+  String get dismiss;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

@@ -19,12 +19,26 @@ class _IndexedDbAssetBytes implements StudioAssetBytes {
   static const _storeName = 'bytes';
   Future<web.IDBDatabase>? _database;
 
+  /// Opens the database once. A failed open is forgotten, so the next read
+  /// or write tries again instead of failing until the page reloads.
   Future<web.IDBDatabase> _open() => _database ??= () {
     final request = web.window.indexedDB.open(_databaseName, 1);
     request.onupgradeneeded = (web.Event _) {
       (request.result! as web.IDBDatabase).createObjectStore(_storeName);
     }.toJS;
-    return _result(request).then((value) => value! as web.IDBDatabase);
+    final opened = _result(request);
+    // Another tab holds an older version open; without this the open waits
+    // until that tab closes.
+    request.onblocked = (web.Event _) {
+      _database = null;
+    }.toJS;
+    return opened.then((value) => value! as web.IDBDatabase).catchError((
+      Object error,
+      StackTrace stack,
+    ) {
+      _database = null;
+      Error.throwWithStackTrace(error, stack);
+    });
   }();
 
   Future<web.IDBObjectStore> _store(String mode) async => (await _open())

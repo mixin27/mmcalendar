@@ -94,7 +94,8 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     final result = await updateTheme.updateMode(event.themeMode);
 
     result.fold(
-      (failure) => emit(SettingsError(_mapFailureToMessage(failure))),
+      (failure) =>
+          emit(currentState.failedToSave(_mapFailureToMessage(failure))),
       (_) {
         // Log to Analytics
         analyticsService.logThemeChange(
@@ -120,7 +121,8 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     final result = await updateTheme.updatePreset(event.presetId);
 
     result.fold(
-      (failure) => emit(SettingsError(_mapFailureToMessage(failure))),
+      (failure) =>
+          emit(currentState.failedToSave(_mapFailureToMessage(failure))),
       (_) {
         // Log to Analytics
         analyticsService.logSettingsChange(
@@ -147,7 +149,8 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     final result = await updateLanguage.updateAppLanguage(event.languageCode);
 
     result.fold(
-      (failure) => emit(SettingsError(_mapFailureToMessage(failure))),
+      (failure) =>
+          emit(currentState.failedToSave(_mapFailureToMessage(failure))),
       (_) {
         // Log to Analytics
         analyticsService.logLanguageChange(
@@ -176,7 +179,8 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
 
     final result = await updateAppIcon(event.appIconId);
     result.fold(
-      (failure) => emit(SettingsError(_mapFailureToMessage(failure))),
+      (failure) =>
+          emit(currentState.failedToSave(_mapFailureToMessage(failure))),
       (_) {
         analyticsService.logSettingsChange(
           settingName: 'app_icon',
@@ -203,7 +207,7 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
 
     await result.fold(
       (failure) async {
-        emit(SettingsError(_mapFailureToMessage(failure)));
+        emit(currentState.failedToSave(_mapFailureToMessage(failure)));
       },
       (_) async {
         // Log to Analytics
@@ -245,7 +249,8 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     final result = await updateCalendarConfig(event.config);
 
     result.fold(
-      (failure) => emit(SettingsError(_mapFailureToMessage(failure))),
+      (failure) =>
+          emit(currentState.failedToSave(_mapFailureToMessage(failure))),
       (_) {
         _applyCalendarConfiguration(
           config: event.config,
@@ -271,7 +276,8 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     final result = await updateDisplayPreferences(event.key, event.value);
 
     await result.fold(
-      (failure) async => emit(SettingsError(_mapFailureToMessage(failure))),
+      (failure) async =>
+          emit(currentState.failedToSave(_mapFailureToMessage(failure))),
       (_) async {
         // Log to Analytics
         analyticsService.logFeatureToggle(
@@ -320,7 +326,8 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     final currentState = state as SettingsLoaded;
     final result = await updateTheme.updateAppStyle(event.style);
     result.fold(
-      (failure) => emit(SettingsError(_mapFailureToMessage(failure))),
+      (failure) =>
+          emit(currentState.failedToSave(_mapFailureToMessage(failure))),
       (_) {
         analyticsService.logSettingsChange(
           settingName: StorageKeys.appStyle,
@@ -342,7 +349,8 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     final currentState = state as SettingsLoaded;
     final result = await updateDisplayPreferences.gridStyle(event.style);
     result.fold(
-      (failure) => emit(SettingsError(_mapFailureToMessage(failure))),
+      (failure) =>
+          emit(currentState.failedToSave(_mapFailureToMessage(failure))),
       (_) {
         analyticsService.logSettingsChange(
           settingName: StorageKeys.calendarGridStyle,
@@ -366,7 +374,8 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     final currentState = state as SettingsLoaded;
     final result = await updateDisplayPreferences.gridTheme(event.theme);
     result.fold(
-      (failure) => emit(SettingsError(_mapFailureToMessage(failure))),
+      (failure) =>
+          emit(currentState.failedToSave(_mapFailureToMessage(failure))),
       (_) {
         analyticsService.logSettingsChange(
           settingName: StorageKeys.calendarGridTheme,
@@ -422,7 +431,8 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
       final result = await updateTheme.updateCustomColors(event.colors);
 
       result.fold(
-        (failure) => emit(SettingsError(_mapFailureToMessage(failure))),
+        (failure) =>
+            emit(currentState.failedToSave(_mapFailureToMessage(failure))),
         (_) {
           // Log to Analytics
           analyticsService.logSettingsChange(
@@ -461,7 +471,8 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     );
 
     result.fold(
-      (failure) => emit(SettingsError(_mapFailureToMessage(failure))),
+      (failure) =>
+          emit(currentState.failedToSave(_mapFailureToMessage(failure))),
       (_) {
         // Log the consent change
         analyticsService.logSettingsChange(
@@ -500,7 +511,8 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     );
 
     result.fold(
-      (failure) => emit(SettingsError(_mapFailureToMessage(failure))),
+      (failure) =>
+          emit(currentState.failedToSave(_mapFailureToMessage(failure))),
       (_) {
         final updatedSettings = currentState.settings.copyWith(
           enableCrashlytics: event.enableCrashlytics,
