@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart' hide WidgetState;
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:go_router/go_router.dart';
 import 'package:home_widget/home_widget.dart';
 import 'package:myanmar_calendar_dart/myanmar_calendar_dart.dart';
 import 'package:shared_core/shared_core.dart';
@@ -158,6 +159,24 @@ class _WidgetSettingsPageState extends State<WidgetSettingsPage> {
             value: config.showEvents,
             onChanged: (v) => _update(context, config.copyWith(showEvents: v)),
           ),
+          // Lives in Display preferences, which also refreshes the widgets;
+          // shown here so it's found where people set up their widgets.
+          if (language != Language.english)
+            AppRow(
+              key: const ValueKey('widget-english-dates'),
+              icon: Icons.translate,
+              iconColor: const Color(0xFF2B5598),
+              title: l10n.englishWesternDates,
+              value: CalendarFormat(
+                language,
+                englishWesternDates:
+                    CalendarLanguageScope.englishWesternDatesOf(context),
+              ).dayMonth(DateTime.now()),
+              chevron: true,
+              onTap: () => GoRouter.of(
+                context,
+              ).push('${RoutePaths.settings}/${RoutePaths.displayPreferences}'),
+            ),
         ],
       ),
       AppGroup(
