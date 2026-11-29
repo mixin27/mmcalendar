@@ -6,6 +6,7 @@ import 'package:get_it/get_it.dart';
 import 'package:myanmar_calendar_dart/myanmar_calendar_dart.dart';
 import 'package:settings/settings.dart';
 import 'package:shared_core/shared_core.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_ui_kit/shared_ui_kit.dart';
 
 import 'settings_test_harness.dart';
@@ -24,6 +25,7 @@ void main() {
         for (final title in [
           'Appearance',
           'Language',
+          'Location',
           'Calendar Configuration',
           'Calendar Studio',
           'Display Preferences',
@@ -244,4 +246,45 @@ void main() {
   }
 
   tearDown(() => GetIt.instance.reset());
+
+  group('Location', () {
+    setUp(() => SharedPreferences.setMockInitialValues({}));
+    tearDown(() => SkyLocation.chosen.value = null);
+
+    testWidgets('picking a city saves it and Settings shows it', (
+      tester,
+    ) async {
+      await SettingsHarness.pump(
+        tester,
+        style: AppStyle.clear,
+        page: const SettingsLocationPage(),
+      );
+      expect(find.text('Yangon'), findsOneWidget);
+      expect(find.text('Tokyo'), findsNothing);
+      await tester.tap(find.byKey(const ValueKey('sky-city-mandalay')));
+      await tester.pumpAndSettle();
+      expect(SkyLocation.chosen.value?.id, 'mandalay');
+      final prefs = await SharedPreferences.getInstance();
+      expect(prefs.getString(StorageKeys.skyCity), 'mandalay');
+
+      SkyLocation.chosen.value = null;
+      await SkyLocationStore.load();
+      expect(SkyLocation.chosen.value?.id, 'mandalay');
+    });
+
+    testWidgets('Settings says Not set until then', (tester) async {
+      await SettingsHarness.pump(
+        tester,
+        style: AppStyle.clear,
+        page: const SettingsPage(),
+      );
+      expect(
+        find.descendant(
+          of: find.byKey(const ValueKey('settings-sky-location')),
+          matching: find.text('Not set'),
+        ),
+        findsOneWidget,
+      );
+    });
+  });
 }

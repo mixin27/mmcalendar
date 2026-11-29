@@ -35,6 +35,28 @@ void main() {
       );
     });
 
+    test('a sunrise line only once a city is picked', () {
+      final without = (build(Language.english)['days']! as List).first as Map;
+      expect(without.containsKey('sun'), isFalse);
+      Map first(Language language) =>
+          (WidgetPayloadBuilder.build(
+                        today: today,
+                        language: language,
+                        city: SkyCities.yangon,
+                      )['days']!
+                      as List)
+                  .first
+              as Map;
+      final sky = SkyTimes.on(today, SkyCities.yangon);
+      final format = CalendarFormat(Language.english);
+      expect(
+        first(Language.english)['sun'],
+        'Sunrise ${format.clock(sky.sunrise!)} · '
+        'Sunset ${format.clock(sky.sunset!)}',
+      );
+      expect(first(Language.myanmar)['sun'], 'နေထွက် ၅:၅၉ · နေဝင် ၅:၄၂');
+    });
+
     test('180 days from today, Sunday first', () {
       final days = build(Language.english)['days']! as List;
       expect(days, hasLength(180));

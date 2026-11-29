@@ -4359,5 +4359,74 @@
   "lentEnds": "Lent ends",
   "@lentEnds": {
     "description": "Label for the Thadingyut full moon."
+  },
+  "skyLocation": "Location",
+  "@skyLocation": {
+    "description": "Settings row and page title for the city used for sunrise and moon times."
+  },
+  "skyLocationFooter": "Sunrise, sunset and moon times are worked out on your device for this city. The app doesn't use GPS or your location.",
+  "@skyLocationFooter": {
+    "description": "Footer on Settings › Location."
+  },
+  "skyLocationMyanmar": "Myanmar",
+  "@skyLocationMyanmar": {
+    "description": "Group of cities in Myanmar."
+  },
+  "skyLocationAbroad": "Abroad",
+  "@skyLocationAbroad": {
+    "description": "Group of cities outside Myanmar."
+  },
+  "skyLocationNotSet": "Not set",
+  "@skyLocationNotSet": {
+    "description": "Settings value when no city is picked."
+  },
+  "skyTitle": "Sun & moon",
+  "@skyTitle": {
+    "description": "Day details group with sunrise, sunset and moon times."
+  },
+  "sunrise": "Sunrise",
+  "@sunrise": {
+    "description": "Sunrise time label."
+  },
+  "sunset": "Sunset",
+  "@sunset": {
+    "description": "Sunset time label."
+  },
+  "moonrise": "Moonrise",
+  "@moonrise": {
+    "description": "Moonrise time label."
+  },
+  "moonset": "Moonset",
+  "@moonset": {
+    "description": "Moonset time label."
+  },
+  "skyNoneToday": "None today",
+  "@skyNoneToday": {
+    "description": "Value when the moon doesn't rise or set that day."
+  },
+  "preceptsUntilDawn": "Precepts until dawn",
+  "@preceptsUntilDawn": {
+    "description": "Sabbath row: precepts are kept until dawn the next morning."
+  },
+  "preceptsDawnOn": "Dawn on {date}",
+  "@preceptsDawnOn": {
+    "description": "Subtitle under Precepts until dawn.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "dailySummarySun": "Sunrise {rise} · Sunset {set}",
+  "@dailySummarySun": {
+    "description": "Daily summary notification line.",
+    "placeholders": {
+      "rise": {
+        "type": "String"
+      },
+      "set": {
+        "type": "String"
+      }
+    }
   }
 }

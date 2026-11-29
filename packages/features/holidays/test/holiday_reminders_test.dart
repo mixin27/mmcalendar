@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:holidays/holidays.dart';
 import 'package:myanmar_calendar_dart/myanmar_calendar_dart.dart';
 import 'package:shared_localizations/shared_localizations.dart';
+import 'package:shared_core/shared_core.dart';
 
 void main() {
   final l10n = lookupAppLocalizations(const Locale('en'));
@@ -152,6 +153,26 @@ void main() {
         ).$2,
         isNot(l10n.dailySummaryPlain),
       );
+    });
+
+    test('with a city, the last line is sunrise and sunset', () {
+      final day = DateTime(2026, 1, 15);
+      final (_, without) = HolidayReminders.dailySummary(
+        day,
+        Language.english,
+        l10n,
+      );
+      expect(without, isNot(contains('Sunrise')));
+      final (_, body) = HolidayReminders.dailySummary(
+        day,
+        Language.english,
+        l10n,
+        city: SkyCities.yangon,
+      );
+      final sky = SkyTimes.on(day, SkyCities.yangon);
+      final rise =
+          '${sky.sunrise!.hour}:${sky.sunrise!.minute.toString().padLeft(2, '0')}';
+      expect(body.split('\n').last, startsWith('Sunrise $rise · Sunset 5:'));
     });
   });
 

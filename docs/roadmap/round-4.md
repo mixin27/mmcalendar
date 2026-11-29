@@ -7,8 +7,8 @@ Ideas that weren't picked are in [ideas.md](ideas.md).
 | # | Item | Size | Status |
 |---|---|---|---|
 | 1 | Web storage fixes | M | Done (#99) |
-| 2 | Buddhist Lent tracker | S | In review |
-| 3 | Sunrise, sunset and moonrise | M | To do |
+| 2 | Buddhist Lent tracker | S | Done (#101) |
+| 3 | Sunrise, sunset and moonrise | M | In review |
 | 4 | People & birthdays | M | To do |
 | 5 | Holiday calendar feed | S–M | To do |
 | 6 | Auto backup | M | To do |
@@ -66,6 +66,12 @@ On web, settings, events and Studio projects are all stored in the drift (SQLite
   - day details: sunrise, sunset, moonrise and moonset, plus "Precepts until dawn: 5:52" on Sabbath days
   - the daily summary notification
   - the Today widget payload (optional line).
+- **As built:**
+  - 34 Myanmar cities and 5 abroad, each with a fixed UTC offset (none use daylight saving).
+  - Day details shows Yangon until a city is picked, with the city's name in the group label and a row to change it.
+  - The daily summary and the large Today widget add "Sunrise 6:37 · Sunset 5:51" only once a city is picked.
+  - "Dawn" is civil dawn (sun 6° below the horizon), about 23 minutes before sunrise in Myanmar.
+  - Checked against timeanddate.com: the sun is within 1 minute and the moon within 2.
 
 ## 4. People & birthdays (M)
 - **`people` table:** name, Western birth date, optional birth time (for the Wednesday split), and relation. Included in backups.

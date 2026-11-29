@@ -86,6 +86,9 @@ struct TodayView: View {
                     if let lent = day.lt {
                         Text(lent).calendarText(12, weight: .semibold).foregroundStyle(p.sabbath)
                     }
+                    if let sun = day.sun {
+                        Text(sun).calendarText(12).foregroundStyle(p.muted)
+                    }
                     chips.padding(.top, 2)
                     Spacer(minLength: 4)
                     ForEach(Array(comingUp(payload).prefix(2).enumerated()), id: \.offset) { _, item in

@@ -74,6 +74,16 @@ class CalendarFormat {
   String dayMonth(DateTime date) =>
       '${westernNumber(date.day)} ${shortMonth(date.month)}';
 
+  /// "6:37": a 12-hour clock time without AM or PM, for times whose label
+  /// already says the part of day (sunrise, sunset), in [number]'s digits.
+  String clock(DateTime time) {
+    final hour = time.hour % 12 == 0 ? 12 : time.hour % 12;
+    return translateNumbers(
+      '$hour:${time.minute.toString().padLeft(2, '0')}',
+      language: language,
+    );
+  }
+
   /// "Thursday 22 October 2026".
   String fullDate(DateTime date) =>
       '${weekday(date)} ${westernNumber(date.day)} ${month(date.month)} '

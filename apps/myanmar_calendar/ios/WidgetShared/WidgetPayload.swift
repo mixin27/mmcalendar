@@ -53,6 +53,8 @@ struct WidgetPayload: Decodable {
         let info: [String]
         /// "Lent day 45 of 89", only during Buddhist Lent.
         let lt: String?
+        /// "Sunrise 6:37 · Sunset 5:51", once a city is picked.
+        let sun: String?
 
         var isSabbath: Bool { sab == 1 }
         var isSabbathEve: Bool { sab == 2 }

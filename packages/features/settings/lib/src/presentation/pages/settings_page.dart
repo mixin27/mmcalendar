@@ -116,6 +116,20 @@ class _SettingsPageState extends State<SettingsPage> {
                   chevron: true,
                   onTap: () => GoRouter.of(context).push(RoutePaths.studio),
                 ),
+                ValueListenableBuilder<SkyCity?>(
+                  valueListenable: SkyLocation.chosen,
+                  builder: (context, city, _) => AppRow(
+                    key: const ValueKey('settings-sky-location'),
+                    icon: Icons.wb_twilight_rounded,
+                    iconColor: SettingsIconColors.orange,
+                    title: l10n?.skyLocation ?? 'Location',
+                    value:
+                        city?.name(language) ??
+                        (l10n?.skyLocationNotSet ?? 'Not set'),
+                    chevron: true,
+                    onTap: () => _open(RoutePaths.skyLocation),
+                  ),
+                ),
                 AppRow(
                   icon: Icons.tune_rounded,
                   iconColor: SettingsIconColors.green,

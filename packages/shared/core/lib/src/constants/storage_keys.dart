@@ -39,6 +39,9 @@ class StorageKeys {
   static const String lastViewedDate = 'last_viewed_date';
   static const String astrologyCardExpanded = 'astrology_card_expanded';
 
+  /// Settings › Location: the [SkyCity] id for sun and moon times.
+  static const String skyCity = 'sky_city';
+
   // Onboarding
   static const String isFirstLaunch = 'is_first_launch';
   static const String onboardingCompleted = 'onboarding_completed';

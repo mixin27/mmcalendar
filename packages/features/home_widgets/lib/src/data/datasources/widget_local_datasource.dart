@@ -60,6 +60,7 @@ class WidgetLocalDataSource {
       preferShanYear: resolvePreferShanYear(),
       englishWesternDates: resolveEnglishWesternDates(),
       notes: notes,
+      city: resolveSkyCity(),
     );
     await WidgetUpdateService.savePayload(payload);
     await sharedPreferences.setString(
@@ -420,6 +421,13 @@ class WidgetLocalDataSource {
   /// [resolvePreferShanYear].
   bool resolveEnglishWesternDates() =>
       sharedPreferences.getBool(StorageKeys.englishWesternDates) ?? false;
+
+  /// Settings › Location, saved by the settings feature; null until a
+  /// city is picked.
+  SkyCity? resolveSkyCity() {
+    final id = sharedPreferences.getString(StorageKeys.skyCity);
+    return id == null ? null : SkyCities.byId(id);
+  }
 
   /// Widget language always follows app calendar language.
   String resolveCalendarLanguageCode() {
