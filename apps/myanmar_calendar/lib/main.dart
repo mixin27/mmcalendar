@@ -14,6 +14,7 @@ import 'package:home_widgets/home_widgets.dart';
 import 'package:home_widget/home_widget.dart' show HomeWidget;
 import 'package:integrations_database/integrations_database.dart';
 import 'package:integrations_firebase/integrations_firebase.dart';
+import 'package:settings/settings.dart' show SkyLocationStore;
 import 'package:shared_core/shared_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_ui_kit/shared_ui_kit.dart' show AppTextStyles;
@@ -183,6 +184,8 @@ Future<void> _initializeMyanmarCalendar() async {
       final prefs = await SharedPreferences.getInstance();
       await prefs.setString(StorageKeys.calendarLanguage, calendarLanguage);
     }
+    // Settings › Location, for sunrise and moon times.
+    await SkyLocationStore.load();
     final useDeviceTimezone =
         await settingsDao.getBoolSetting(StorageKeys.useDeviceTimezone) ?? true;
     // Home widgets read Prefer Shan Year from here, also in the background.

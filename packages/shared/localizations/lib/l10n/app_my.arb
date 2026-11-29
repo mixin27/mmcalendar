@@ -2210,5 +2210,19 @@
   "lentKept": "{total} ရက်အနက် {kept} ရက် ဆောက်တည်ပြီး",
   "lentFullMoons": "လပြည့်နေ့များ",
   "lentBegins": "ဝါဆို",
-  "lentEnds": "ဝါကျွတ်"
+  "lentEnds": "ဝါကျွတ်",
+  "skyLocation": "တည်နေရာ",
+  "skyLocationFooter": "နေထွက်၊ နေဝင်နှင့် လထွက်ချိန်များကို ဤမြို့အတွက် သင့်ဖုန်းထဲမှာပဲ တွက်ပါသည်။ GPS သို့မဟုတ် သင့်တည်နေရာကို မသုံးပါ။",
+  "skyLocationMyanmar": "မြန်မာနိုင်ငံ",
+  "skyLocationAbroad": "နိုင်ငံခြား",
+  "skyLocationNotSet": "မရွေးရသေး",
+  "skyTitle": "နေနှင့်လ",
+  "sunrise": "နေထွက်",
+  "sunset": "နေဝင်",
+  "moonrise": "လထွက်",
+  "moonset": "လဝင်",
+  "skyNoneToday": "ယနေ့ မရှိ",
+  "preceptsUntilDawn": "အရုဏ်တက်ချိန်ထိ ဥပုသ်",
+  "preceptsDawnOn": "{date} အရုဏ်တက်",
+  "dailySummarySun": "နေထွက် {rise} · နေဝင် {set}"
 }

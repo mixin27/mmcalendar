@@ -311,6 +311,10 @@ final GoRouter router = GoRouter(
                   builder: (context, state) => const SettingsLanguagePage(),
                 ),
                 GoRoute(
+                  path: RoutePaths.skyLocation,
+                  builder: (context, state) => const SettingsLocationPage(),
+                ),
+                GoRoute(
                   path: RoutePaths.displayPreferences,
                   builder: (context, state) =>
                       const SettingsDisplayPreferencesPage(),

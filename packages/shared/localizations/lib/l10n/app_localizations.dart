@@ -5885,6 +5885,90 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Lent ends'**
   String get lentEnds;
+
+  /// Settings row and page title for the city used for sunrise and moon times.
+  ///
+  /// In en, this message translates to:
+  /// **'Location'**
+  String get skyLocation;
+
+  /// Footer on Settings › Location.
+  ///
+  /// In en, this message translates to:
+  /// **'Sunrise, sunset and moon times are worked out on your device for this city. The app doesn\'t use GPS or your location.'**
+  String get skyLocationFooter;
+
+  /// Group of cities in Myanmar.
+  ///
+  /// In en, this message translates to:
+  /// **'Myanmar'**
+  String get skyLocationMyanmar;
+
+  /// Group of cities outside Myanmar.
+  ///
+  /// In en, this message translates to:
+  /// **'Abroad'**
+  String get skyLocationAbroad;
+
+  /// Settings value when no city is picked.
+  ///
+  /// In en, this message translates to:
+  /// **'Not set'**
+  String get skyLocationNotSet;
+
+  /// Day details group with sunrise, sunset and moon times.
+  ///
+  /// In en, this message translates to:
+  /// **'Sun & moon'**
+  String get skyTitle;
+
+  /// Sunrise time label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sunrise'**
+  String get sunrise;
+
+  /// Sunset time label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sunset'**
+  String get sunset;
+
+  /// Moonrise time label.
+  ///
+  /// In en, this message translates to:
+  /// **'Moonrise'**
+  String get moonrise;
+
+  /// Moonset time label.
+  ///
+  /// In en, this message translates to:
+  /// **'Moonset'**
+  String get moonset;
+
+  /// Value when the moon doesn't rise or set that day.
+  ///
+  /// In en, this message translates to:
+  /// **'None today'**
+  String get skyNoneToday;
+
+  /// Sabbath row: precepts are kept until dawn the next morning.
+  ///
+  /// In en, this message translates to:
+  /// **'Precepts until dawn'**
+  String get preceptsUntilDawn;
+
+  /// Subtitle under Precepts until dawn.
+  ///
+  /// In en, this message translates to:
+  /// **'Dawn on {date}'**
+  String preceptsDawnOn(String date);
+
+  /// Daily summary notification line.
+  ///
+  /// In en, this message translates to:
+  /// **'Sunrise {rise} · Sunset {set}'**
+  String dailySummarySun(String rise, String set);
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

@@ -101,6 +101,7 @@ abstract final class WidgetPayloadBuilder {
     DateTime? generatedAt,
     int days = horizonDays,
     Map<DateTime, String> notes = const {},
+    SkyCity? city,
   }) {
     final start = DateTime(today.year, today.month, today.day);
     final format = CalendarFormat(
@@ -116,6 +117,7 @@ abstract final class WidgetPayloadBuilder {
         englishWesternDates: englishWesternDates,
         generatedAt: generatedAt,
         days: days,
+        city: city,
       ),
       'months': {
         for (var offset = -1; offset <= 5; offset++)
@@ -162,6 +164,7 @@ abstract final class WidgetPayloadBuilder {
     bool englishWesternDates = false,
     DateTime? generatedAt,
     int days = slimDays,
+    SkyCity? city,
   }) {
     final start = DateTime(today.year, today.month, today.day);
     final format = CalendarFormat(
@@ -186,6 +189,7 @@ abstract final class WidgetPayloadBuilder {
             language,
             format,
             t,
+            city,
           ),
       ],
       'upcoming': _upcoming(start, language, t),
@@ -197,6 +201,7 @@ abstract final class WidgetPayloadBuilder {
     Language language,
     CalendarFormat format,
     String Function(String) t,
+    SkyCity? city,
   ) {
     final mdt = MyanmarCalendar.fromWestern(date.year, date.month, date.day);
     final moon = MoonPhaseState.evening(date);
@@ -227,7 +232,24 @@ abstract final class WidgetPayloadBuilder {
       'info': const <String>[],
       // Buddhist Lent, only on days inside it.
       'lt': ?_lentLine(date, language, format),
+      // Sunrise and sunset, once a city is picked in Settings › Location.
+      'sun': ?_sunLine(date, city, language, format),
     };
+  }
+
+  /// "Sunrise 6:37 · Sunset 5:51" in [city], else null.
+  static String? _sunLine(
+    DateTime date,
+    SkyCity? city,
+    Language language,
+    CalendarFormat format,
+  ) {
+    if (city == null) return null;
+    final sky = SkyTimes.on(date, city);
+    if (sky.sunrise == null || sky.sunset == null) return null;
+    return (WidgetStrings.forLanguage(language)['sunTimes']! as String)
+        .replaceAll('{rise}', format.clock(sky.sunrise!))
+        .replaceAll('{set}', format.clock(sky.sunset!));
   }
 
   /// "Lent day 45 of 89" on a day of Buddhist Lent, else null.

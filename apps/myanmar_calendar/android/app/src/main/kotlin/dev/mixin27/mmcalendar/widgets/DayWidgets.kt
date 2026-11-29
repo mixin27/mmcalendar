@@ -110,6 +110,7 @@ class TodayWidget : CalendarWidget() {
                 WText(day.my, 15f, w.p.ink, bold = true)
                 WText("${w.s.myanmarYear} ${w.payload.year.n}", 12f, w.p.muted)
                 day.lt?.let { WText(it, 12f, w.p.sabbath) }
+                day.sun?.let { WText(it, 12f, w.p.muted) }
                 Spacer(GlanceModifier.height(4.dp))
                 TodayChips(w, day)
             }

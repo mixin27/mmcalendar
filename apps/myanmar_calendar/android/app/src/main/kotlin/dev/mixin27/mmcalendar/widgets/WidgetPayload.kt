@@ -86,6 +86,8 @@ class WidgetPayload private constructor(json: JSONObject) {
 
         /** "Lent day 45 of 89", only during Buddhist Lent. */
         val lt: String? = o.optString("lt").takeIf { it.isNotEmpty() }
+        /** "Sunrise 6:37 · Sunset 5:51", once a city is picked. */
+        val sun: String? = o.optString("sun").takeIf { it.isNotEmpty() }
 
         val isSabbath get() = sab == 1
         val isSabbathEve get() = sab == 2

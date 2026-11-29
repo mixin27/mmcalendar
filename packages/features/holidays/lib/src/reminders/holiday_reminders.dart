@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart' show Locale;
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
@@ -55,7 +57,20 @@ class HolidayReminders extends ChangeNotifier {
     FlutterLocalNotificationsPlugin? plugin,
   }) : _prefs = preferences,
        _requestPermission = requestPermission,
-       _plugin = plugin ?? FlutterLocalNotificationsPlugin();
+       _plugin = plugin ?? FlutterLocalNotificationsPlugin() {
+    // The daily summary adds sunrise and sunset for the picked city.
+    SkyLocation.chosen.addListener(_cityChanged);
+  }
+
+  void _cityChanged() {
+    if (daily) unawaited(reschedule());
+  }
+
+  @override
+  void dispose() {
+    SkyLocation.chosen.removeListener(_cityChanged);
+    super.dispose();
+  }
 
   static const payloadPrefix = 'holiday_';
   static const idBase = 1500000000;
@@ -220,6 +235,7 @@ class HolidayReminders extends ChangeNotifier {
         time: time,
         calendarLanguage: _calendarLanguage,
         l10n: lookupAppLocalizations(_appLocale),
+        city: SkyLocation.chosen.value,
       );
       for (final r in reminders) {
         await _plugin.zonedSchedule(
@@ -271,6 +287,7 @@ class HolidayReminders extends ChangeNotifier {
     required HolidayReminderTime time,
     required Language calendarLanguage,
     required AppLocalizations l10n,
+    SkyCity? city,
   }) {
     final today = DateTime(now.year, now.month, now.day);
     final end = today.add(const Duration(days: horizonDays));
@@ -369,7 +386,12 @@ class HolidayReminders extends ChangeNotifier {
         final d = DateTime(today.year, today.month, today.day + i);
         final at = DateTime(d.year, d.month, d.day, dailyHour);
         if (!at.isAfter(now)) continue;
-        final (title, body) = dailySummary(d, calendarLanguage, l10n);
+        final (title, body) = dailySummary(
+          d,
+          calendarLanguage,
+          l10n,
+          city: city,
+        );
         out.add(
           PlannedHolidayReminder(
             id: idBase + _dailySlot + dayIndex(d),
@@ -386,12 +408,14 @@ class HolidayReminders extends ChangeNotifier {
   }
 
   /// The daily summary for [day]: the Myanmar date and weekday, then the
-  /// day's holidays, Sabbath, and good and caution marks ([GoodDays]).
+  /// day's holidays, Sabbath, and good and caution marks ([GoodDays]), and
+  /// with a [city] its sunrise and sunset.
   static (String, String) dailySummary(
     DateTime day,
     Language calendarLanguage,
-    AppLocalizations l10n,
-  ) {
+    AppLocalizations l10n, {
+    SkyCity? city,
+  }) {
     final format = CalendarFormat(calendarLanguage);
     final complete = MyanmarCalendar.getCompleteDateFor(
       day.year,
@@ -419,9 +443,19 @@ class HolidayReminders extends ChangeNotifier {
       if (good.isNotEmpty) l10n.dailySummaryGood(good.join(', ')),
       if (caution.isNotEmpty) l10n.dailySummaryCaution(caution.join(', ')),
     ];
+    final sky = city == null ? null : SkyTimes.on(day, city);
+    final sun = sky?.sunrise != null && sky?.sunset != null
+        ? l10n.dailySummarySun(
+            format.clock(sky!.sunrise!),
+            format.clock(sky.sunset!),
+          )
+        : null;
     return (
       '${format.myanmar(complete.myanmar, '&M &P &f')} · ${format.weekday(day)}',
-      lines.isEmpty ? l10n.dailySummaryPlain : lines.join('\n'),
+      [
+        lines.isEmpty ? l10n.dailySummaryPlain : lines.join('\n'),
+        ?sun,
+      ].join('\n'),
     );
   }
 }

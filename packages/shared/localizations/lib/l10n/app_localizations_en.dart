@@ -3323,4 +3323,50 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get lentEnds => 'Lent ends';
+
+  @override
+  String get skyLocation => 'Location';
+
+  @override
+  String get skyLocationFooter => 'Sunrise, sunset and moon times are worked out on your device for this city. The app doesn\'t use GPS or your location.';
+
+  @override
+  String get skyLocationMyanmar => 'Myanmar';
+
+  @override
+  String get skyLocationAbroad => 'Abroad';
+
+  @override
+  String get skyLocationNotSet => 'Not set';
+
+  @override
+  String get skyTitle => 'Sun & moon';
+
+  @override
+  String get sunrise => 'Sunrise';
+
+  @override
+  String get sunset => 'Sunset';
+
+  @override
+  String get moonrise => 'Moonrise';
+
+  @override
+  String get moonset => 'Moonset';
+
+  @override
+  String get skyNoneToday => 'None today';
+
+  @override
+  String get preceptsUntilDawn => 'Precepts until dawn';
+
+  @override
+  String preceptsDawnOn(String date) {
+    return 'Dawn on $date';
+  }
+
+  @override
+  String dailySummarySun(String rise, String set) {
+    return 'Sunrise $rise · Sunset $set';
+  }
 }

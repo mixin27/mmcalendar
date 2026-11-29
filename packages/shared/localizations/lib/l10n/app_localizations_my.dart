@@ -3256,4 +3256,50 @@ class AppLocalizationsMy extends AppLocalizations {
 
   @override
   String get lentEnds => 'ဝါကျွတ်';
+
+  @override
+  String get skyLocation => 'တည်နေရာ';
+
+  @override
+  String get skyLocationFooter => 'နေထွက်၊ နေဝင်နှင့် လထွက်ချိန်များကို ဤမြို့အတွက် သင့်ဖုန်းထဲမှာပဲ တွက်ပါသည်။ GPS သို့မဟုတ် သင့်တည်နေရာကို မသုံးပါ။';
+
+  @override
+  String get skyLocationMyanmar => 'မြန်မာနိုင်ငံ';
+
+  @override
+  String get skyLocationAbroad => 'နိုင်ငံခြား';
+
+  @override
+  String get skyLocationNotSet => 'မရွေးရသေး';
+
+  @override
+  String get skyTitle => 'နေနှင့်လ';
+
+  @override
+  String get sunrise => 'နေထွက်';
+
+  @override
+  String get sunset => 'နေဝင်';
+
+  @override
+  String get moonrise => 'လထွက်';
+
+  @override
+  String get moonset => 'လဝင်';
+
+  @override
+  String get skyNoneToday => 'ယနေ့ မရှိ';
+
+  @override
+  String get preceptsUntilDawn => 'အရုဏ်တက်ချိန်ထိ ဥပုသ်';
+
+  @override
+  String preceptsDawnOn(String date) {
+    return '$date အရုဏ်တက်';
+  }
+
+  @override
+  String dailySummarySun(String rise, String set) {
+    return 'နေထွက် $rise · နေဝင် $set';
+  }
 }

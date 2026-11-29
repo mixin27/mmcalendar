@@ -33,6 +33,7 @@ abstract final class WidgetStrings {
     'lentDay': 'ဝါတွင်း {total} ရက်အနက် {day} ရက်မြောက်',
     'lentBegins': 'ယနေ့ ဝါဆိုနေ့',
     'lentEnds': 'ယနေ့ ဝါကျွတ်နေ့',
+    'sunTimes': 'နေထွက် {rise} · နေဝင် {set}',
   };
 
   static const _en = {
@@ -60,6 +61,7 @@ abstract final class WidgetStrings {
     'lentDay': 'Lent day {day} of {total}',
     'lentBegins': 'Lent begins today',
     'lentEnds': 'Lent ends today',
+    'sunTimes': 'Sunrise {rise} · Sunset {set}',
   };
 
   /// The widget labels plus calendar words for [language]. Western dates
