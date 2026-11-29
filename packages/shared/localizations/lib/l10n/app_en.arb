@@ -4264,5 +4264,100 @@
   "dismiss": "Dismiss",
   "@dismiss": {
     "description": "Button that hides a banner."
+  },
+  "lentTitle": "Buddhist Lent",
+  "@lentTitle": {
+    "description": "Buddhist Lent (Vassa), from the Waso to the Thadingyut full moon."
+  },
+  "lentViewsSubtitle": "Days, Sabbaths and full moons",
+  "@lentViewsSubtitle": {
+    "description": "Views row subtitle."
+  },
+  "lentDayOf": "Day {day} of {total}",
+  "@lentDayOf": {
+    "description": "How far into Lent a day is. Numbers come already formatted.",
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "lentBeginsToday": "Lent begins today",
+  "@lentBeginsToday": {
+    "description": "On the Waso full moon."
+  },
+  "lentEndsToday": "Lent ends today",
+  "@lentEndsToday": {
+    "description": "On the Thadingyut full moon."
+  },
+  "lentBeginsIn": "Lent begins in {days} days",
+  "@lentBeginsIn": {
+    "description": "Before Lent. The number comes already formatted.",
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "lentDaysLeft": "{days} days until Lent ends",
+  "@lentDaysLeft": {
+    "description": "The number comes already formatted.",
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "lentNextSabbath": "Next Sabbath",
+  "@lentNextSabbath": {
+    "description": "Row title."
+  },
+  "lentSabbathsLeft": "{count} Sabbaths left",
+  "@lentSabbathsLeft": {
+    "description": "The number comes already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "lentNextFullMoon": "Next full moon",
+  "@lentNextFullMoon": {
+    "description": "Row title."
+  },
+  "lentSabbaths": "Sabbaths in Lent",
+  "@lentSabbaths": {
+    "description": "Group label."
+  },
+  "lentSabbathsFooter": "A tick means you logged precepts or meditation in the Merit diary.",
+  "@lentSabbathsFooter": {
+    "description": "Footer under the Sabbaths list."
+  },
+  "lentKept": "{kept} of {total} kept",
+  "@lentKept": {
+    "description": "Sabbaths with precepts or meditation logged. Numbers come already formatted.",
+    "placeholders": {
+      "kept": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "lentFullMoons": "Full moons",
+  "@lentFullMoons": {
+    "description": "Group label."
+  },
+  "lentBegins": "Lent begins",
+  "@lentBegins": {
+    "description": "Label for the Waso full moon."
+  },
+  "lentEnds": "Lent ends",
+  "@lentEnds": {
+    "description": "Label for the Thadingyut full moon."
   }
 }

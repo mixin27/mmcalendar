@@ -15,6 +15,7 @@ import 'astro_phrases.dart';
 import 'calendar_labels.dart';
 import 'calendar_colors.dart';
 import 'day_cells.dart' show eventColor;
+import 'lent_group.dart';
 
 typedef Event = CalendarEventItem;
 typedef EventPriority = CalendarEventPriority;
@@ -64,6 +65,7 @@ class DayDetailsContent extends StatelessWidget {
         final sections = <Widget>[
           _hero(context),
           _buddhistCalendar(context),
+          if (BuddhistLent.containing(date) != null) LentGroup(date: date),
           _moonAndWeekday(context),
           _comingUp(context),
           if (completeDate.hasHolidays || completeDate.hasAnniversaryDays)

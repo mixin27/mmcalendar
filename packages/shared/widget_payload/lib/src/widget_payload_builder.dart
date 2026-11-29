@@ -225,7 +225,26 @@ abstract final class WidgetPayloadBuilder {
       'avoid': avoid,
       // Kept, empty, for widget builds that still read it.
       'info': const <String>[],
+      // Buddhist Lent, only on days inside it.
+      'lt': ?_lentLine(date, language, format),
     };
+  }
+
+  /// "Lent day 45 of 89" on a day of Buddhist Lent, else null.
+  static String? _lentLine(
+    DateTime date,
+    Language language,
+    CalendarFormat format,
+  ) {
+    final lent = BuddhistLent.containing(date);
+    if (lent == null) return null;
+    final s = WidgetStrings.forLanguage(language);
+    final day = lent.dayOf(date);
+    if (day == 0) return s['lentBegins']! as String;
+    if (day == lent.length) return s['lentEnds']! as String;
+    return (s['lentDay']! as String)
+        .replaceAll('{day}', format.number(day))
+        .replaceAll('{total}', format.number(lent.length));
   }
 
   static Map<String, Object?> _month(

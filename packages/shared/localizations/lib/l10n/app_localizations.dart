@@ -5789,6 +5789,102 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Dismiss'**
   String get dismiss;
+
+  /// Buddhist Lent (Vassa), from the Waso to the Thadingyut full moon.
+  ///
+  /// In en, this message translates to:
+  /// **'Buddhist Lent'**
+  String get lentTitle;
+
+  /// Views row subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Days, Sabbaths and full moons'**
+  String get lentViewsSubtitle;
+
+  /// How far into Lent a day is. Numbers come already formatted.
+  ///
+  /// In en, this message translates to:
+  /// **'Day {day} of {total}'**
+  String lentDayOf(String day, String total);
+
+  /// On the Waso full moon.
+  ///
+  /// In en, this message translates to:
+  /// **'Lent begins today'**
+  String get lentBeginsToday;
+
+  /// On the Thadingyut full moon.
+  ///
+  /// In en, this message translates to:
+  /// **'Lent ends today'**
+  String get lentEndsToday;
+
+  /// Before Lent. The number comes already formatted.
+  ///
+  /// In en, this message translates to:
+  /// **'Lent begins in {days} days'**
+  String lentBeginsIn(String days);
+
+  /// The number comes already formatted.
+  ///
+  /// In en, this message translates to:
+  /// **'{days} days until Lent ends'**
+  String lentDaysLeft(String days);
+
+  /// Row title.
+  ///
+  /// In en, this message translates to:
+  /// **'Next Sabbath'**
+  String get lentNextSabbath;
+
+  /// The number comes already formatted.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} Sabbaths left'**
+  String lentSabbathsLeft(String count);
+
+  /// Row title.
+  ///
+  /// In en, this message translates to:
+  /// **'Next full moon'**
+  String get lentNextFullMoon;
+
+  /// Group label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sabbaths in Lent'**
+  String get lentSabbaths;
+
+  /// Footer under the Sabbaths list.
+  ///
+  /// In en, this message translates to:
+  /// **'A tick means you logged precepts or meditation in the Merit diary.'**
+  String get lentSabbathsFooter;
+
+  /// Sabbaths with precepts or meditation logged. Numbers come already formatted.
+  ///
+  /// In en, this message translates to:
+  /// **'{kept} of {total} kept'**
+  String lentKept(String kept, String total);
+
+  /// Group label.
+  ///
+  /// In en, this message translates to:
+  /// **'Full moons'**
+  String get lentFullMoons;
+
+  /// Label for the Waso full moon.
+  ///
+  /// In en, this message translates to:
+  /// **'Lent begins'**
+  String get lentBegins;
+
+  /// Label for the Thadingyut full moon.
+  ///
+  /// In en, this message translates to:
+  /// **'Lent ends'**
+  String get lentEnds;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
