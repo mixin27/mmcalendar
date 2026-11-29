@@ -52,7 +52,13 @@ class _StudioProjectStore implements CalendarStudioProjectStore {
   final SharedPreferences _preferences;
   Future<void>? _migration;
 
-  Future<void> _ensureMigrated() => _migration ??= _migrateLegacyProjects();
+  /// Runs the migration once. A failed run is forgotten, so the next call
+  /// (Studio's Try again) runs it again instead of failing forever.
+  Future<void> _ensureMigrated() => _migration ??= _migrateLegacyProjects()
+      .catchError((Object error, StackTrace stack) {
+        _migration = null;
+        Error.throwWithStackTrace(error, stack);
+      });
 
   Future<void> _migrateLegacyProjects() async {
     if (_preferences.getBool(_migrationKey) ?? false) return;

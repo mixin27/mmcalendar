@@ -24,6 +24,10 @@ final class FirebaseConsentBootstrap {
   static const String _analyticsConsentKey = 'enable_analytics';
   static const String _crashlyticsConsentKey = 'enable_crashlytics';
 
+  /// How long [loadConsent] waits for the database before starting with
+  /// both off.
+  static const consentReadTimeout = Duration(seconds: 3);
+
   Future<FirebaseConsentSettings> loadConsent({AppDatabase? database}) async {
     final appDatabase = database ?? DatabaseModule.createDatabase();
     final settingsDao = appDatabase.settingsDao;
@@ -31,14 +35,19 @@ final class FirebaseConsentBootstrap {
     // Off until the user turns them on (onboarding or Settings › Privacy
     // & Data). The native SDKs also start disabled, from the Android
     // manifest and iOS Info.plist, so nothing is sent before this runs.
-    final analyticsConsent =
-        await settingsDao.getSetting(_analyticsConsentKey) ?? 'false';
-    final crashlyticsConsent =
-        await settingsDao.getSetting(_crashlyticsConsentKey) ?? 'false';
+    //
+    // Runs before runApp, so it mustn't wait forever: on web the database
+    // can take long to open, or never answer, which left a blank page.
+    // Without an answer in time both stay off.
+    final (analyticsConsent, crashlyticsConsent) = await (
+      settingsDao.getSetting(_analyticsConsentKey),
+      settingsDao.getSetting(_crashlyticsConsentKey),
+    ).wait.timeout(consentReadTimeout, onTimeout: () => (null, null));
 
     return FirebaseConsentSettings(
-      enableAnalytics: analyticsConsent.toLowerCase() == 'true',
-      enableCrashlytics: crashlyticsConsent.toLowerCase() == 'true',
+      enableAnalytics: (analyticsConsent ?? 'false').toLowerCase() == 'true',
+      enableCrashlytics:
+          (crashlyticsConsent ?? 'false').toLowerCase() == 'true',
     );
   }
 
@@ -66,7 +75,21 @@ final class FirebaseConsentBootstrap {
   }
 
   /// Registers global Flutter/Platform error forwarding to Crashlytics.
+  ///
+  /// Crashlytics doesn't run on web, so there errors go to the browser
+  /// console instead, release builds included; before, they were dropped.
   void registerCrashHandlers() {
+    if (kIsWeb) {
+      FlutterError.onError = (FlutterErrorDetails details) =>
+          FlutterError.dumpErrorToConsole(details, forceReport: true);
+      PlatformDispatcher.instance.onError = (Object error, StackTrace stack) {
+        // ignore: avoid_print
+        print('Uncaught error: $error\n$stack');
+        return true;
+      };
+      return;
+    }
+
     final crashlytics = FirebaseService.crashlytics;
 
     FlutterError.onError = (FlutterErrorDetails details) {

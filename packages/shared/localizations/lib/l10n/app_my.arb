@@ -2130,7 +2130,7 @@
   "onboardingUsageStatsSubtitle": "မည်သည့်စာမျက်နှာ သုံးသည်ကိုသာ၊ ပါဝင်သည့် အကြောင်းအရာ မဟုတ်ပါ",
   "onboardingCrashReports": "ပျက်ယွင်းမှု အစီရင်ခံစာ",
   "onboardingCrashReportsSubtitle": "အက်ပ် ပျက်သွားမှသာ ပို့သည်",
-  "onboardingPrivacyFooter": "ဆက်တင် › ကိုယ်ရေးလုံခြုံမှုနှင့် ဒေတာ တွင် အချိန်မရွေး ပြောင်းနိုင်သည်။",
+  "onboardingPrivacyFooter": "ဆက်တင်များ › ကိုယ်ရေးကိုယ်တာ နှင့် ဒေတာ တွင် အချိန်မရွေး ပြောင်းနိုင်သည်။",
   "onboardingNotificationsTitle": "လိုအပ်ချိန်တွင် သတိပေးချက်",
   "onboardingEventReminders": "ပွဲစဉ် သတိပေးချက်",
   "onboardingEventRemindersSubtitle": "ပွဲစဉ်တစ်ခုချင်းအတွက် သင်ရွေးသည့်အချိန်တွင်",
@@ -2192,5 +2192,7 @@
   "sharedEventFailed": "ပွဲစဉ်ကို ထည့်၍ မရပါ",
   "watchPreviousDay": "ယခင်နေ့",
   "watchNextDay": "နောက်နေ့",
-  "watchSwipeHint": "အခြားနေ့များအတွက် ဘေးသို့ ပွတ်ဆွဲပါ"
+  "watchSwipeHint": "အခြားနေ့များအတွက် ဘေးသို့ ပွတ်ဆွဲပါ",
+  "webStorageTemporary": "ဤဘရောက်ဇာသည် သင့်ဒေတာကို မသိမ်းထားပါ။ ဤတက်ဘ်ကို ပိတ်လိုက်လျှင် ထည့်ထားသမျှ ပျောက်သွားမည်။ ဆက်တင်များ › ကိုယ်ရေးကိုယ်တာ နှင့် ဒေတာ တွင် အရန်သိမ်းပါ သို့မဟုတ် အခြားဘရောက်ဇာကို သုံးပါ။",
+  "dismiss": "ပိတ်ရန်"
 }

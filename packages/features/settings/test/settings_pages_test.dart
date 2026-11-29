@@ -101,6 +101,36 @@ void main() {
         );
       });
 
+      testWidgets('A failed save says so, and the next change still saves', (
+        tester,
+      ) async {
+        final harness = await SettingsHarness.pump(
+          tester,
+          style: style,
+          page: const SettingsDisplayPreferencesPage(),
+        );
+        harness.repository.failingSaves = 1;
+        await tester.tap(find.text('Show Holidays'));
+        await tester.pump();
+        expect(find.text('Failed to save settings'), findsOneWidget);
+        expect(harness.bloc.state, isA<SettingsLoaded>());
+        expect(
+          (harness.bloc.state as SettingsLoaded).settings.showHolidays,
+          isTrue,
+        );
+        expect(harness.repository.preferences, isEmpty);
+        await tester.pumpAndSettle(const Duration(seconds: 5));
+
+        // Before, one failure left the bloc in an error state that ignored
+        // every later change.
+        await tester.tap(find.text('Show Holidays'));
+        await tester.pumpAndSettle();
+        expect(
+          harness.repository.preferences[StorageKeys.showHolidays],
+          isFalse,
+        );
+      });
+
       testWidgets('Easy reading writes the preference, in large text', (
         tester,
       ) async {

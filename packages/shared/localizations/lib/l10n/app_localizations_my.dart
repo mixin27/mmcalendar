@@ -2974,7 +2974,7 @@ class AppLocalizationsMy extends AppLocalizations {
   String get onboardingCrashReportsSubtitle => 'အက်ပ် ပျက်သွားမှသာ ပို့သည်';
 
   @override
-  String get onboardingPrivacyFooter => 'ဆက်တင် › ကိုယ်ရေးလုံခြုံမှုနှင့် ဒေတာ တွင် အချိန်မရွေး ပြောင်းနိုင်သည်။';
+  String get onboardingPrivacyFooter => 'ဆက်တင်များ › ကိုယ်ရေးကိုယ်တာ နှင့် ဒေတာ တွင် အချိန်မရွေး ပြောင်းနိုင်သည်။';
 
   @override
   String get onboardingNotificationsTitle => 'လိုအပ်ချိန်တွင် သတိပေးချက်';
@@ -3192,4 +3192,10 @@ class AppLocalizationsMy extends AppLocalizations {
 
   @override
   String get watchSwipeHint => 'အခြားနေ့များအတွက် ဘေးသို့ ပွတ်ဆွဲပါ';
+
+  @override
+  String get webStorageTemporary => 'ဤဘရောက်ဇာသည် သင့်ဒေတာကို မသိမ်းထားပါ။ ဤတက်ဘ်ကို ပိတ်လိုက်လျှင် ထည့်ထားသမျှ ပျောက်သွားမည်။ ဆက်တင်များ › ကိုယ်ရေးကိုယ်တာ နှင့် ဒေတာ တွင် အရန်သိမ်းပါ သို့မဟုတ် အခြားဘရောက်ဇာကို သုံးပါ။';
+
+  @override
+  String get dismiss => 'ပိတ်ရန်';
 }

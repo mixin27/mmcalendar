@@ -283,6 +283,11 @@ class AppDatabase extends _$AppDatabase {
   }
 }
 
+/// Web only: true when the browser gave the database no lasting storage
+/// (a private window, or site data blocked), so everything saved is lost
+/// when the tab closes. The app shows a warning while it's true.
+final ValueNotifier<bool> webStorageIsTemporary = ValueNotifier(false);
+
 // Open database connection
 QueryExecutor _openConnection() {
   return driftDatabase(
@@ -291,6 +296,8 @@ QueryExecutor _openConnection() {
       sqlite3Wasm: Uri.parse('sqlite3.wasm'),
       driftWorker: Uri.parse('drift_worker.js'),
       onResult: (result) {
+        webStorageIsTemporary.value =
+            result.chosenImplementation.name == 'inMemory';
         if (result.missingFeatures.isNotEmpty) {
           debugPrint(
             'Using ${result.chosenImplementation} due to unsupported '

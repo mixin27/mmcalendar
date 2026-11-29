@@ -165,6 +165,9 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
   var projects = <CalendarStudioProject>[];
   var _userTemplates = <CalendarStudioUserTemplate>[];
   var loading = true;
+
+  /// Why the projects couldn't be read, while the dashboard shows an error.
+  Object? _loadError;
   late var source = CalendarStudioSource(
     year: DateTime.now().year + 1,
     language: widget.configuration.defaultLanguage,
@@ -224,12 +227,80 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
   }
 
   Future<void> _load() async {
-    final (loaded, _) = await (
-      widget.configuration.projects.list(),
-      _loadTemplates(),
-    ).wait;
-    projects = loaded;
+    try {
+      final (loaded, _) = await (
+        widget.configuration.projects.list(),
+        _loadTemplates(),
+      ).wait;
+      projects = loaded;
+      _loadError = null;
+    } catch (error, stack) {
+      // Without this the dashboard spins forever (seen on web when the
+      // browser's database fails to open).
+      // `.wait` wraps the projects' error; report the database's own.
+      var cause = error;
+      var causeStack = stack;
+      if (error case ParallelWaitError(errors: (final AsyncError failure, _))) {
+        cause = failure.error;
+        causeStack = failure.stackTrace;
+      }
+      FlutterError.reportError(
+        FlutterErrorDetails(
+          exception: cause,
+          stack: causeStack,
+          library: 'calendar_studio',
+          context: ErrorDescription('while loading Calendar Studio projects'),
+        ),
+      );
+      _loadError = cause;
+    }
     if (mounted) setState(() => loading = false);
+  }
+
+  Future<void> _retryLoad() async {
+    setState(() {
+      loading = true;
+      _loadError = null;
+    });
+    await _load();
+  }
+
+  Widget _loadErrorView(BuildContext context) {
+    final theme = Theme.of(context);
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.all(32),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(
+              Icons.cloud_off_rounded,
+              size: 48,
+              color: theme.colorScheme.error,
+            ),
+            const SizedBox(height: 16),
+            Text(
+              StudioStrings.loadFailed,
+              style: theme.textTheme.titleMedium,
+              textAlign: TextAlign.center,
+            ),
+            const SizedBox(height: 8),
+            Text(
+              StudioStrings.loadFailedDetail,
+              style: theme.textTheme.bodyMedium,
+              textAlign: TextAlign.center,
+            ),
+            const SizedBox(height: 20),
+            FilledButton.icon(
+              key: const ValueKey('studio-retry-load'),
+              onPressed: _retryLoad,
+              icon: const Icon(Icons.refresh_rounded),
+              label: const Text(StudioStrings.tryAgain),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 
   Future<void> _loadTemplates() async {
@@ -667,7 +738,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
         ),
       ],
     ),
-    floatingActionButton: projects.isEmpty
+    floatingActionButton: projects.isEmpty || _loadError != null
         ? null
         : FloatingActionButton.extended(
             onPressed: () => setState(() => view = _View.templates),
@@ -678,6 +749,11 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
       duration: const Duration(milliseconds: 220),
       child: loading
           ? const _DashboardSkeleton(key: ValueKey('loading'))
+          : _loadError != null
+          ? KeyedSubtree(
+              key: const ValueKey('load-error'),
+              child: _loadErrorView(context),
+            )
           : projects.isEmpty
           ? KeyedSubtree(
               key: const ValueKey('empty'),

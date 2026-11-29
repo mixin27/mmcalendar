@@ -13,7 +13,10 @@ Future<Uint8List?> downloadCalendarStudioExportFont(String fileName) =>
         final response = await web.window
             .fetch(Uri.base.resolve('/export-fonts/$fileName').toString().toJS)
             .toDart;
-        if (!response.ok) return null;
+        // A missing file comes back as the app's index.html with a 200
+        // (the host sends every unknown path to the app), so check the type.
+        final type = response.headers.get('content-type') ?? '';
+        if (!response.ok || type.startsWith('text/html')) return null;
         final buffer = await response.arrayBuffer().toDart;
         return buffer.toDart.asUint8List();
       } catch (_) {

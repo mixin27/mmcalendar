@@ -52,9 +52,16 @@ class SettingsSubPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return BlocConsumer<SettingsBloc, SettingsState>(
+      listenWhen: (previous, current) =>
+          current is SettingsError ||
+          (current is SettingsLoaded &&
+              current.saveError != null &&
+              current != previous),
       listener: (context, state) {
         if (state is SettingsError) {
           context.showToast(state.message, kind: AppToastKind.error);
+        } else if (state is SettingsLoaded && state.saveError != null) {
+          context.showToast(state.saveError!, kind: AppToastKind.error);
         }
       },
       builder: (context, state) {

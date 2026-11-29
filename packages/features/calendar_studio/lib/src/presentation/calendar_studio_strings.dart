@@ -1,6 +1,13 @@
 /// Studio's English UI strings for the tools added in the v3 redesign, kept
 /// in one place so they can move to localisation later.
 abstract final class StudioStrings {
+  // Loading the dashboard.
+  static const loadFailed = "Couldn't open your calendars";
+  static const loadFailedDetail =
+      'Your browser may be blocking storage for this site. Try again, '
+      'or reload the page.';
+  static const tryAgain = 'Try again';
+
   // Contextual bar.
   static const editText = 'Edit text';
   static const smallerText = 'Smaller text';

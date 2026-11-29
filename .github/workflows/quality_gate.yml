@@ -28,6 +28,11 @@ jobs:
           flutter-version: 3.50.0
           cache: true
 
+      # The web app serves drift_worker.js and sqlite3.wasm as committed;
+      # they must match the drift and sqlite3 versions in pubspec.lock.
+      - name: Web database files match pubspec.lock
+        run: ./scripts/web/update_drift_assets.sh --check
+
       - name: Create firebase_options.dart from secret
         run: echo "${{ secrets.FIREBASE_OPTIONS_BASE64 }}" | base64 -d > apps/myanmar_calendar/lib/firebase_options.dart
 

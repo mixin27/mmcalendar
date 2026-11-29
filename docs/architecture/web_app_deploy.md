@@ -46,3 +46,21 @@ When the web app's URL changes:
 - COOP/COEP headers. drift picks a slower storage option without them (see
   `DriftWebOptions` in `app_database.dart`), and they could block third-party
   scripts.
+
+## Browser storage
+
+The web app keeps everything (settings, events, notes, Studio projects) in the
+browser, in a SQLite database run by drift (`web/sqlite3.wasm` and
+`web/drift_worker.js`), with Studio photos in IndexedDB.
+
+- `drift_worker.js` and `sqlite3.wasm` must match the drift and sqlite3 versions
+  in `pubspec.lock`. After upgrading either package, run
+  `./scripts/web/update_drift_assets.sh` and commit the result. The Quality Gate
+  runs the same script with `--check`.
+- Browser storage belongs to one domain. Data saved on the old Netlify address
+  (`myanmarcalendar.kyawzayartun.com`) stays there. To move it, open the old
+  address, use Settings › Privacy & Data › Backup and restore to save a backup
+  file, then restore it on `mmcalendar.kyawzayartun.com`. Studio projects have
+  their own export.
+- In a private window, or with site data blocked, the browser keeps nothing; the
+  app shows a warning banner.
