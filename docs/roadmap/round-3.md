@@ -7,11 +7,11 @@ Six features picked after 2.6.0. Each is its own PR with English and Myanmar str
 | 1 | Long-weekend planner | S–M | Done, #79 |
 | 2 | Merit diary | M | Done, #81 |
 | 3 | Share events by QR / link | M | Done, #82 |
-| 4 | Ask the calendar (AI) | M–L | On hold: needs its own plan |
+| 4 | Ask the calendar (AI) | M–L | Moved to [ideas.md](ideas.md) |
 | 5 | Interactive widgets | M–L | Done, #85 |
 | 6 | Watch app | L | Done, #83 (Apple Watch), #84 (Wear OS) |
 
-Then: release 2.7.0 (CHANGELOG, What's new cards, store text, tag and GitHub release): in progress.
+Released as 2.7.0, followed by 2.7.1 (consent off by default, privacy policy, Flutter 3.50).
 
 ---
 
@@ -29,7 +29,7 @@ Then: release 2.7.0 (CHANGELOG, What's new cards, store text, tag and GitHub rel
 - Shipped as base64url JSON rather than the `.ics` VEVENT first planned: shorter in a QR code and carries Myanmar repeats as they are.
 
 ## 4. Ask the calendar (AI): on hold
-First idea, kept for the dedicated plan:
+Moved to [ideas.md](ideas.md). First idea, kept for the dedicated plan:
 - Search page "Ask", behind a Remote Config flag (off by default, like Studio's AI).
 - Firebase AI (Gemini), as Calendar Studio uses; the model reads the question and the app answers with its own calendar code (date conversion, holidays, good days, long weekends, moon phases).
 - Only calendar facts are sent, never the user's events, notes or merit entries.
