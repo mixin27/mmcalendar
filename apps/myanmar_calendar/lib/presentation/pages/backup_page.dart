@@ -230,6 +230,7 @@ class _BackupPageState extends State<BackupPage> {
                   value: n(s.customHolidays),
                 ),
                 AppRow(title: l10n.meritDiaryTitle, value: n(s.merit)),
+                AppRow(title: l10n.peopleTitle, value: n(s.people)),
               ],
             ),
             const SizedBox(height: 18),

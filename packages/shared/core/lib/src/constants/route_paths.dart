@@ -71,6 +71,7 @@ class RoutePaths {
   static const String calendarConfig = 'calendar-config';
   static const String displayPreferences = 'display-preferences';
   static const String skyLocation = 'location';
+  static const String people = 'people';
   static const String calendarGrid = 'calendar-grid';
   static const String customColors = 'custom-colors';
   static const String appUpdate = 'app-update';

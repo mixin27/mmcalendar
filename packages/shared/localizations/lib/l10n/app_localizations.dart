@@ -5969,6 +5969,132 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Sunrise {rise} · Sunset {set}'**
   String dailySummarySun(String rise, String set);
+
+  /// Views › People title.
+  ///
+  /// In en, this message translates to:
+  /// **'People'**
+  String get peopleTitle;
+
+  /// Views list subtitle for People.
+  ///
+  /// In en, this message translates to:
+  /// **'Birthdays, ages and birth signs'**
+  String get peopleViewsSubtitle;
+
+  /// People page with nobody yet.
+  ///
+  /// In en, this message translates to:
+  /// **'Add family and friends to keep their Western and Myanmar birthdays, ages and birth signs.'**
+  String get peopleEmpty;
+
+  /// Button that adds a person.
+  ///
+  /// In en, this message translates to:
+  /// **'Add person'**
+  String get peopleAdd;
+
+  /// Title of the form for a new person.
+  ///
+  /// In en, this message translates to:
+  /// **'New person'**
+  String get personNew;
+
+  /// Title of the form for an existing person.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit person'**
+  String get personEdit;
+
+  /// Field: how the person is related.
+  ///
+  /// In en, this message translates to:
+  /// **'Relation'**
+  String get personRelation;
+
+  /// Hint for the relation field.
+  ///
+  /// In en, this message translates to:
+  /// **'Mother, friend…'**
+  String get personRelationHint;
+
+  /// Which birthday is kept; also the calendar marker category.
+  ///
+  /// In en, this message translates to:
+  /// **'Birthday'**
+  String get birthday;
+
+  /// Keep the Western birthday.
+  ///
+  /// In en, this message translates to:
+  /// **'Western'**
+  String get personCelebratesWestern;
+
+  /// Keep the Myanmar birthday.
+  ///
+  /// In en, this message translates to:
+  /// **'Myanmar'**
+  String get personCelebratesMyanmar;
+
+  /// Keep both birthdays.
+  ///
+  /// In en, this message translates to:
+  /// **'Both'**
+  String get personCelebratesBoth;
+
+  /// Switch for birthday reminders.
+  ///
+  /// In en, this message translates to:
+  /// **'Remind me'**
+  String get personRemind;
+
+  /// Footer under Remind me.
+  ///
+  /// In en, this message translates to:
+  /// **'A notification at 8 AM on each birthday it keeps.'**
+  String get personRemindFooter;
+
+  /// Age on a coming birthday.
+  ///
+  /// In en, this message translates to:
+  /// **'Turns {age}'**
+  String personTurns(String age);
+
+  /// Current age.
+  ///
+  /// In en, this message translates to:
+  /// **'{age} years old'**
+  String personAge(String age);
+
+  /// Birthday reminder body.
+  ///
+  /// In en, this message translates to:
+  /// **'Turns {age} today'**
+  String personTurnsToday(String age);
+
+  /// Confirm deleting a person.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete {name}?'**
+  String personDeleteQuestion(String name);
+
+  /// A person's Western birthday.
+  ///
+  /// In en, this message translates to:
+  /// **'{name}\'s birthday'**
+  String birthdayOf(String name);
+
+  /// A person's Myanmar birthday.
+  ///
+  /// In en, this message translates to:
+  /// **'{name}\'s Myanmar birthday'**
+  String myanmarBirthdayOf(String name);
+
+  /// Day details group of birthdays.
+  ///
+  /// In en, this message translates to:
+  /// **'Birthdays'**
+  String get birthdays;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

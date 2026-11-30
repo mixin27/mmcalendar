@@ -22,6 +22,7 @@ import '../widgets/calendar_grid.dart';
 import '../widgets/day_cells.dart';
 import '../widgets/day_details_content.dart';
 import '../widgets/home_day_sheet.dart';
+import '../widgets/birthday_markers.dart';
 
 // import '../widgets/astrology_expandable_card.dart';
 
@@ -299,9 +300,13 @@ class _CalendarHomePageState extends State<CalendarHomePage>
     final endOfMonth = DateTime(month.year, month.month + 1, 0);
     final startDate = startOfMonth.subtract(const Duration(days: 7));
     final endDate = endOfMonth.add(const Duration(days: 7));
-    _visibleEventsStream = _eventMarkersPort.watchEventMarkers(
-      startDate: startDate,
-      endDate: endDate,
+    _visibleEventsStream = withBirthdayMarkers(
+      _eventMarkersPort.watchEventMarkers(
+        startDate: startDate,
+        endDate: endDate,
+      ),
+      peopleRepository?.watchBirthdays(startDate, endDate),
+      AppLocalizations.of(context),
     );
     return _visibleEventsStream!;
   }

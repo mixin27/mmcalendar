@@ -28,6 +28,7 @@ export 'src/utils/buddhist_lent.dart';
 export 'src/utils/sky_city.dart';
 export 'src/utils/sky_times.dart';
 export 'src/utils/myanmar_recurrence.dart';
+export 'src/utils/birth_details.dart';
 export 'src/utils/myanmar_date_picker.dart';
 export 'src/utils/translate_numbers.dart';
 export 'src/utils/calendar_format.dart';

@@ -95,6 +95,15 @@ Future<void> _seed(AppDatabase db) async {
       createdAt: _t,
     ),
   );
+  await db.peopleDao.add(
+    PeopleCompanion.insert(
+      name: 'Daw Mya',
+      birthDate: '1960-03-16',
+      afternoon: const Value(true),
+      relation: const Value('Mother'),
+      createdAt: _t,
+    ),
+  );
 }
 
 void main() {
@@ -116,6 +125,7 @@ void main() {
     expect(file.summary.notes, 1);
     expect(file.summary.customHolidays, 1);
     expect(file.summary.merit, 1);
+    expect(file.summary.people, 1);
     expect(file.settings, {'holiday_reminders_sabbath': true});
     expect(file.createdAt, _t);
   });
@@ -148,6 +158,10 @@ void main() {
       'Family day',
     );
     expect((await db.select(db.meritEntries).get()).single.kind, 'precepts');
+    final mother = (await db.peopleDao.all()).single;
+    expect(mother.name, 'Daw Mya');
+    expect(mother.afternoon, isTrue);
+    expect(mother.celebrates, 'both');
   });
 
   test('merging keeps what is here and skips what is already here', () async {
@@ -199,6 +213,7 @@ void main() {
     final again = await restore(AppBackup.read(backup));
     expect(again.isEmpty, isTrue);
     expect(await db.select(db.meritEntries).get(), hasLength(1));
+    expect(await db.peopleDao.all(), hasLength(1));
     expect(await db.select(db.calendarEvents).get(), hasLength(3));
     expect(await db.select(db.eventReminders).get(), hasLength(1));
   });

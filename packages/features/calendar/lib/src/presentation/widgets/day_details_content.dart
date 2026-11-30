@@ -64,7 +64,14 @@ class DayDetailsContent extends StatelessWidget {
             !eventsSnapshot.hasData;
 
         final sections = <Widget>[
-          _hero(context),
+          // Birthdays sit under the date and take no room on other days.
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              _hero(context),
+              BirthdayGroup(date: date, topSpacing: _spacing),
+            ],
+          ),
           _buddhistCalendar(context),
           if (BuddhistLent.containing(date) != null) LentGroup(date: date),
           _moonAndWeekday(context),

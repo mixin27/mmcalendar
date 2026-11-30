@@ -12,7 +12,6 @@ import '../../domain/entities/conversion_result.dart';
 import '../../domain/entities/date_arithmetic_result.dart';
 import '../../domain/entities/date_calculation_result.dart';
 import '../../domain/entities/moon_phase_result.dart';
-import '../../domain/services/birth_details.dart';
 import '../bloc/converter_bloc.dart';
 import '../bloc/converter_event.dart';
 import '../bloc/converter_state.dart';

@@ -1,4 +1,4 @@
-import 'package:converter/converter.dart';
+import 'package:shared_core/shared_core.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

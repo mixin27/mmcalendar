@@ -4428,5 +4428,119 @@
         "type": "String"
       }
     }
+  },
+  "peopleTitle": "People",
+  "@peopleTitle": {
+    "description": "Views › People title."
+  },
+  "peopleViewsSubtitle": "Birthdays, ages and birth signs",
+  "@peopleViewsSubtitle": {
+    "description": "Views list subtitle for People."
+  },
+  "peopleEmpty": "Add family and friends to keep their Western and Myanmar birthdays, ages and birth signs.",
+  "@peopleEmpty": {
+    "description": "People page with nobody yet."
+  },
+  "peopleAdd": "Add person",
+  "@peopleAdd": {
+    "description": "Button that adds a person."
+  },
+  "personNew": "New person",
+  "@personNew": {
+    "description": "Title of the form for a new person."
+  },
+  "personEdit": "Edit person",
+  "@personEdit": {
+    "description": "Title of the form for an existing person."
+  },
+  "personRelation": "Relation",
+  "@personRelation": {
+    "description": "Field: how the person is related."
+  },
+  "personRelationHint": "Mother, friend…",
+  "@personRelationHint": {
+    "description": "Hint for the relation field."
+  },
+  "birthday": "Birthday",
+  "@birthday": {
+    "description": "Which birthday is kept; also the calendar marker category."
+  },
+  "personCelebratesWestern": "Western",
+  "@personCelebratesWestern": {
+    "description": "Keep the Western birthday."
+  },
+  "personCelebratesMyanmar": "Myanmar",
+  "@personCelebratesMyanmar": {
+    "description": "Keep the Myanmar birthday."
+  },
+  "personCelebratesBoth": "Both",
+  "@personCelebratesBoth": {
+    "description": "Keep both birthdays."
+  },
+  "personRemind": "Remind me",
+  "@personRemind": {
+    "description": "Switch for birthday reminders."
+  },
+  "personRemindFooter": "A notification at 8 AM on each birthday it keeps.",
+  "@personRemindFooter": {
+    "description": "Footer under Remind me."
+  },
+  "personTurns": "Turns {age}",
+  "@personTurns": {
+    "description": "Age on a coming birthday.",
+    "placeholders": {
+      "age": {
+        "type": "String"
+      }
+    }
+  },
+  "personAge": "{age} years old",
+  "@personAge": {
+    "description": "Current age.",
+    "placeholders": {
+      "age": {
+        "type": "String"
+      }
+    }
+  },
+  "personTurnsToday": "Turns {age} today",
+  "@personTurnsToday": {
+    "description": "Birthday reminder body.",
+    "placeholders": {
+      "age": {
+        "type": "String"
+      }
+    }
+  },
+  "personDeleteQuestion": "Delete {name}?",
+  "@personDeleteQuestion": {
+    "description": "Confirm deleting a person.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "birthdayOf": "{name}'s birthday",
+  "@birthdayOf": {
+    "description": "A person's Western birthday.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "myanmarBirthdayOf": "{name}'s Myanmar birthday",
+  "@myanmarBirthdayOf": {
+    "description": "A person's Myanmar birthday.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "birthdays": "Birthdays",
+  "@birthdays": {
+    "description": "Day details group of birthdays."
   }
 }

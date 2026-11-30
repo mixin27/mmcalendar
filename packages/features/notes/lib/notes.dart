@@ -8,3 +8,5 @@ export 'src/day_notes_repository.dart';
 export 'src/notes_page.dart';
 export 'src/merit/merit_repository.dart';
 export 'src/merit/merit_widgets.dart';
+export 'src/people/people_repository.dart';
+export 'src/people/people_pages.dart';

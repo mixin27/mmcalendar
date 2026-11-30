@@ -23,6 +23,8 @@ import 'daos/day_notes_dao.dart';
 import 'tables/day_notes_table.dart';
 import 'daos/merit_dao.dart';
 import 'tables/merit_entries_table.dart';
+import 'daos/people_dao.dart';
+import 'tables/people_table.dart';
 
 part 'app_database.g.dart';
 
@@ -40,6 +42,7 @@ part 'app_database.g.dart';
     CalendarStudioTemplates,
     DayNotes,
     MeritEntries,
+    People,
   ],
   daos: [
     CalendarDao,
@@ -50,6 +53,7 @@ part 'app_database.g.dart';
     RecurringExceptionsDao,
     DayNotesDao,
     MeritDao,
+    PeopleDao,
   ],
 )
 class AppDatabase extends _$AppDatabase {
@@ -64,7 +68,7 @@ class AppDatabase extends _$AppDatabase {
   }
 
   @override
-  int get schemaVersion => 9;
+  int get schemaVersion => 10;
 
   @override
   MigrationStrategy get migration {
@@ -110,6 +114,9 @@ class AppDatabase extends _$AppDatabase {
         }
         if (from < 9) {
           await m.create(meritEntries);
+        }
+        if (from < 10) {
+          await m.create(people);
         }
       },
       beforeOpen: (details) async {

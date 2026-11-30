@@ -22,6 +22,8 @@ export 'src/database/tables/day_notes_table.dart';
 export 'src/database/daos/day_notes_dao.dart';
 export 'src/database/tables/merit_entries_table.dart';
 export 'src/database/daos/merit_dao.dart';
+export 'src/database/tables/people_table.dart';
+export 'src/database/daos/people_dao.dart';
 
 // Models
 export 'src/models/base_model.dart';

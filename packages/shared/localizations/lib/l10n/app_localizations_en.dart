@@ -3369,4 +3369,79 @@ class AppLocalizationsEn extends AppLocalizations {
   String dailySummarySun(String rise, String set) {
     return 'Sunrise $rise · Sunset $set';
   }
+
+  @override
+  String get peopleTitle => 'People';
+
+  @override
+  String get peopleViewsSubtitle => 'Birthdays, ages and birth signs';
+
+  @override
+  String get peopleEmpty => 'Add family and friends to keep their Western and Myanmar birthdays, ages and birth signs.';
+
+  @override
+  String get peopleAdd => 'Add person';
+
+  @override
+  String get personNew => 'New person';
+
+  @override
+  String get personEdit => 'Edit person';
+
+  @override
+  String get personRelation => 'Relation';
+
+  @override
+  String get personRelationHint => 'Mother, friend…';
+
+  @override
+  String get birthday => 'Birthday';
+
+  @override
+  String get personCelebratesWestern => 'Western';
+
+  @override
+  String get personCelebratesMyanmar => 'Myanmar';
+
+  @override
+  String get personCelebratesBoth => 'Both';
+
+  @override
+  String get personRemind => 'Remind me';
+
+  @override
+  String get personRemindFooter => 'A notification at 8 AM on each birthday it keeps.';
+
+  @override
+  String personTurns(String age) {
+    return 'Turns $age';
+  }
+
+  @override
+  String personAge(String age) {
+    return '$age years old';
+  }
+
+  @override
+  String personTurnsToday(String age) {
+    return 'Turns $age today';
+  }
+
+  @override
+  String personDeleteQuestion(String name) {
+    return 'Delete $name?';
+  }
+
+  @override
+  String birthdayOf(String name) {
+    return '$name\'s birthday';
+  }
+
+  @override
+  String myanmarBirthdayOf(String name) {
+    return '$name\'s Myanmar birthday';
+  }
+
+  @override
+  String get birthdays => 'Birthdays';
 }
