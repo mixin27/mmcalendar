@@ -3482,4 +3482,25 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get autoBackupWeb => 'Automatic backups need the Android or iOS app. Here, use Back up now to download a file.';
+
+  @override
+  String get installApp => 'Install app';
+
+  @override
+  String get installAppSubtitle => 'Opens from your home screen and works offline';
+
+  @override
+  String get installIosTitle => 'Add to Home Screen';
+
+  @override
+  String get installIosStep1 => 'Tap the Share button in Safari\'s toolbar.';
+
+  @override
+  String get installIosStep2 => 'Choose Add to Home Screen, then Add.';
+
+  @override
+  String get installBanner => 'Install Myanmar Calendar on this device?';
+
+  @override
+  String get installBannerAction => 'Install';
 }

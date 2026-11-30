@@ -1,60 +1,92 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
+    Replaced by the `--base-href` argument of `flutter build web`.
   -->
   <base href="$FLUTTER_BASE_HREF">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A comprehensive Myanmar Calendar application with astrological information, date conversion, and beautiful UI.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Myanmar and Western dates, the moon, Sabbath days, holidays and astrology, with Calendar Studio to design and print your own calendar.">
+  <meta name="theme-color" content="#1A2E55">
 
-  <!-- iOS meta tags & icons -->
+  <!-- Installed on a home screen (iOS and Android) -->
   <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="mmcalendar">
+  <meta name="apple-mobile-web-app-title" content="MM Calendar">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
 
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.ico"/>
-
-  <script>
-    // Single Page Apps for GitHub Pages
-    // https://github.com/rafgraph/spa-github-pages
-
-    (function(l) {
-      if (l.search[1] === '/' ) {
-        var decoded = l.search.slice(1).split('&').map(function(s) {
-          return s.replace(/~and~/g, '&')
-        }).join('?');
-        window.history.replaceState(null, null,
-            l.pathname.slice(0, -1) + decoded + l.hash
-        );
-      }
-    }(window.location))
-  </script>
-
-  <title>Myanmar Calendar</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="manifest" href="manifest.json">
 
-  <!-- To connect calendar app to the Telegram client -->
-  <script src="https://telegram.org/js/telegram-web-app.js?59"></script>
+  <title>Myanmar Calendar</title>
+
+  <style>
+    /* Shown until the app's first frame covers it. */
+    html, body { margin: 0; height: 100%; background: #15203D; }
+    #splash {
+      position: fixed; inset: 0; display: flex;
+      align-items: center; justify-content: center;
+    }
+    #splash img { width: 96px; height: 96px; border-radius: 22px; }
+  </style>
+
+  <script>
+    // The browser's install offer, kept for the app's Install button
+    // (Settings, and a one-time banner). It can fire before the app loads.
+    window.mmcInstall = { prompt: null, installed: false };
+    window.addEventListener('beforeinstallprompt', function (event) {
+      event.preventDefault();
+      window.mmcInstall.prompt = event;
+    });
+    window.addEventListener('appinstalled', function () {
+      window.mmcInstall.prompt = null;
+      window.mmcInstall.installed = true;
+    });
+
+    window.addEventListener('load', function () {
+      // Offline after a first visit (app_sw.js).
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('app_sw.js').catch(function (error) {
+          console.warn('Service worker not registered:', error);
+        });
+        // On a first visit the app loads its files (CanvasKit, fonts)
+        // before the worker takes over, so tell it what was loaded; again a
+        // little later for what the app loads after starting.
+        var sendLoaded = function () {
+          navigator.serviceWorker.ready.then(function (registration) {
+            if (!registration.active) return;
+            registration.active.postMessage({
+              type: 'cache',
+              urls: performance.getEntriesByType('resource').map(function (e) {
+                return e.name;
+              }),
+            });
+          });
+        };
+        sendLoaded();
+        setTimeout(sendLoaded, 15000);
+      }
+      // Ask the browser not to clear the app's database when space runs low.
+      if (navigator.storage && navigator.storage.persist) {
+        navigator.storage.persisted().then(function (persisted) {
+          if (!persisted) navigator.storage.persist();
+        });
+      }
+    });
+  </script>
+
+  <!-- Lets the app run inside Telegram. Deferred, and before the app's
+       bootstrap (also deferred), so it's still loaded when the app starts. -->
+  <script src="https://telegram.org/js/telegram-web-app.js?59" defer></script>
 </head>
 <body>
-  <script src="flutter_bootstrap.js" async></script>
+  <div id="splash"><img src="icons/icon-192.png" alt=""></div>
+  <script src="flutter_bootstrap.js" defer></script>
 </body>
 </html>

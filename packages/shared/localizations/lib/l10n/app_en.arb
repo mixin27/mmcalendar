@@ -4595,5 +4595,33 @@
   "autoBackupWeb": "Automatic backups need the Android or iOS app. Here, use Back up now to download a file.",
   "@autoBackupWeb": {
     "description": "Shown on the web instead of the automatic backup settings."
+  },
+  "installApp": "Install app",
+  "@installApp": {
+    "description": "Settings row on the web app: install it as an app."
+  },
+  "installAppSubtitle": "Opens from your home screen and works offline",
+  "@installAppSubtitle": {
+    "description": "Under Install app."
+  },
+  "installIosTitle": "Add to Home Screen",
+  "@installIosTitle": {
+    "description": "Sheet title with the iPhone/iPad steps."
+  },
+  "installIosStep1": "Tap the Share button in Safari's toolbar.",
+  "@installIosStep1": {
+    "description": "First iOS install step."
+  },
+  "installIosStep2": "Choose Add to Home Screen, then Add.",
+  "@installIosStep2": {
+    "description": "Second iOS install step."
+  },
+  "installBanner": "Install Myanmar Calendar on this device?",
+  "@installBanner": {
+    "description": "One-time toast offering to install the web app."
+  },
+  "installBannerAction": "Install",
+  "@installBannerAction": {
+    "description": "Toast action that installs the web app."
   }
 }

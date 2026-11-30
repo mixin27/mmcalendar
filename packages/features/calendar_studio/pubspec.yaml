@@ -38,76 +38,21 @@ dev_dependencies:
 # Hosts reference them as `packages/calendar_studio/<family>`, resolved by
 # CalendarStudioFontCatalog.
 flutter:
-  # Only the licence texts are assets; the fonts themselves are below.
+  # The bundled fonts and their licences. They're loaded with FontLoader
+  # when Studio opens (CalendarStudioFontCatalog.ensureLoaded), not declared
+  # as pubspec fonts, so the web app doesn't download them at startup.
   assets:
-    - assets/fonts/cormorantgaramond/OFL.txt
-    - assets/fonts/fraunces/OFL.txt
-    - assets/fonts/bricolagegrotesque/OFL.txt
-    - assets/fonts/spacegrotesk/OFL.txt
-    - assets/fonts/spectral/OFL.txt
-    - assets/fonts/librecaslontext/OFL.txt
-    - assets/fonts/lora/OFL.txt
-    - assets/fonts/sora/OFL.txt
-    - assets/fonts/italiana/OFL.txt
-    - assets/fonts/newsreader/OFL.txt
-    - assets/fonts/crimsonpro/OFL.txt
-    - assets/fonts/petrona/OFL.txt
-    - assets/fonts/bitter/OFL.txt
-    - assets/fonts/notoserifmyanmar/OFL.txt
-  fonts:
-    - family: Cormorant Garamond
-      fonts:
-        - asset: assets/fonts/cormorantgaramond/CormorantGaramond-Variable.ttf
-        - asset: assets/fonts/cormorantgaramond/CormorantGaramond-Italic-Variable.ttf
-          style: italic
-    - family: Fraunces
-      fonts:
-        - asset: assets/fonts/fraunces/Fraunces-Variable.ttf
-        - asset: assets/fonts/fraunces/Fraunces-Italic-Variable.ttf
-          style: italic
-    - family: Bricolage Grotesque
-      fonts:
-        - asset: assets/fonts/bricolagegrotesque/BricolageGrotesque-Variable.ttf
-    - family: Space Grotesk
-      fonts:
-        - asset: assets/fonts/spacegrotesk/SpaceGrotesk-Variable.ttf
-    - family: Spectral
-      fonts:
-        - asset: assets/fonts/spectral/Spectral-Regular.ttf
-        - asset: assets/fonts/spectral/Spectral-Italic.ttf
-          style: italic
-        - asset: assets/fonts/spectral/Spectral-Bold.ttf
-          weight: 700
-    - family: Libre Caslon Text
-      fonts:
-        - asset: assets/fonts/librecaslontext/LibreCaslonText-Variable.ttf
-    - family: Lora
-      fonts:
-        - asset: assets/fonts/lora/Lora-Variable.ttf
-    - family: Sora
-      fonts:
-        - asset: assets/fonts/sora/Sora-Variable.ttf
-    - family: Italiana
-      fonts:
-        - asset: assets/fonts/italiana/Italiana-Regular.ttf
-    - family: Newsreader
-      fonts:
-        - asset: assets/fonts/newsreader/Newsreader-Variable.ttf
-        - asset: assets/fonts/newsreader/Newsreader-Italic-Variable.ttf
-          style: italic
-    - family: Crimson Pro
-      fonts:
-        - asset: assets/fonts/crimsonpro/CrimsonPro-Variable.ttf
-    - family: Petrona
-      fonts:
-        - asset: assets/fonts/petrona/Petrona-Variable.ttf
-    - family: Bitter
-      fonts:
-        - asset: assets/fonts/bitter/Bitter-Variable.ttf
-    - family: Noto Serif Myanmar
-      fonts:
-        - asset: assets/fonts/notoserifmyanmar/NotoSerifMyanmar-Regular.ttf
-        - asset: assets/fonts/notoserifmyanmar/NotoSerifMyanmar-SemiBold.ttf
-          weight: 600
-        - asset: assets/fonts/notoserifmyanmar/NotoSerifMyanmar-Bold.ttf
-          weight: 700
+    - assets/fonts/bitter/
+    - assets/fonts/bricolagegrotesque/
+    - assets/fonts/cormorantgaramond/
+    - assets/fonts/crimsonpro/
+    - assets/fonts/fraunces/
+    - assets/fonts/italiana/
+    - assets/fonts/librecaslontext/
+    - assets/fonts/lora/
+    - assets/fonts/newsreader/
+    - assets/fonts/notoserifmyanmar/
+    - assets/fonts/petrona/
+    - assets/fonts/sora/
+    - assets/fonts/spacegrotesk/
+    - assets/fonts/spectral/
