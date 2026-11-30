@@ -40,7 +40,7 @@ class AppConstants {
   static const String privacyPolicyMarkdown = '''
 # Privacy Policy
 
-**Last updated: 18 November 2026** · Applies to Myanmar Calendar 2.7 and later on Android, iOS, Apple Watch, Wear OS and the web.
+**Last updated: 30 November 2026** · Applies to Myanmar Calendar 2.7 and later on Android, iOS, Apple Watch, Wear OS and the web.
 
 Myanmar Calendar ("the app", "we") is made by Kyaw Zayar Tun. This policy explains what the app keeps on your device, what it sends and to whom, and the choices you have. In short: your events, notes and merit diary stay on your device unless you share them yourself; analytics and crash reports are off until you turn them on; there are no ads and we never sell data.
 
@@ -52,9 +52,10 @@ The app stores the following in a database on your device (in the browser's stor
 
 - Your events: titles, dates and times, notes, locations, categories, repeats, reminders and whether they are done
 - Day notes and merit diary entries
+- People you add: their names, birth dates, relation and birthday reminder choices
 - Custom holidays and reminder choices (Sabbath reminders, holiday reminders, the daily summary)
 - Calendar Studio projects, templates and the photos you add to them
-- Your settings: languages, theme, layout, widget styles and the like
+- Your settings: languages, theme, layout, widget styles, the city you pick for sunrise and moon times, and the like
 
 We have no servers that receive this data, and we cannot see it. The app does not add its own encryption to this database; it is protected by your device's security (screen lock and app sandbox). Deleting an event or note removes it; uninstalling the app removes everything it stored.
 
@@ -74,7 +75,9 @@ Event reminders, Sabbath and holiday reminders and the daily summary are local n
 
 Some features send data only when you use them, and only where you send it:
 
-- **Backup** (Settings › Privacy & Data › Backup and restore) makes one file with your events, reminders, repeats, categories, custom holidays, day notes, merit entries and reminder choices. The file is not encrypted. It goes wherever you save or send it (for example Files, Google Drive or iCloud), and anyone with the file can read it.
+- **Backup** (Settings › Privacy & Data › Backup and restore) makes one file with your events, reminders, repeats, categories, custom holidays, day notes, merit entries, people and reminder choices. The file is not encrypted. It goes wherever you save or send it (for example Files, Google Drive or iCloud), and anyone with the file can read it.
+
+- **Automatic backups**, if you turn them on, write the same file to a folder you choose (for example Google Drive, iCloud Drive or a folder on your phone) when you open the app and one is due, keeping the newest five. The files go only to that folder, which belongs to you and your storage provider; we never receive them. You can turn automatic backups off or delete the files at any time.
 - **.ics export and import** move events to and from other calendar apps, using files you pick.
 - **Sharing an event** creates a link, a QR code or an .ics file that contains the event's title, date, time, notes, location, category name and repeat. Anyone you give it to can read those details. The link opens in Myanmar Calendar; it is not stored on any server.
 - **Sharing a day** creates an image or text of the date, Myanmar date, moon, holidays and astrology. It contains no events or notes.

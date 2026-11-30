@@ -2334,7 +2334,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get backupRestore => 'Restore from a backup';
 
   @override
-  String get backupFooter => 'Saves your events, categories, notes, custom holidays and holiday reminder choices in one file. Keep it somewhere safe, such as Google Drive or iCloud, to restore on a new phone. Calendar Studio projects have their own export.';
+  String get backupFooter => 'Saves your events, categories, notes, merit diary, people, custom holidays and holiday reminder choices in one file. Keep it somewhere safe, such as Google Drive or iCloud, to restore on a new phone. Calendar Studio projects have their own export.';
 
   @override
   String get backupIcs => 'Export events to other calendars';
@@ -3444,4 +3444,42 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get birthdays => 'Birthdays';
+
+  @override
+  String get autoBackupTitle => 'Back up automatically';
+
+  @override
+  String autoBackupFooter(String count) {
+    return 'A backup goes to a folder you choose, such as Google Drive or iCloud Drive, when one is due and you open the app. The newest $count are kept; files you saved yourself are left alone.';
+  }
+
+  @override
+  String get autoBackupFolder => 'Folder';
+
+  @override
+  String get autoBackupChooseFolder => 'Choose folder';
+
+  @override
+  String get autoBackupWeekly => 'Weekly';
+
+  @override
+  String get autoBackupMonthly => 'Monthly';
+
+  @override
+  String get autoBackupLast => 'Last backup';
+
+  @override
+  String get autoBackupNever => 'Not yet';
+
+  @override
+  String get autoBackupFailed => 'Couldn\'t save to the folder. Choose it again.';
+
+  @override
+  String get autoBackupRestore => 'Restore from an automatic backup';
+
+  @override
+  String get autoBackupNone => 'No automatic backups in this folder yet.';
+
+  @override
+  String get autoBackupWeb => 'Automatic backups need the Android or iOS app. Here, use Back up now to download a file.';
 }

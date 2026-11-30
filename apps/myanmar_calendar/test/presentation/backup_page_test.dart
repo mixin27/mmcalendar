@@ -6,8 +6,10 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integrations_database/integrations_database.dart';
 import 'package:mmcalendar/presentation/pages/backup_page.dart';
+import 'package:mmcalendar/services/auto_backup.dart';
 import 'package:myanmar_calendar_dart/myanmar_calendar_dart.dart';
 import 'package:shared_core/shared_core.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_localizations/shared_localizations.dart';
 import 'package:shared_ui_kit/shared_ui_kit.dart';
 
@@ -32,7 +34,7 @@ void main() {
   });
   tearDown(() => db.close());
 
-  Future<void> pump(WidgetTester tester) async {
+  Future<void> pump(WidgetTester tester, {AutoBackup? auto}) async {
     tester.view
       ..devicePixelRatio = 1
       ..physicalSize = const Size(390, 1200);
@@ -53,6 +55,7 @@ void main() {
           today: DateTime(2026, 11, 5),
           saveFile: (bytes, name, _) async => saved[name] = bytes,
           pickFile: (_) async => toPick,
+          autoBackup: auto,
         ),
       ),
     );
@@ -122,4 +125,90 @@ void main() {
       findsOneWidget,
     );
   });
+
+  testWidgets('without automatic backups (the web) it says to download', (
+    tester,
+  ) async {
+    await pump(tester);
+    expect(find.byKey(const ValueKey('auto-backup-web')), findsOneWidget);
+    expect(find.byKey(const ValueKey('auto-backup-switch')), findsNothing);
+  });
+
+  testWidgets('automatic backups: on, first backup, restore from one', (
+    tester,
+  ) async {
+    SharedPreferences.setMockInitialValues({});
+    final folder = _MemoryFolder();
+    final auto = AutoBackup(
+      preferences: (await tester.runAsync(SharedPreferences.getInstance))!,
+      folder: folder,
+      export: () => AutoBackup.exportApp(db),
+      clock: () => DateTime(2026, 11, 5, 9, 30),
+    );
+    await pump(tester, auto: auto);
+    expect(find.byKey(const ValueKey('auto-backup-folder')), findsNothing);
+
+    await tapAndWait(tester, find.byKey(const ValueKey('auto-backup-switch')));
+    expect(folder.files.keys, [
+      'myanmar-calendar-auto-2026-11-05-0930.mmcbackup',
+    ]);
+    await tester.pumpAndSettle();
+    expect(find.text('Backups'), findsOneWidget);
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('auto-backup-last')),
+        matching: find.textContaining('5 Nov 2026'),
+      ),
+      findsOneWidget,
+    );
+
+    await tester.runAsync(() => db.delete(db.calendarEvents).go());
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('auto-backup-restore')),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tapAndWait(tester, find.byKey(const ValueKey('auto-backup-restore')));
+    await tester.pumpAndSettle();
+    await tapAndWait(
+      tester,
+      find.byKey(
+        const ValueKey(
+          'auto-backup-myanmar-calendar-auto-2026-11-05-0930.mmcbackup',
+        ),
+      ),
+    );
+    await tapAndWait(tester, find.byKey(const ValueKey('backup-merge')));
+    final titles = await tester.runAsync(
+      () async =>
+          (await db.select(db.calendarEvents).get()).map((e) => e.title),
+    );
+    expect(titles, ['Dentist']);
+  });
+}
+
+class _MemoryFolder implements BackupFolder {
+  final files = <String, Uint8List>{};
+
+  @override
+  Future<({String id, String name})?> pick() async =>
+      (id: 'tree://backups', name: 'Backups');
+
+  @override
+  Future<String?> name(String id) async => 'Backups';
+
+  @override
+  Future<List<BackupFolderFile>> list(String id) async => [
+    for (final n in files.keys) BackupFolderFile(n, DateTime(2026)),
+  ];
+
+  @override
+  Future<void> write(String id, String name, Uint8List bytes) async =>
+      files[name] = bytes;
+
+  @override
+  Future<Uint8List> read(String id, String name) async => files[name]!;
+
+  @override
+  Future<void> delete(String id, String name) async => files.remove(name);
 }

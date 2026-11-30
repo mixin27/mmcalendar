@@ -4191,7 +4191,7 @@ abstract class AppLocalizations {
   /// Explains backups.
   ///
   /// In en, this message translates to:
-  /// **'Saves your events, categories, notes, custom holidays and holiday reminder choices in one file. Keep it somewhere safe, such as Google Drive or iCloud, to restore on a new phone. Calendar Studio projects have their own export.'**
+  /// **'Saves your events, categories, notes, merit diary, people, custom holidays and holiday reminder choices in one file. Keep it somewhere safe, such as Google Drive or iCloud, to restore on a new phone. Calendar Studio projects have their own export.'**
   String get backupFooter;
 
   /// Saves events as an .ics file.
@@ -6095,6 +6095,78 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Birthdays'**
   String get birthdays;
+
+  /// Backup page group and switch.
+  ///
+  /// In en, this message translates to:
+  /// **'Back up automatically'**
+  String get autoBackupTitle;
+
+  /// Footer under automatic backups.
+  ///
+  /// In en, this message translates to:
+  /// **'A backup goes to a folder you choose, such as Google Drive or iCloud Drive, when one is due and you open the app. The newest {count} are kept; files you saved yourself are left alone.'**
+  String autoBackupFooter(String count);
+
+  /// Row: the backup folder.
+  ///
+  /// In en, this message translates to:
+  /// **'Folder'**
+  String get autoBackupFolder;
+
+  /// Value when no folder is set.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose folder'**
+  String get autoBackupChooseFolder;
+
+  /// Every week.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekly'**
+  String get autoBackupWeekly;
+
+  /// Every month.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly'**
+  String get autoBackupMonthly;
+
+  /// Row: when the last automatic backup was made.
+  ///
+  /// In en, this message translates to:
+  /// **'Last backup'**
+  String get autoBackupLast;
+
+  /// No automatic backup yet.
+  ///
+  /// In en, this message translates to:
+  /// **'Not yet'**
+  String get autoBackupNever;
+
+  /// The last automatic backup failed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t save to the folder. Choose it again.'**
+  String get autoBackupFailed;
+
+  /// Row that lists automatic backups.
+  ///
+  /// In en, this message translates to:
+  /// **'Restore from an automatic backup'**
+  String get autoBackupRestore;
+
+  /// No files to restore.
+  ///
+  /// In en, this message translates to:
+  /// **'No automatic backups in this folder yet.'**
+  String get autoBackupNone;
+
+  /// Shown on the web instead of the automatic backup settings.
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic backups need the Android or iOS app. Here, use Back up now to download a file.'**
+  String get autoBackupWeb;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

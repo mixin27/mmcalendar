@@ -3051,7 +3051,7 @@
   "@backupRestore": {
     "description": "Opens a backup file."
   },
-  "backupFooter": "Saves your events, categories, notes, custom holidays and holiday reminder choices in one file. Keep it somewhere safe, such as Google Drive or iCloud, to restore on a new phone. Calendar Studio projects have their own export.",
+  "backupFooter": "Saves your events, categories, notes, merit diary, people, custom holidays and holiday reminder choices in one file. Keep it somewhere safe, such as Google Drive or iCloud, to restore on a new phone. Calendar Studio projects have their own export.",
   "@backupFooter": {
     "description": "Explains backups."
   },
@@ -4542,5 +4542,58 @@
   "birthdays": "Birthdays",
   "@birthdays": {
     "description": "Day details group of birthdays."
+  },
+  "autoBackupTitle": "Back up automatically",
+  "@autoBackupTitle": {
+    "description": "Backup page group and switch."
+  },
+  "autoBackupFooter": "A backup goes to a folder you choose, such as Google Drive or iCloud Drive, when one is due and you open the app. The newest {count} are kept; files you saved yourself are left alone.",
+  "@autoBackupFooter": {
+    "description": "Footer under automatic backups.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "autoBackupFolder": "Folder",
+  "@autoBackupFolder": {
+    "description": "Row: the backup folder."
+  },
+  "autoBackupChooseFolder": "Choose folder",
+  "@autoBackupChooseFolder": {
+    "description": "Value when no folder is set."
+  },
+  "autoBackupWeekly": "Weekly",
+  "@autoBackupWeekly": {
+    "description": "Every week."
+  },
+  "autoBackupMonthly": "Monthly",
+  "@autoBackupMonthly": {
+    "description": "Every month."
+  },
+  "autoBackupLast": "Last backup",
+  "@autoBackupLast": {
+    "description": "Row: when the last automatic backup was made."
+  },
+  "autoBackupNever": "Not yet",
+  "@autoBackupNever": {
+    "description": "No automatic backup yet."
+  },
+  "autoBackupFailed": "Couldn't save to the folder. Choose it again.",
+  "@autoBackupFailed": {
+    "description": "The last automatic backup failed."
+  },
+  "autoBackupRestore": "Restore from an automatic backup",
+  "@autoBackupRestore": {
+    "description": "Row that lists automatic backups."
+  },
+  "autoBackupNone": "No automatic backups in this folder yet.",
+  "@autoBackupNone": {
+    "description": "No files to restore."
+  },
+  "autoBackupWeb": "Automatic backups need the Android or iOS app. Here, use Back up now to download a file.",
+  "@autoBackupWeb": {
+    "description": "Shown on the web instead of the automatic backup settings."
   }
 }

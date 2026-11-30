@@ -12,6 +12,8 @@ import 'package:shared_core/shared_core.dart';
 import 'package:shared_localizations/shared_localizations.dart';
 import 'package:shared_ui_kit/shared_ui_kit.dart';
 
+import '../../services/auto_backup.dart';
+
 /// Saves a file: the share sheet on phones (Files, Drive, iCloud...), a
 /// save dialog or a download elsewhere.
 typedef BackupFileSaver =
@@ -30,6 +32,7 @@ class BackupPage extends StatefulWidget {
     this.saveFile,
     this.pickFile,
     this.today,
+    this.autoBackup,
   });
 
   /// The app database when null.
@@ -40,6 +43,9 @@ class BackupPage extends StatefulWidget {
   /// For file names; now when null.
   final DateTime? today;
 
+  /// The app's automatic backups when null (none on the web).
+  final AutoBackup? autoBackup;
+
   @override
   State<BackupPage> createState() => _BackupPageState();
 }
@@ -48,6 +54,12 @@ class _BackupPageState extends State<BackupPage> {
   bool _busy = false;
 
   AppDatabase get _db => widget.database ?? GetIt.instance<AppDatabase>();
+
+  AutoBackup? get _auto =>
+      widget.autoBackup ??
+      (GetIt.instance.isRegistered<AutoBackup>()
+          ? GetIt.instance<AutoBackup>()
+          : null);
 
   static bool get _phone =>
       !kIsWeb &&
@@ -134,6 +146,76 @@ class _BackupPageState extends State<BackupPage> {
   Future<void> _restore() => _run(() async {
     final bytes = await _pick(AppBackup.extension);
     if (bytes == null || !mounted) return;
+    await _restoreBytes(bytes);
+  });
+
+  /// Lists the automatic backups in the folder, newest first; the one
+  /// picked is restored like any backup file.
+  Future<void> _restoreAutomatic(AutoBackup auto) async {
+    if (_busy) return;
+    final List<BackupFolderFile> files;
+    try {
+      files = await auto.automaticFiles();
+    } on Object {
+      if (mounted) {
+        context.showToast(
+          AppLocalizations.of(context)!.autoBackupFailed,
+          kind: AppToastKind.error,
+        );
+      }
+      return;
+    }
+    if (!mounted) return;
+    final l10n = AppLocalizations.of(context)!;
+    if (files.isEmpty) {
+      context.showToast(l10n.autoBackupNone);
+      return;
+    }
+    final format = context.calendarFormat;
+    final picked = await showAppSheet<BackupFolderFile>(
+      context: context,
+      title: l10n.autoBackupRestore,
+      cancelLabel: l10n.cancel,
+      useRootNavigator: true,
+      builder: (sheetContext) => SingleChildScrollView(
+        padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
+        child: AppGroup(
+          children: [
+            for (final f in files)
+              AppRow(
+                key: ValueKey('auto-backup-${f.name}'),
+                icon: AppIcons.backup,
+                iconColor: const Color(0xFF4C5BD4),
+                title: _when(format, _madeAt(f)),
+                subtitle: f.name,
+                chevron: true,
+                onTap: () => Navigator.of(sheetContext).pop(f),
+              ),
+          ],
+        ),
+      ),
+    );
+    if (picked == null || !mounted) return;
+    await _run(() async => _restoreBytes(await auto.read(picked)));
+  }
+
+  /// When an automatic file was made: from its name, else its date.
+  static DateTime _madeAt(BackupFolderFile f) {
+    final m = RegExp(
+      r'(\d{4})-(\d{2})-(\d{2})-(\d{2})(\d{2})',
+    ).firstMatch(f.name);
+    if (m == null) return f.modified;
+    final [y, mo, d, h, mi] = [
+      for (var i = 1; i <= 5; i++) int.parse(m.group(i)!),
+    ];
+    return DateTime(y, mo, d, h, mi);
+  }
+
+  String _when(CalendarFormat format, DateTime d) =>
+      '${format.dayMonth(d)} ${format.westernNumber(d.year)} · '
+      '${TimeOfDay.fromDateTime(d).format(context)}';
+
+  Future<void> _restoreBytes(Uint8List bytes) async {
     final file = AppBackup.read(bytes);
     final replace = await _askHow(file);
     if (replace == null || !mounted) return;
@@ -159,7 +241,7 @@ class _BackupPageState extends State<BackupPage> {
     if (mounted) {
       context.showToast(l10n.backupRestored, kind: AppToastKind.success);
     }
-  });
+  }
 
   /// Adds the events of an .ics file from another calendar.
   Future<void> _importIcs() => _run(() async {
@@ -285,6 +367,7 @@ class _BackupPageState extends State<BackupPage> {
             ),
           ],
         ),
+        _automatic(context, l10n),
         AppGroup(
           footer: l10n.backupIcsFooter,
           children: [
@@ -306,6 +389,91 @@ class _BackupPageState extends State<BackupPage> {
         ),
         if (_busy) const Center(child: CircularProgressIndicator()),
       ],
+    );
+  }
+
+  /// Back up automatically: on, the folder, how often, the last backup
+  /// and restoring one. On the web, a note to download instead.
+  Widget _automatic(BuildContext context, AppLocalizations l10n) {
+    final auto = _auto;
+    if (auto == null) {
+      return Padding(
+        key: const ValueKey('auto-backup-web'),
+        padding: const EdgeInsets.symmetric(horizontal: 16),
+        child: Text(
+          l10n.autoBackupWeb,
+          style: TextStyle(fontSize: 13, color: context.tokens.secondaryLabel),
+        ),
+      );
+    }
+    return ListenableBuilder(
+      listenable: auto,
+      builder: (context, _) {
+        final on = auto.enabled && auto.folderId != null;
+        final last = auto.last;
+        final format = context.calendarFormat;
+        Future<void> choose() => _run(() async {
+          await auto.chooseFolder();
+        });
+        return AppGroup(
+          label: l10n.autoBackupTitle,
+          footer: l10n.autoBackupFooter(context.uiNumber(AutoBackup.keep)),
+          children: [
+            AppRow(
+              icon: AppIcons.refresh,
+              iconColor: const Color(0xFF2F9E5B),
+              title: l10n.autoBackupTitle,
+              trailing: AppSwitch(
+                key: const ValueKey('auto-backup-switch'),
+                value: on,
+                onChanged: _busy
+                    ? null
+                    : (value) => value
+                          ? (auto.folderId == null
+                                ? choose()
+                                : _run(() => auto.setEnabled(true)))
+                          : _run(() => auto.setEnabled(false)),
+              ),
+            ),
+            if (on) ...[
+              AppRow(
+                key: const ValueKey('auto-backup-folder'),
+                title: l10n.autoBackupFolder,
+                value: auto.folderName ?? l10n.autoBackupChooseFolder,
+                subtitle: auto.failed ? l10n.autoBackupFailed : null,
+                chevron: true,
+                onTap: _busy ? null : choose,
+              ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(14, 8, 14, 8),
+                child: AppSegmented<AutoBackupFrequency>(
+                  key: const ValueKey('auto-backup-frequency'),
+                  segments: {
+                    AutoBackupFrequency.weekly: l10n.autoBackupWeekly,
+                    AutoBackupFrequency.monthly: l10n.autoBackupMonthly,
+                  },
+                  value: auto.frequency,
+                  onChanged: (value) => auto.setFrequency(value),
+                ),
+              ),
+              AppRow(
+                key: const ValueKey('auto-backup-last'),
+                title: l10n.autoBackupLast,
+                value: last == null
+                    ? l10n.autoBackupNever
+                    : _when(format, last),
+              ),
+              AppRow(
+                key: const ValueKey('auto-backup-restore'),
+                title: l10n.autoBackupRestore,
+                tone: AppRowTone.accent,
+                chevron: true,
+                onTap: _busy ? null : () => _restoreAutomatic(auto),
+              ),
+            ],
+          ],
+        );
+      },
     );
   }
 }

@@ -2293,7 +2293,7 @@ class AppLocalizationsMy extends AppLocalizations {
   String get backupRestore => 'အရန်ဖိုင်မှ ပြန်ယူရန်';
 
   @override
-  String get backupFooter => 'ပွဲများ၊ အမျိုးအစားများ၊ မှတ်စုများ၊ ကိုယ်ပိုင် ရုံးပိတ်ရက်များနှင့် ရုံးပိတ်ရက် သတိပေးချက် ရွေးချယ်မှုများကို ဖိုင်တစ်ခုတည်းတွင် သိမ်းသည်။ ဖုန်းအသစ်တွင် ပြန်ယူနိုင်ရန် Google Drive သို့မဟုတ် iCloud ကဲ့သို့ လုံခြုံသောနေရာတွင် သိမ်းထားပါ။ Calendar Studio ပရောဂျက်များကို သီးခြား ထုတ်ယူနိုင်သည်။';
+  String get backupFooter => 'ပွဲများ၊ အမျိုးအစားများ၊ မှတ်စုများ၊ ကုသိုလ်မှတ်တမ်း၊ လူများ၊ ကိုယ်ပိုင် ရုံးပိတ်ရက်များနှင့် ရုံးပိတ်ရက် သတိပေးချက် ရွေးချယ်မှုများကို ဖိုင်တစ်ခုတည်းတွင် သိမ်းသည်။ ဖုန်းအသစ်တွင် ပြန်ယူနိုင်ရန် Google Drive သို့မဟုတ် iCloud ကဲ့သို့ လုံခြုံသောနေရာတွင် သိမ်းထားပါ။ Calendar Studio ပရောဂျက်များကို သီးခြား ထုတ်ယူနိုင်သည်။';
 
   @override
   String get backupIcs => 'ပွဲများကို အခြားပြက္ခဒိန်များသို့ ထုတ်ရန်';
@@ -3377,4 +3377,42 @@ class AppLocalizationsMy extends AppLocalizations {
 
   @override
   String get birthdays => 'မွေးနေ့များ';
+
+  @override
+  String get autoBackupTitle => 'အလိုအလျောက် အရန်သိမ်းရန်';
+
+  @override
+  String autoBackupFooter(String count) {
+    return 'သင်ရွေးထားသော Google Drive သို့မဟုတ် iCloud Drive ကဲ့သို့ ဖိုင်တွဲထဲသို့ အချိန်ရောက်ပြီး အက်ပ်ဖွင့်သည့်အခါ အရန်ဖိုင် သိမ်းပေးပါမည်။ နောက်ဆုံး $count ခုကို ထားရှိပြီး သင်ကိုယ်တိုင် သိမ်းထားသော ဖိုင်များကို မထိပါ။';
+  }
+
+  @override
+  String get autoBackupFolder => 'ဖိုင်တွဲ';
+
+  @override
+  String get autoBackupChooseFolder => 'ဖိုင်တွဲ ရွေးရန်';
+
+  @override
+  String get autoBackupWeekly => 'အပတ်စဉ်';
+
+  @override
+  String get autoBackupMonthly => 'လစဉ်';
+
+  @override
+  String get autoBackupLast => 'နောက်ဆုံး အရန်သိမ်းချိန်';
+
+  @override
+  String get autoBackupNever => 'မရှိသေး';
+
+  @override
+  String get autoBackupFailed => 'ဖိုင်တွဲထဲ မသိမ်းနိုင်ပါ။ ဖိုင်တွဲကို ပြန်ရွေးပါ။';
+
+  @override
+  String get autoBackupRestore => 'အလိုအလျောက် အရန်ဖိုင်မှ ပြန်ယူရန်';
+
+  @override
+  String get autoBackupNone => 'ဤဖိုင်တွဲတွင် အလိုအလျောက် အရန်ဖိုင် မရှိသေးပါ။';
+
+  @override
+  String get autoBackupWeb => 'အလိုအလျောက် အရန်သိမ်းခြင်းသည် Android သို့မဟုတ် iOS အက်ပ်တွင်သာ ရပါသည်။ ဤနေရာတွင် ယခု အရန်သိမ်းရန် ဖြင့် ဖိုင်ကို ဒေါင်းလုဒ်ယူပါ။';
 }

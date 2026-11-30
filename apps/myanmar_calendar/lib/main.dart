@@ -23,6 +23,7 @@ import 'package:workmanager/workmanager.dart';
 import 'package:timezone/data/latest.dart' as tz;
 
 import 'app.dart';
+import 'services/auto_backup.dart';
 import 'config/bloc_observer.dart';
 import 'config/di_setup.dart' as app_di;
 import 'firebase_options.dart';
@@ -115,7 +116,18 @@ Future<void> _prewarmCalendarStartupData() async {
   }
 }
 
+/// Kept so it keeps listening: writes an automatic backup when one is due
+/// and the app comes back to the front.
+AppLifecycleListener? _autoBackupListener;
+
 Future<void> _runPostLaunchInitialization() async {
+  if (app_di.getIt.isRegistered<AutoBackup>()) {
+    final autoBackup = app_di.getIt<AutoBackup>();
+    unawaited(autoBackup.runIfDue());
+    _autoBackupListener ??= AppLifecycleListener(
+      onResume: () => unawaited(autoBackup.runIfDue()),
+    );
+  }
   try {
     tz.initializeTimeZones();
   } catch (error) {
