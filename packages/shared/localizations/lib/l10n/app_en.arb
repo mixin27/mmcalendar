@@ -3610,6 +3610,62 @@
   "@whatsNewWatchBody_270": {
     "description": "Feature description. (2.7.0)"
   },
+  "whatsNewLentTitle_280": "Buddhist Lent",
+  "@whatsNewLentTitle_280": {
+    "description": "Feature title. (2.8.0)"
+  },
+  "whatsNewLentBody_280": "See which day of Lent it is, the Sabbath days left and the key days ahead, on Home and in Views › Buddhist Lent.",
+  "@whatsNewLentBody_280": {
+    "description": "Feature description. (2.8.0)"
+  },
+  "whatsNewLentAction_280": "Open Lent",
+  "@whatsNewLentAction_280": {
+    "description": "Feature button. (2.8.0)"
+  },
+  "whatsNewSkyTimesTitle_280": "Sun and moon times",
+  "@whatsNewSkyTimesTitle_280": {
+    "description": "Feature title. (2.8.0)"
+  },
+  "whatsNewSkyTimesBody_280": "Pick your city to see sunrise, sunset, moonrise and moonset in day details, and dawn on Sabbath days. No location permission needed.",
+  "@whatsNewSkyTimesBody_280": {
+    "description": "Feature description. (2.8.0)"
+  },
+  "whatsNewSkyTimesAction_280": "Choose a city",
+  "@whatsNewSkyTimesAction_280": {
+    "description": "Feature button. (2.8.0)"
+  },
+  "whatsNewPeopleTitle_280": "People and birthdays",
+  "@whatsNewPeopleTitle_280": {
+    "description": "Feature title. (2.8.0)"
+  },
+  "whatsNewPeopleBody_280": "Keep family and friends with their birth dates: ages, birth signs, and reminders for Western and Myanmar birthdays.",
+  "@whatsNewPeopleBody_280": {
+    "description": "Feature description. (2.8.0)"
+  },
+  "whatsNewPeopleAction_280": "Add someone",
+  "@whatsNewPeopleAction_280": {
+    "description": "Feature button. (2.8.0)"
+  },
+  "whatsNewAutoBackupTitle_280": "Automatic backups",
+  "@whatsNewAutoBackupTitle_280": {
+    "description": "Feature title. (2.8.0)"
+  },
+  "whatsNewAutoBackupBody_280": "Pick a folder once, on your phone or in Google Drive or iCloud Drive, and a backup is saved there every week or month.",
+  "@whatsNewAutoBackupBody_280": {
+    "description": "Feature description. (2.8.0)"
+  },
+  "whatsNewAutoBackupAction_280": "Turn on",
+  "@whatsNewAutoBackupAction_280": {
+    "description": "Feature button. (2.8.0)"
+  },
+  "whatsNewNewIconsTitle_280": "A fresh look",
+  "@whatsNewNewIconsTitle_280": {
+    "description": "Feature title. (2.8.0)"
+  },
+  "whatsNewNewIconsBody_280": "New, clearer icons throughout the app, with a bolder icon for the tab you're on.",
+  "@whatsNewNewIconsBody_280": {
+    "description": "Feature description. (2.8.0)"
+  },
   "notesTitle": "Notes",
   "@notesTitle": {
     "description": "Notes page title."

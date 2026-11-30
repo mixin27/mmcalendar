@@ -11,6 +11,9 @@ See the Myanmar and Western date of every day side by side, with the moon, Sabba
 • Year, month, week, day, Myanmar month and agenda views
 • Date converter, date difference and date arithmetic tools
 • Events with reminders, repeats and categories
+• Buddhist Lent: the day of Lent, the Sabbath days left and the key days ahead
+• Sunrise, sunset, moonrise and moonset for your city, and dawn on Sabbath days
+• People and birthdays: ages, birth signs and Mahabote, with Western and Myanmar birthday reminders
 • Home-screen widgets in five styles
 • Myanmar and English interface; calendar data in Myanmar, English, Zawgyi, Mon, Shan and Karen
 
@@ -27,6 +30,8 @@ Design your own wall, desk, social or story calendar from ready-made presets. Ed
 
 <b>Built for everyday use:</b>
 • Fast, local-first and works offline
+• Automatic weekly or monthly backups to a folder you pick, Google Drive included
+• Subscribe to Myanmar holiday calendars in Google Calendar and other calendar apps
 • Clean, modern design with light and dark themes, custom colours and app icons
 • Clear setup on first launch, and a "What's new" note after each update
 • Privacy controls with first-run consent for analytics and crash reporting

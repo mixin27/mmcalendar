@@ -1,16 +1,16 @@
 <en-US>
-• Long weekends: this year's breaks, and the days of leave that make them longer
-• Merit diary: log donations, precepts and meditation, with a Sabbath streak
-• Share an event by QR code, link or .ics file
-• Tick events done right on the Agenda and Today widgets
-• Wear OS: Myanmar dates on your watch, with a Tile and a complication
-• Analytics and crash reports stay off until you turn them on
+• Buddhist Lent: the day of Lent, Sabbath days left and key days ahead
+• Sunrise, sunset, moonrise and moonset for your city
+• People: ages, birth signs, and Western and Myanmar birthday reminders
+• Automatic weekly or monthly backups to a folder or Google Drive
+• Subscribe to Myanmar holiday calendars in Google Calendar
+• New, clearer icons
 </en-US>
 <my-MM>
-• ရုံးပိတ်ရက်ရှည်များ – ခွင့်ဘယ်နှရက်ယူလျှင် ပိုရှည်မည်ကို ကြည့်နိုင်
-• ကုသိုလ်မှတ်တမ်း – ဒါန၊ သီလ၊ ဘာဝနာ မှတ်ပြီး ဥပုသ် ဆက်တိုက် စောင့်နိုင်
-• ပွဲစဉ်ကို QR ကုဒ်၊ လင့်ခ် သို့မဟုတ် .ics ဖိုင်ဖြင့် မျှဝေနိုင်
-• Agenda နှင့် ယနေ့ widget မှ ပွဲစဉ် ပြီးကြောင်း မှတ်နိုင်
-• Wear OS – နာရီပေါ်တွင် မြန်မာ ရက်စွဲ၊ Tile နှင့် complication
-• အသုံးပြုမှုနှင့် ပြဿနာ အစီရင်ခံစာများကို သင် ဖွင့်မှသာ ပို့မည်
+• ဝါတွင်း – ဝါတွင်း ရက်၊ ကျန်သော ဥပုသ်နေ့များနှင့် အထူးနေ့များ
+• သင့်မြို့အတွက် နေထွက်၊ နေဝင်၊ လထွက်၊ လဝင် အချိန်
+• လူများ – အသက်၊ မွေးနေ့ နံနှင့် အင်္ဂလိပ်၊ မြန်မာ မွေးနေ့ သတိပေးချက်
+• ဖိုင်တွဲ သို့မဟုတ် Google Drive သို့ အပတ်စဉ်၊ လစဉ် အလိုအလျောက် အရန်သိမ်း
+• Google Calendar တွင် မြန်မာ ရုံးပိတ်ရက် ပြက္ခဒိန် စာရင်းသွင်းနိုင်
+• ပိုရှင်းလင်းသော အိုင်ကွန်အသစ်များ
 </my-MM>

@@ -12,7 +12,7 @@ Ideas that weren't picked are in [ideas.md](ideas.md).
 | 4 | People & birthdays | M | Done (#103) |
 | 5 | Holiday calendar feed | S–M | Done (#105) |
 | 6 | Auto backup | M | Done (#106) |
-| 7 | Installable web app (PWA) | S | In review |
+| 7 | Installable web app (PWA) | S | Done (#107) |
 
 ---
 

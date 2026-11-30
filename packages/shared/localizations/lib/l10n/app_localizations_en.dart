@@ -2784,6 +2784,48 @@ class AppLocalizationsEn extends AppLocalizations {
   String get whatsNewWatchBody_270 => 'Myanmar dates, holidays and the moon on Apple Watch and Wear OS, with watch-face complications.';
 
   @override
+  String get whatsNewLentTitle_280 => 'Buddhist Lent';
+
+  @override
+  String get whatsNewLentBody_280 => 'See which day of Lent it is, the Sabbath days left and the key days ahead, on Home and in Views › Buddhist Lent.';
+
+  @override
+  String get whatsNewLentAction_280 => 'Open Lent';
+
+  @override
+  String get whatsNewSkyTimesTitle_280 => 'Sun and moon times';
+
+  @override
+  String get whatsNewSkyTimesBody_280 => 'Pick your city to see sunrise, sunset, moonrise and moonset in day details, and dawn on Sabbath days. No location permission needed.';
+
+  @override
+  String get whatsNewSkyTimesAction_280 => 'Choose a city';
+
+  @override
+  String get whatsNewPeopleTitle_280 => 'People and birthdays';
+
+  @override
+  String get whatsNewPeopleBody_280 => 'Keep family and friends with their birth dates: ages, birth signs, and reminders for Western and Myanmar birthdays.';
+
+  @override
+  String get whatsNewPeopleAction_280 => 'Add someone';
+
+  @override
+  String get whatsNewAutoBackupTitle_280 => 'Automatic backups';
+
+  @override
+  String get whatsNewAutoBackupBody_280 => 'Pick a folder once, on your phone or in Google Drive or iCloud Drive, and a backup is saved there every week or month.';
+
+  @override
+  String get whatsNewAutoBackupAction_280 => 'Turn on';
+
+  @override
+  String get whatsNewNewIconsTitle_280 => 'A fresh look';
+
+  @override
+  String get whatsNewNewIconsBody_280 => 'New, clearer icons throughout the app, with a bolder icon for the tab you\'re on.';
+
+  @override
   String get notesTitle => 'Notes';
 
   @override

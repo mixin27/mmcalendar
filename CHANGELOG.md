@@ -1,3 +1,14 @@
+## [2.8.0+280] - 2026-11-30
+
+- Buddhist Lent: during Lent, Home and day details show which day of Lent it is, with progress, the next Sabbath, the Sabbaths left and the key days ahead. Views › Buddhist Lent lists this Lent's Sabbath days with your merit diary ticks. The Today widget can show a Lent line.
+- Sun and moon times: pick your city in Settings › Location (no location permission) to see sunrise, sunset, moonrise and moonset in day details, the daily summary and the Today widget, and dawn on Sabbath days.
+- People and birthdays (Views › People): add family and friends with their birth dates to see their age, birth sign and Mahabote, the next Western and Myanmar birthdays, and reminders for either. Birthdays show on the calendar and are included in backups.
+- Automatic backups (Settings › Privacy & Data › Backup): pick a folder once, on your phone, in Google Drive or in iCloud Drive, and a backup is saved there every week or month, even when the app isn't open. The newest five are kept, and Restore lists them.
+- Holiday calendars to subscribe to: Myanmar public holidays, or every holiday plus Sabbath days, in English or Myanmar, for Google Calendar, Apple Calendar and others (mmcalendar.kyawzayartun.com/subscribe).
+- New, clearer icons throughout the app and the Wear OS app, with a bolder icon for the selected tab.
+- Widgets: "English for Western Dates" now applies to home-screen widgets too.
+- Web app: install it as an app (Settings › Install app, or your browser's menu); it opens offline after your first visit and starts faster. Settings, events and Studio projects now save reliably. The web app moved to mmcalendar.kyawzayartun.com: if you used the old address, open it, back up in Settings › Privacy & Data › Backup, and restore the file here.
+
 ## [2.7.1+271] - 2026-11-18
 
 - Analytics and crash reports are off until you turn them on, during setup or in Settings › Privacy & Data. Nothing is sent before you choose.
