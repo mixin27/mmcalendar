@@ -1,0 +1,841 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Myanmar Calendar//Holiday feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Myanmar public holidays
+X-WR-CALDESC:From the Myanmar Calendar app (mmcalendar.kyawzayartun.com)
+X-WR-TIMEZONE:Asia/Yangon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+X-MMCALENDAR-YEARS:2026-2029
+BEGIN:VEVENT
+UID:holiday-newYear-20260101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday · Thursday 1 January 2026\n\nThe first day of t
+ he Gregorian year\, a public holiday in Myanmar from 2018 to 2021 and agai
+ n since 2025.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20260104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday · Sunday 4 January 2026\n\nMarks Myanmar's inde
+ pendence from British rule on 4 January 1948. Flags go up across the count
+ ry\, and many towns hold fairs and sports.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20260212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:Union Day
+DESCRIPTION:Public holiday · Thursday 12 February 2026\n\nCommemorates the
+  Panglong Agreement of 12 February 1947\, when leaders of the Bamar\, Shan
+ \, Kachin and Chin peoples agreed to form a union.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20260216@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260218
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday · Monday 16 February 2026 – Tuesday 17 Februa
+ ry 2026\n\nThe Lunar New Year\, celebrated by Chinese communities with fam
+ ily reunions\, lion dances and red envelopes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20260302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Peasants' Day
+DESCRIPTION:Public holiday · Monday 2 March 2026\n\nHonours the farmers wh
+ o grow the country's food. It falls on 2 March.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20260302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Full Moon of Tabaung
+DESCRIPTION:Public holiday · Monday 2 March 2026\n\nThe full moon of Tabau
+ ng\, the last month of the Myanmar year. Pagoda festivals are held across 
+ the country\, the best known at Shwedagon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20260327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:Resistance Day
+DESCRIPTION:Public holiday · Friday 27 March 2026\n\nRecalls the armed upr
+ ising against the Japanese occupation that began on 27 March 1945. It is a
+ lso called Armed Forces Day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20260413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260422
+SUMMARY:Thingyan and Myanmar New Year
+DESCRIPTION:Public holiday · Monday 13 April 2026 – Tuesday 21 April 202
+ 6\n\nThe water festival that ends the Myanmar year: Akyo\, Akya\, Akyat an
+ d Atat\, then New Year's Day. People splash water to wash away the old yea
+ r\, and offices stay closed through the festival and the days after New Ye
+ ar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20260430@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:Buddha Day
+DESCRIPTION:Public holiday · Thursday 30 April 2026\n\nThe full moon of Ka
+ son marks the Buddha's birth\, enlightenment and passing. People pour wate
+ r on the Bodhi trees at pagodas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20260501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday · Friday 1 May 2026\n\nInternational Workers' D
+ ay on 1 May\, honouring working people.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20260527@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260529
+SUMMARY:Eid al-Adha
+DESCRIPTION:Public holiday · Wednesday 27 May 2026 – Thursday 28 May 202
+ 6\n\nThe Muslim festival of sacrifice\, at the end of the Hajj pilgrimage.
+  Its date follows the Islamic lunar calendar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20260719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Martyrs' Day
+DESCRIPTION:Public holiday · Sunday 19 July 2026\n\nRemembers General Aung
+  San and the cabinet members assassinated on 19 July 1947. Sirens sound at
+  10:37 am\, the time of the attack.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20260729@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:Start of Buddhist Lent
+DESCRIPTION:Public holiday · Wednesday 29 July 2026\n\nThe full moon of Wa
+ so begins the three-month Buddhist Lent. Monks stay in their monasteries\,
+  and many people keep extra precepts.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20261025@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261028
+SUMMARY:Thadingyut
+DESCRIPTION:Public holiday · Sunday 25 October 2026 – Tuesday 27 October
+  2026\n\nThe full moon of Thadingyut ends the three-month Buddhist Lent. H
+ omes and pagodas are lit with candles and lanterns for three nights\, and 
+ younger people pay respects to parents\, teachers and elders.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20261108@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Diwali
+DESCRIPTION:Public holiday · Sunday 8 November 2026\n\nThe Hindu festival 
+ of lights\, celebrated with oil lamps\, sweets and prayers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20261123@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261125
+SUMMARY:Tazaungdaing
+DESCRIPTION:Public holiday · Monday 23 November 2026 – Tuesday 24 Novemb
+ er 2026\n\nThe full moon of Tazaungmon closes the robe-offering season. It
+  is a festival of lights\, with fire balloons in Taunggyi and overnight co
+ ntests weaving monks' robes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20261204@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:National Day
+DESCRIPTION:Public holiday · Friday 4 December 2026\n\nCommemorates the 19
+ 20 university students' strike against the colonial education law\, the st
+ art of the national movement. It falls on the 10th day of the waning moon 
+ of Tazaungmon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20261225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas
+DESCRIPTION:Public holiday · Friday 25 December 2026\n\nChristians celebra
+ te the birth of Jesus on 25 December.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-newYear-20270101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday · Friday 1 January 2027\n\nThe first day of the
+  Gregorian year\, a public holiday in Myanmar from 2018 to 2021 and again 
+ since 2025.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20270104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday · Monday 4 January 2027\n\nMarks Myanmar's inde
+ pendence from British rule on 4 January 1948. Flags go up across the count
+ ry\, and many towns hold fairs and sports.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-karenNewYear-20270108@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Karen New Year
+DESCRIPTION:Public holiday · Friday 8 January 2027\n\nThe Karen New Year\,
+  on the first day of the month of Pyatho\, celebrated with traditional dan
+ ces and music.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20270207@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday · Sunday 7 February 2027\n\nThe Lunar New Year\
+ , celebrated by Chinese communities with family reunions\, lion dances and
+  red envelopes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20270212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Union Day
+DESCRIPTION:Public holiday · Friday 12 February 2027\n\nCommemorates the P
+ anglong Agreement of 12 February 1947\, when leaders of the Bamar\, Shan\,
+  Kachin and Chin peoples agreed to form a union.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20270302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Peasants' Day
+DESCRIPTION:Public holiday · Tuesday 2 March 2027\n\nHonours the farmers w
+ ho grow the country's food. It falls on 2 March.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20270322@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Full Moon of Tabaung
+DESCRIPTION:Public holiday · Monday 22 March 2027\n\nThe full moon of Taba
+ ung\, the last month of the Myanmar year. Pagoda festivals are held across
+  the country\, the best known at Shwedagon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20270327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Resistance Day
+DESCRIPTION:Public holiday · Saturday 27 March 2027\n\nRecalls the armed u
+ prising against the Japanese occupation that began on 27 March 1945. It is
+  also called Armed Forces Day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20270413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270422
+SUMMARY:Thingyan and Myanmar New Year
+DESCRIPTION:Public holiday · Tuesday 13 April 2027 – Wednesday 21 April 
+ 2027\n\nThe water festival that ends the Myanmar year: Akyo\, Akya\, Akyat
+  and Atat\, then New Year's Day. People splash water to wash away the old 
+ year\, and offices stay closed through the festival and the days after New
+  Year.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20270501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday · Saturday 1 May 2027\n\nInternational Workers'
+  Day on 1 May\, honouring working people.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20270516@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270518
+SUMMARY:Eid al-Adha
+DESCRIPTION:Public holiday · Sunday 16 May 2027 – Monday 17 May 2027\n\n
+ The Muslim festival of sacrifice\, at the end of the Hajj pilgrimage. Its 
+ date follows the Islamic lunar calendar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20270520@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha Day
+DESCRIPTION:Public holiday · Thursday 20 May 2027\n\nThe full moon of Kaso
+ n marks the Buddha's birth\, enlightenment and passing. People pour water 
+ on the Bodhi trees at pagodas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20270718@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Start of Buddhist Lent
+DESCRIPTION:Public holiday · Sunday 18 July 2027\n\nThe full moon of Waso 
+ begins the three-month Buddhist Lent. Monks stay in their monasteries\, an
+ d many people keep extra precepts.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20270719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Martyrs' Day
+DESCRIPTION:Public holiday · Monday 19 July 2027\n\nRemembers General Aung
+  San and the cabinet members assassinated on 19 July 1947. Sirens sound at
+  10:37 am\, the time of the attack.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20271014@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:Thadingyut
+DESCRIPTION:Public holiday · Thursday 14 October 2027 – Saturday 16 Octo
+ ber 2027\n\nThe full moon of Thadingyut ends the three-month Buddhist Lent
+ . Homes and pagodas are lit with candles and lanterns for three nights\, a
+ nd younger people pay respects to parents\, teachers and elders.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20271029@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Diwali
+DESCRIPTION:Public holiday · Friday 29 October 2027\n\nThe Hindu festival 
+ of lights\, celebrated with oil lamps\, sweets and prayers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20271112@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271114
+SUMMARY:Tazaungdaing
+DESCRIPTION:Public holiday · Friday 12 November 2027 – Saturday 13 Novem
+ ber 2027\n\nThe full moon of Tazaungmon closes the robe-offering season. I
+ t is a festival of lights\, with fire balloons in Taunggyi and overnight c
+ ontests weaving monks' robes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20271123@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:National Day
+DESCRIPTION:Public holiday · Tuesday 23 November 2027\n\nCommemorates the 
+ 1920 university students' strike against the colonial education law\, the 
+ start of the national movement. It falls on the 10th day of the waning moo
+ n of Tazaungmon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20271225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas
+DESCRIPTION:Public holiday · Saturday 25 December 2027\n\nChristians celeb
+ rate the birth of Jesus on 25 December.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-karenNewYear-20271228@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Karen New Year
+DESCRIPTION:Public holiday · Tuesday 28 December 2027\n\nThe Karen New Yea
+ r\, on the first day of the month of Pyatho\, celebrated with traditional 
+ dances and music.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-newYear-20280101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday · Saturday 1 January 2028\n\nThe first day of t
+ he Gregorian year\, a public holiday in Myanmar from 2018 to 2021 and agai
+ n since 2025.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20280104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday · Tuesday 4 January 2028\n\nMarks Myanmar's ind
+ ependence from British rule on 4 January 1948. Flags go up across the coun
+ try\, and many towns hold fairs and sports.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20280126@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday · Wednesday 26 January 2028\n\nThe Lunar New Ye
+ ar\, celebrated by Chinese communities with family reunions\, lion dances 
+ and red envelopes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20280212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280212
+DTEND;VALUE=DATE:20280213
+SUMMARY:Union Day
+DESCRIPTION:Public holiday · Saturday 12 February 2028\n\nCommemorates the
+  Panglong Agreement of 12 February 1947\, when leaders of the Bamar\, Shan
+ \, Kachin and Chin peoples agreed to form a union.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20280302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:Peasants' Day
+DESCRIPTION:Public holiday · Thursday 2 March 2028\n\nHonours the farmers 
+ who grow the country's food. It falls on 2 March.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20280310@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:Full Moon of Tabaung
+DESCRIPTION:Public holiday · Friday 10 March 2028\n\nThe full moon of Taba
+ ung\, the last month of the Myanmar year. Pagoda festivals are held across
+  the country\, the best known at Shwedagon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20280327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280327
+DTEND;VALUE=DATE:20280328
+SUMMARY:Resistance Day
+DESCRIPTION:Public holiday · Monday 27 March 2028\n\nRecalls the armed upr
+ ising against the Japanese occupation that began on 27 March 1945. It is a
+ lso called Armed Forces Day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20280413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280422
+SUMMARY:Thingyan and Myanmar New Year
+DESCRIPTION:Public holiday · Thursday 13 April 2028 – Friday 21 April 20
+ 28\n\nThe water festival that ends the Myanmar year: Akyo\, Akya\, Akyat a
+ nd Atat\, then New Year's Day. People splash water to wash away the old ye
+ ar\, and offices stay closed through the festival and the days after New Y
+ ear.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20280501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday · Monday 1 May 2028\n\nInternational Workers' D
+ ay on 1 May\, honouring working people.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20280505@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280507
+SUMMARY:Eid al-Adha
+DESCRIPTION:Public holiday · Friday 5 May 2028 – Saturday 6 May 2028\n\n
+ The Muslim festival of sacrifice\, at the end of the Hajj pilgrimage. Its 
+ date follows the Islamic lunar calendar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20280508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Buddha Day
+DESCRIPTION:Public holiday · Monday 8 May 2028\n\nThe full moon of Kason m
+ arks the Buddha's birth\, enlightenment and passing. People pour water on 
+ the Bodhi trees at pagodas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20280706@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:Start of Buddhist Lent
+DESCRIPTION:Public holiday · Thursday 6 July 2028\n\nThe full moon of Waso
+  begins the three-month Buddhist Lent. Monks stay in their monasteries\, a
+ nd many people keep extra precepts.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20280719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280719
+DTEND;VALUE=DATE:20280720
+SUMMARY:Martyrs' Day
+DESCRIPTION:Public holiday · Wednesday 19 July 2028\n\nRemembers General A
+ ung San and the cabinet members assassinated on 19 July 1947. Sirens sound
+  at 10:37 am\, the time of the attack.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20281002@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281002
+DTEND;VALUE=DATE:20281005
+SUMMARY:Thadingyut
+DESCRIPTION:Public holiday · Monday 2 October 2028 – Wednesday 4 October
+  2028\n\nThe full moon of Thadingyut ends the three-month Buddhist Lent. H
+ omes and pagodas are lit with candles and lanterns for three nights\, and 
+ younger people pay respects to parents\, teachers and elders.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20281017@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:Diwali
+DESCRIPTION:Public holiday · Tuesday 17 October 2028\n\nThe Hindu festival
+  of lights\, celebrated with oil lamps\, sweets and prayers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20281031@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281102
+SUMMARY:Tazaungdaing
+DESCRIPTION:Public holiday · Tuesday 31 October 2028 – Wednesday 1 Novem
+ ber 2028\n\nThe full moon of Tazaungmon closes the robe-offering season. I
+ t is a festival of lights\, with fire balloons in Taunggyi and overnight c
+ ontests weaving monks' robes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20281111@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281111
+DTEND;VALUE=DATE:20281112
+SUMMARY:National Day
+DESCRIPTION:Public holiday · Saturday 11 November 2028\n\nCommemorates the
+  1920 university students' strike against the colonial education law\, the
+  start of the national movement. It falls on the 10th day of the waning mo
+ on of Tazaungmon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-karenNewYear-20281216@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281216
+DTEND;VALUE=DATE:20281217
+SUMMARY:Karen New Year
+DESCRIPTION:Public holiday · Saturday 16 December 2028\n\nThe Karen New Ye
+ ar\, on the first day of the month of Pyatho\, celebrated with traditional
+  dances and music.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20281225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas
+DESCRIPTION:Public holiday · Monday 25 December 2028\n\nChristians celebra
+ te the birth of Jesus on 25 December.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-newYear-20290101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday · Monday 1 January 2029\n\nThe first day of the
+  Gregorian year\, a public holiday in Myanmar from 2018 to 2021 and again 
+ since 2025.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20290104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290104
+DTEND;VALUE=DATE:20290105
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday · Thursday 4 January 2029\n\nMarks Myanmar's in
+ dependence from British rule on 4 January 1948. Flags go up across the cou
+ ntry\, and many towns hold fairs and sports.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20290212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290213
+SUMMARY:Union Day
+DESCRIPTION:Public holiday · Monday 12 February 2029\n\nCommemorates the P
+ anglong Agreement of 12 February 1947\, when leaders of the Bamar\, Shan\,
+  Kachin and Chin peoples agreed to form a union.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20290213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday · Tuesday 13 February 2029\n\nThe Lunar New Yea
+ r\, celebrated by Chinese communities with family reunions\, lion dances a
+ nd red envelopes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20290227@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:Full Moon of Tabaung
+DESCRIPTION:Public holiday · Tuesday 27 February 2029\n\nThe full moon of 
+ Tabaung\, the last month of the Myanmar year. Pagoda festivals are held ac
+ ross the country\, the best known at Shwedagon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20290302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290302
+DTEND;VALUE=DATE:20290303
+SUMMARY:Peasants' Day
+DESCRIPTION:Public holiday · Friday 2 March 2029\n\nHonours the farmers wh
+ o grow the country's food. It falls on 2 March.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20290327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290327
+DTEND;VALUE=DATE:20290328
+SUMMARY:Resistance Day
+DESCRIPTION:Public holiday · Tuesday 27 March 2029\n\nRecalls the armed up
+ rising against the Japanese occupation that began on 27 March 1945. It is 
+ also called Armed Forces Day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20290413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290413
+DTEND;VALUE=DATE:20290422
+SUMMARY:Thingyan and Myanmar New Year
+DESCRIPTION:Public holiday · Friday 13 April 2029 – Saturday 21 April 20
+ 29\n\nThe water festival that ends the Myanmar year: Akyo\, Akya\, Akyat a
+ nd Atat\, then New Year's Day. People splash water to wash away the old ye
+ ar\, and offices stay closed through the festival and the days after New Y
+ ear.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20290424@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290424
+DTEND;VALUE=DATE:20290426
+SUMMARY:Eid al-Adha
+DESCRIPTION:Public holiday · Tuesday 24 April 2029 – Wednesday 25 April 
+ 2029\n\nThe Muslim festival of sacrifice\, at the end of the Hajj pilgrima
+ ge. Its date follows the Islamic lunar calendar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20290427@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290427
+DTEND;VALUE=DATE:20290428
+SUMMARY:Buddha Day
+DESCRIPTION:Public holiday · Friday 27 April 2029\n\nThe full moon of Kaso
+ n marks the Buddha's birth\, enlightenment and passing. People pour water 
+ on the Bodhi trees at pagodas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20290501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290501
+DTEND;VALUE=DATE:20290502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday · Tuesday 1 May 2029\n\nInternational Workers' 
+ Day on 1 May\, honouring working people.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20290719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290719
+DTEND;VALUE=DATE:20290720
+SUMMARY:Martyrs' Day
+DESCRIPTION:Public holiday · Thursday 19 July 2029\n\nRemembers General Au
+ ng San and the cabinet members assassinated on 19 July 1947. Sirens sound 
+ at 10:37 am\, the time of the attack.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20290725@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290725
+DTEND;VALUE=DATE:20290726
+SUMMARY:Start of Buddhist Lent
+DESCRIPTION:Public holiday · Wednesday 25 July 2029\n\nThe full moon of Wa
+ so begins the three-month Buddhist Lent. Monks stay in their monasteries\,
+  and many people keep extra precepts.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20291021@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291021
+DTEND;VALUE=DATE:20291024
+SUMMARY:Thadingyut
+DESCRIPTION:Public holiday · Sunday 21 October 2029 – Tuesday 23 October
+  2029\n\nThe full moon of Thadingyut ends the three-month Buddhist Lent. H
+ omes and pagodas are lit with candles and lanterns for three nights\, and 
+ younger people pay respects to parents\, teachers and elders.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20291105@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:Diwali
+DESCRIPTION:Public holiday · Monday 5 November 2029\n\nThe Hindu festival 
+ of lights\, celebrated with oil lamps\, sweets and prayers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20291119@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291119
+DTEND;VALUE=DATE:20291121
+SUMMARY:Tazaungdaing
+DESCRIPTION:Public holiday · Monday 19 November 2029 – Tuesday 20 Novemb
+ er 2029\n\nThe full moon of Tazaungmon closes the robe-offering season. It
+  is a festival of lights\, with fire balloons in Taunggyi and overnight co
+ ntests weaving monks' robes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20291130@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291130
+DTEND;VALUE=DATE:20291201
+SUMMARY:National Day
+DESCRIPTION:Public holiday · Friday 30 November 2029\n\nCommemorates the 1
+ 920 university students' strike against the colonial education law\, the s
+ tart of the national movement. It falls on the 10th day of the waning moon
+  of Tazaungmon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20291225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291225
+DTEND;VALUE=DATE:20291226
+SUMMARY:Christmas
+DESCRIPTION:Public holiday · Tuesday 25 December 2029\n\nChristians celebr
+ ate the birth of Jesus on 25 December.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

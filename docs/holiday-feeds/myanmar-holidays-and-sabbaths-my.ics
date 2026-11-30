@@ -1,0 +1,4065 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Myanmar Calendar//Holiday feed//MY
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:မြန်မာ ပွဲတော်ရက်များ
+ နှင့် ဥပုသ်နေ့များ
+X-WR-CALDESC:မြန်မာပြက္ခဒိန် အက်ပ်
+ မှ (mmcalendar.kyawzayartun.com)
+X-WR-TIMEZONE:Asia/Yangon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+X-MMCALENDAR-YEARS:2026-2029
+BEGIN:VEVENT
+UID:holiday-newYear-20260101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၁ ဇန်နဝါရီ ၂၀၂၆\n\nခရစ်နှစ်သ
+ စ်၏ ပထမဆုံးနေ့ ဖြစ်ပြီး ၂၀
+ ၁၈ မှ ၂၀၂၁ ခုနှစ်အထိနှင့် ၂
+ ၀၂၅ ခုနှစ်မှစ၍ ရုံးပိတ်ရက်
+  ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mothers-20260102@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:အမေများနေ့
+DESCRIPTION:သောကြာ ၂ ဇန်နဝါရီ ၂၀၂၆\n\
+ nမိခင်များကို ကျေးဇူးတင်ဂု
+ ဏ်ပြုသည့်နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20260104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:လွတ်လပ်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၄ ဇန်နဝါရီ ၂၀၂၆\n\n၁၉၄၈ ခုနှ
+ စ် ဇန်နဝါရီ ၄ ရက်တွင် ဗြိတိ
+ သျှ ကိုလိုနီ အုပ်ချုပ်မှုမ
+ ှ လွတ်လပ်ရေး ရရှိခဲ့ခြင်းက
+ ို အထိမ်းအမှတ်ပြုသည်။ နိုင
+ ်ငံအနှံ့ အလံလွှင့်ထူကာ ပွဲ
+ တော်များ၊ အားကစားပြိုင်ပွ
+ ဲများ ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-monNational-20260202@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260202
+DTEND;VALUE=DATE:20260203
+SUMMARY:မွန်အမျိုးသားနေ့
+DESCRIPTION:တနင်္လာ ၂ ဖေဖော်ဝါရီ ၂၀
+ ၂၆\n\nတပို့တွဲလပြည့်ကျော် ၁ 
+ ရက်နေ့တွင် ကျရောက်ပြီး ဟံသ
+ ာဝတီ (ပဲခူး) တည်ထောင်ခြင်းက
+ ို အောက်မေ့သည့် မွန်အမျိုး
+ သားနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20260212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:ပြည်ထောင်စုနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၁၂ ဖေဖော်ဝါရီ ၂၀၂၆\n\n၁၉၄၇ ခု
+ နှစ် ဖေဖော်ဝါရီ ၁၂ ရက်တွင် 
+ ဗမာ၊ ရှမ်း၊ ကချင်၊ ချင်း ခေ
+ ါင်းဆောင်များ ပြည်ထောင်စု 
+ ထူထောင်ရန် သဘောတူခဲ့သည့် ပ
+ င်လုံစာချုပ်ကို အောက်မေ့သ
+ ည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aungSanBirthday-20260213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+SUMMARY:ဗိုလ်ချုပ်အောင်ဆန်း မွေ
+ းနေ့
+DESCRIPTION:သောကြာ ၁၃ ဖေဖော်ဝါရီ ၂၀
+ ၂၆\n\nမြန်မာ့လွတ်လပ်ရေး ဖခင်
+  ဗိုလ်ချုပ်အောင်ဆန်း ၁၉၁၅ 
+ ခုနှစ် ဖေဖော်ဝါရီ ၁၃ ရက်တွ
+ င် မွေးဖွားခဲ့သည်။ ကလေးမျာ
+ းနေ့ အဖြစ်လည်း ကျင်းပသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-valentines-20260214@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+SUMMARY:ချစ်သူများနေ့
+DESCRIPTION:စနေ ၁၄ ဖေဖော်ဝါရီ ၂၀၂၆\n\
+ nဖေဖော်ဝါရီ ၁၄ ရက်နေ့တွင် က
+ ျရောက်သော ချစ်သူများနေ့ ဖြ
+ စ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20260216@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260218
+SUMMARY:တရုတ်နှစ်သစ်ကူး
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁
+ ၆ ဖေဖော်ဝါရီ ၂၀၂၆ – အင်္ဂါ ၁
+ ၇ ဖေဖော်ဝါရီ ၂၀၂၆\n\nတရုတ်လူ
+ မျိုးများ မိသားစု စုံညီကြပ
+ ြီး ခြင်္သေ့က၊ အနီရောင် စာ
+ အိတ်များဖြင့် ကျင်းပကြသော 
+ နှစ်သစ်ကူးပွဲ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20260302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:တောင်သူလယ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂ 
+ မတ် ၂၀၂၆\n\nနိုင်ငံ၏ စားနပ်ရ
+ ိက္ခာကို စိုက်ပျိုးထုတ်လု
+ ပ်ပေးသော တောင်သူလယ်သမားမျ
+ ားကို ဂုဏ်ပြုသည့်နေ့ ဖြစ်ပ
+ ြီး မတ်လ ၂ ရက်နေ့တွင် ကျရော
+ က်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20260302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:တပေါင်းလပြည့်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂ 
+ မတ် ၂၀၂၆\n\nမြန်မာနှစ်၏ နောက
+ ်ဆုံးလ ဖြစ်သော တပေါင်းလ၏ လ
+ ပြည့်နေ့ ဖြစ်သည်။ နိုင်ငံအ
+ နှံ့ ဘုရားပွဲတော်များ ကျင်
+ းပကြပြီး ရွှေတိဂုံဘုရားပွ
+ ဲသည် အထင်ရှားဆုံး ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-fathers-20260302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:အဖေများနေ့
+DESCRIPTION:တနင်္လာ ၂ မတ် ၂၀၂၆\n\nဖခင
+ ်များကို ကျေးဇူးတင်ဂုဏ်ပြ
+ ုသည့်နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlFitr-20260320@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260322
+SUMMARY:အိဒ်နေ့ (Eid al-Fitr)
+DESCRIPTION:သောကြာ ၂၀ မတ် ၂၀၂၆ – စနေ 
+ ၂၁ မတ် ၂၀၂၆\n\nရမ်ဇာန် ဥပုသ်လ 
+ ကုန်ဆုံးချိန်တွင် ကျင်းပသ
+ ော မွတ်စလင်တို့၏ ပွဲတော် ဖ
+ ြစ်သည်။ ရက်စွဲသည် အစ္စလာမ်
+  ပြက္ခဒိန်အတိုင်း ပြောင်းလ
+ ဲသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20260327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:တော်လှန်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၂၇ 
+ မတ် ၂၀၂၆\n\n၁၉၄၅ ခုနှစ် မတ်လ ၂
+ ၇ ရက်တွင် စတင်ခဲ့သော ဂျပန်
+ ဖက်ဆစ် တော်လှန်ရေးကို အောက
+ ်မေ့သည့်နေ့ ဖြစ်သည်။ တပ်မတ
+ ော်နေ့ ဟုလည်း ခေါ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aprilFools-20260401@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:ဧပြီအရူးနေ့
+DESCRIPTION:ဗုဒ္ဓဟူး ၁ ဧပြီ ၂၀၂၆\n\nဧ
+ ပြီ ၁ ရက်နေ့တွင် ကျရောက်ပြ
+ ီး ပျော်စရာ နောက်ပြောင်ကြသ
+ ည့်နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-goodFriday-20260403@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:သောကြာနေ့ကြီး
+DESCRIPTION:သောကြာ ၃ ဧပြီ ၂၀၂၆\n\nထမြ
+ ောက်ရာနေ့ မတိုင်မီ သောကြာန
+ ေ့တွင် ယေရှုခရစ် လက်ဝါးကပ်
+ တိုင်ပေါ်တွင် အသေခံခြင်းက
+ ို ခရစ်ယာန်များ အောက်မေ့ကြ
+ သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-easter-20260405@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:ထမြောက်ရာနေ့
+DESCRIPTION:တနင်္ဂနွေ ၅ ဧပြီ ၂၀၂၆\n\n
+ ယေရှုခရစ် ရှင်ပြန်ထမြောက်
+ ခြင်းကို ခရစ်ယာန်များ ကျင်
+ းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20260413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260422
+SUMMARY:သင်္ကြန်နှင့် နှစ်ဆန်းတ
+ စ်ရက်
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁
+ ၃ ဧပြီ ၂၀၂၆ – အင်္ဂါ ၂၁ ဧပြီ 
+ ၂၀၂၆\n\nမြန်မာနှစ်ကုန်တွင် က
+ ျင်းပသော ရေသဘင်ပွဲတော် ဖြစ
+ ်ပြီး အကြိုနေ့၊ အကျနေ့၊ အက
+ ြတ်နေ့၊ အတက်နေ့ ပြီးနောက် 
+ နှစ်ဆန်းတစ်ရက်နေ့ ရောက်ရှ
+ ိသည်။ နှစ်ဟောင်း၏ အညစ်အကြေ
+ းများ ဆေးကြောရန် ရေပက်ကြပြ
+ ီး ပွဲတော်ကာလနှင့် နှစ်ဆန်
+ းရက်များတွင် ရုံးများ ပိတ်
+ သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-earth-20260422@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:ကမ္ဘာမြေနေ့
+DESCRIPTION:ဗုဒ္ဓဟူး ၂၂ ဧပြီ ၂၀၂၆\n\n
+ ဧပြီ ၂၂ ရက်နေ့တွင် ကမ္ဘာတစ
+ ်ဝန်း သဘာဝပတ်ဝန်းကျင် ထိန်
+ းသိမ်းရေးကို အားပေးသည့်နေ
+ ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20260430@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:ကဆုန်လပြည့် ဗုဒ္ဓနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၃၀ ဧပြီ ၂၀၂၆\n\nကဆုန်လပြည့်န
+ ေ့သည် မြတ်စွာဘုရား ဖွားမြင
+ ်တော်မူခြင်း၊ ဘုရားဖြစ်တေ
+ ာ်မူခြင်းနှင့် ပရိနိဗ္ဗာန
+ ်စံဝင်တော်မူခြင်းကို အထိမ
+ ်းအမှတ်ပြုသည်။ ဘုရားများရ
+ ှိ ဗောဓိညောင်ပင်များကို ရေ
+ သွန်းလောင်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20260501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:အလုပ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၁ မ
+ ေ ၂၀၂၆\n\nမေလ ၁ ရက်နေ့တွင် ကျရ
+ ောက်သော အပြည်ပြည်ဆိုင်ရာ အ
+ လုပ်သမားနေ့ ဖြစ်ပြီး လုပ်သ
+ ားပြည်သူများကို ဂုဏ်ပြုသည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-redCross-20260508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:ကြက်ခြေနီနေ့
+DESCRIPTION:သောကြာ ၈ မေ ၂၀၂၆\n\nကြက်ခ
+ ြေနီ တည်ထောင်သူ ဟင်နရီ ဒူန
+ န့် မွေးနေ့ ဖြစ်သော မေလ ၈ ရက
+ ်တွင် ကျရောက်သည့် ကမ္ဘာ့ကြ
+ က်ခြေနီနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20260527@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260529
+SUMMARY:အိဒ်နေ့ (Eid al-Adha)
+DESCRIPTION:ရုံးပိတ်ရက် · ဗုဒ္ဓဟူး 
+ ၂၇ မေ ၂၀၂၆ – ကြာသပတေး ၂၈ မေ ၂
+ ၀၂၆\n\nဟဂ်ျခရီး ပြီးဆုံးချိန
+ ်တွင် ကျင်းပသော မွတ်စလင်တိ
+ ု့၏ ပူဇော်ပွဲ ဖြစ်သည်။ ရက်
+ စွဲသည် အစ္စလာမ် ပြက္ခဒိန်အ
+ တိုင်း ပြောင်းလဲသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mahathamaya-20260530@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:မဟာသမယနေ့
+DESCRIPTION:စနေ ၃၀ မေ ၂၀၂၆\n\nနယုန်လပ
+ ြည့်နေ့တွင် မြတ်စွာဘုရား န
+ တ်ဗြဟ္မာ အစည်းအဝေးကြီးအား 
+ မဟာသမယသုတ်ကို ဟောကြားတော်
+ မူခဲ့ခြင်းကို အောက်မေ့သည်
+ ။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20260719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:အာဇာနည်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၁၉ ဇူလိုင် ၂၀၂၆\n\n၁၉၄၇ ခုနှ
+ စ် ဇူလိုင် ၁၉ ရက်တွင် လုပ်က
+ ြံခံခဲ့ရသော ဗိုလ်ချုပ်အော
+ င်ဆန်းနှင့် အစိုးရအဖွဲ့ဝင
+ ်များကို အောက်မေ့သည်။ နံနက
+ ် ၁၀ နာရီ ၃၇ မိနစ်တွင် ဥဩဆွဲ
+ ၍ ငြိမ်သက်စွာ ဂါရဝပြုကြသည်
+ ။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20260729@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:ဝါဆိုလပြည့် ဓမ္မစကြာနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ဗုဒ္ဓဟူး 
+ ၂၉ ဇူလိုင် ၂၀၂၆\n\nဝါဆိုလပြည
+ ့်နေ့တွင် သုံးလကြာ ဝါတွင်း
+ ကာလ စတင်သည်။ ရဟန်းတော်များ
+  ကျောင်းတွင် ဝါကပ်ကြပြီး လ
+ ူအများ သီလ ပိုမို စောင့်ထိ
+ န်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-taungpyone-20260823@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:တောင်ပြုန်းပွဲတော်
+DESCRIPTION:တနင်္ဂနွေ ၂၃ ဩဂုတ် ၂၀၂၆
+ \n\nမန္တလေးအနီး တောင်ပြုန်း၌
+  ဝါခေါင်လတွင် ကျင်းပသော တေ
+ ာင်ပြုန်း မင်းညီနောင် နတ်ပ
+ ွဲတော် ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-metta-20260828@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:မေတ္တာနေ့
+DESCRIPTION:သောကြာ ၂၈ ဩဂုတ် ၂၀၂၆\n\nဝ
+ ါခေါင်လပြည့်နေ့ ဖြစ်ပြီး မ
+ ေတ္တာ ပွားများရန် အထူးသတ်မ
+ ှတ်ထားသောနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-yadanagu-20260905@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:ရတနာ့ဂူပွဲတော်
+DESCRIPTION:စနေ ၅ စက်တင်ဘာ ၂၀၂၆\n\nအမ
+ ရပူရအနီး ရတနာ့ဂူ၌ တော်သလင်
+ းလတွင် ကျင်းပသော ပုပ္ပါးမယ
+ ်တော် နတ်ပွဲတော် ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-garudhamma-20260926@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:ဂရုဓမ္မနေ့
+DESCRIPTION:စနေ ၂၆ စက်တင်ဘာ ၂၀၂၆\n\nဝ
+ ါတွင်းအတွင်း ကျရောက်သော တေ
+ ာ်သလင်းလပြည့် ဥပုသ်နေ့ ဖြစ
+ ်ပြီး ဘုရားများတွင် သီလယူခ
+ ြင်း၊ လှူဒါန်းခြင်းများ ပြ
+ ုကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-worldTeachers-20261005@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:ကမ္ဘာ့ဆရာများနေ့
+DESCRIPTION:တနင်္လာ ၅ အောက်တိုဘာ ၂၀
+ ၂၆\n\nအောက်တိုဘာ ၅ ရက်နေ့တွင
+ ် ကျရောက်သော ယူနက်စကို၏ ကမ
+ ္ဘာ့ဆရာများနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-unitedNations-20261024@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:ကုလသမဂ္ဂနေ့
+DESCRIPTION:စနေ ၂၄ အောက်တိုဘာ ၂၀၂၆\n\
+ n၁၉၄၅ ခုနှစ် အောက်တိုဘာ ၂၄ ရ
+ က်တွင် ကုလသမဂ္ဂ ဖွဲ့စည်းတည
+ ်ထောင်ခြင်းကို အထိမ်းအမှတ
+ ်ပြုသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20261025@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261028
+SUMMARY:သီတင်းကျွတ် မီးထွန်းပွဲ
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၂၅ အောက်တိုဘာ ၂၀၂၆ – အင်္ဂ
+ ါ ၂၇ အောက်တိုဘာ ၂၀၂၆\n\nသီတင်
+ းကျွတ်လပြည့်နေ့တွင် သုံးလ
+ ကြာ ဝါတွင်းကာလ ကုန်ဆုံးသည်
+ ။ အိမ်များနှင့် ဘုရားများက
+ ို သုံးညတိုင်တိုင် ဆီမီး၊ 
+ မီးအိမ်များ ထွန်းညှိကြပြီ
+ း လူငယ်များက မိဘ၊ ဆရာသမားန
+ ှင့် သက်ကြီးဝါကြီးများကို 
+ ကန်တော့ကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-halloween-20261031@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:ဟယ်လိုဝင်း
+DESCRIPTION:စနေ ၃၁ အောက်တိုဘာ ၂၀၂၆\n\
+ nအောက်တိုဘာ ၃၁ ရက်နေ့ ညတွင် 
+ ဝတ်စုံများ ဝတ်ဆင်ကာ ပျော်ရ
+ ွှင်ကြသည့်နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20261108@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:ဒီဝါလီ
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၈ နိုဝင်ဘာ ၂၀၂၆\n\nဟိန္ဒူဘာ
+ သာဝင်တို့၏ မီးထွန်းပွဲတော
+ ် ဖြစ်ပြီး ဆီမီးများ ထွန်း
+ ညှိကာ မုန့်များ ဝေငှ၍ ဆုတေ
+ ာင်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20261123@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261125
+SUMMARY:တန်ဆောင်တိုင်
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂
+ ၃ နိုဝင်ဘာ ၂၀၂၆ – အင်္ဂါ ၂၄ 
+ နိုဝင်ဘာ ၂၀၂၆\n\nတန်ဆောင်မုန
+ ်းလပြည့်နေ့သည် ကထိန်ကာလ ပြ
+ ီးဆုံးရာ မီးထွန်းပွဲတော် ဖ
+ ြစ်သည်။ တောင်ကြီးတွင် မီးပ
+ ုံးပျံပွဲ ကျင်းပပြီး ညလုံး
+ ပေါက် မသိုးသင်္ကန်း ရက်လုပ
+ ်ပြိုင်ပွဲများ ကျင်းပကြသည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20261204@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:အမျိုးသားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၄ ဒ
+ ီဇင်ဘာ ၂၀၂၆\n\nကိုလိုနီ ပညာရ
+ ေးဥပဒေကို ဆန့်ကျင်ခဲ့သော ၁
+ ၉၂၀ ပြည့်နှစ် ပထမ ကျောင်းသ
+ ားသပိတ်ကို အောက်မေ့သည့်နေ
+ ့ ဖြစ်သည်။ တန်ဆောင်မုန်း လ
+ ဆုတ် ၁၀ ရက်နေ့တွင် ကျရောက်
+ သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-shanNewYear-20261210@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:ရှမ်းနှစ်သစ်ကူး
+DESCRIPTION:ကြာသပတေး ၁၀ ဒီဇင်ဘာ ၂၀၂
+ ၆\n\nနတ်တော်လဆန်း ၁ ရက်နေ့တွ
+ င် ကျရောက်သော ရှမ်းနှစ်သစ်
+ ကူးနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-authors-20261210@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:စာဆိုတော်နေ့
+DESCRIPTION:ကြာသပတေး ၁၀ ဒီဇင်ဘာ ၂၀၂
+ ၆\n\nမြန်မာ စာရေးဆရာ၊ စာဆိုတ
+ ော်များကို ဂုဏ်ပြုသည့်နေ့ 
+ ဖြစ်ပြီး စာပေဟောပြောပွဲ၊ စ
+ ာအုပ်ပြပွဲများ ကျင်းပကြသည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20261225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:ခရစ္စမတ်
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၂၅ 
+ ဒီဇင်ဘာ ၂၀၂၆\n\nခရစ်ယာန်များ
+ က ဒီဇင်ဘာ ၂၅ ရက်နေ့တွင် ယေရ
+ ှုခရစ် မွေးဖွားခြင်းကို ကျ
+ င်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260102@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260110@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260117@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260125@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260201@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260209@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260209
+DTEND;VALUE=DATE:20260210
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260215@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260223@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260310@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260317@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260325@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နှောင်း တန်ခူး လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260401@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နှောင်း တန်ခူး လပြည့် ၁
+ ၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260409@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နှောင်း တန်ခူး လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260415@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နှောင်း တန်ခူး လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260423@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260430@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260515@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260523@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260530@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260607@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260614@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260622@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပ ဝါဆို လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260629@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပ ဝါဆို လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260707@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပ ဝါဆို လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260714@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပ ဝါဆို လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260722@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဒု ဝါဆို လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260729@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဒု ဝါဆို လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260806@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဒု ဝါဆို လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260813@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဒု ဝါဆို လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260821@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260828@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260905@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260911@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260919@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260926@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261004@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261011@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261019@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261026@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261103@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261109@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261117@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261124@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လပြည့် ၁
+ ၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261202@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261209@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261217@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261224@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-newYear-20270101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၁ ဇ
+ န်နဝါရီ ၂၀၂၇\n\nခရစ်နှစ်သစ်၏
+  ပထမဆုံးနေ့ ဖြစ်ပြီး ၂၀၁၈ မ
+ ှ ၂၀၂၁ ခုနှစ်အထိနှင့် ၂၀၂၅ 
+ ခုနှစ်မှစ၍ ရုံးပိတ်ရက် ဖြစ
+ ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20270104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:လွတ်လပ်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၄ 
+ ဇန်နဝါရီ ၂၀၂၇\n\n၁၉၄၈ ခုနှစ် 
+ ဇန်နဝါရီ ၄ ရက်တွင် ဗြိတိသျ
+ ှ ကိုလိုနီ အုပ်ချုပ်မှုမှ 
+ လွတ်လပ်ရေး ရရှိခဲ့ခြင်းကိ
+ ု အထိမ်းအမှတ်ပြုသည်။ နိုင်
+ ငံအနှံ့ အလံလွှင့်ထူကာ ပွဲတ
+ ော်များ၊ အားကစားပြိုင်ပွဲ
+ များ ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-karenNewYear-20270108@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:ကရင်နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၈ ဇ
+ န်နဝါရီ ၂၀၂၇\n\nပြာသိုလဆန်း 
+ ၁ ရက်နေ့တွင် ကျရောက်သော ကရ
+ င်နှစ်သစ်ကူးနေ့ ဖြစ်ပြီး ရ
+ ိုးရာ ကခုန်ဖျော်ဖြေမှုမျာ
+ းဖြင့် ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mothers-20270122@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:အမေများနေ့
+DESCRIPTION:သောကြာ ၂၂ ဇန်နဝါရီ ၂၀၂၇
+ \n\nမိခင်များကို ကျေးဇူးတင်ဂ
+ ုဏ်ပြုသည့်နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20270207@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:တရုတ်နှစ်သစ်ကူး
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၇ ဖေဖော်ဝါရီ ၂၀၂၇\n\nတရုတ်လ
+ ူမျိုးများ မိသားစု စုံညီကြ
+ ပြီး ခြင်္သေ့က၊ အနီရောင် စ
+ ာအိတ်များဖြင့် ကျင်းပကြသေ
+ ာ နှစ်သစ်ကူးပွဲ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20270212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:ပြည်ထောင်စုနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၁၂ 
+ ဖေဖော်ဝါရီ ၂၀၂၇\n\n၁၉၄၇ ခုနှ
+ စ် ဖေဖော်ဝါရီ ၁၂ ရက်တွင် ဗမ
+ ာ၊ ရှမ်း၊ ကချင်၊ ချင်း ခေါင
+ ်းဆောင်များ ပြည်ထောင်စု ထူ
+ ထောင်ရန် သဘောတူခဲ့သည့် ပင်
+ လုံစာချုပ်ကို အောက်မေ့သည်
+ ။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aungSanBirthday-20270213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:ဗိုလ်ချုပ်အောင်ဆန်း မွေ
+ းနေ့
+DESCRIPTION:စနေ ၁၃ ဖေဖော်ဝါရီ ၂၀၂၇\n\
+ nမြန်မာ့လွတ်လပ်ရေး ဖခင် ဗိ
+ ုလ်ချုပ်အောင်ဆန်း ၁၉၁၅ ခုန
+ ှစ် ဖေဖော်ဝါရီ ၁၃ ရက်တွင် မ
+ ွေးဖွားခဲ့သည်။ ကလေးများနေ
+ ့ အဖြစ်လည်း ကျင်းပသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-valentines-20270214@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:ချစ်သူများနေ့
+DESCRIPTION:တနင်္ဂနွေ ၁၄ ဖေဖော်ဝါရ
+ ီ ၂၀၂၇\n\nဖေဖော်ဝါရီ ၁၄ ရက်နေ
+ ့တွင် ကျရောက်သော ချစ်သူမျာ
+ းနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-monNational-20270222@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:မွန်အမျိုးသားနေ့
+DESCRIPTION:တနင်္လာ ၂၂ ဖေဖော်ဝါရီ ၂
+ ၀၂၇\n\nတပို့တွဲလပြည့်ကျော် ၁
+  ရက်နေ့တွင် ကျရောက်ပြီး ဟံ
+ သာဝတီ (ပဲခူး) တည်ထောင်ခြင်း
+ ကို အောက်မေ့သည့် မွန်အမျို
+ းသားနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20270302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:တောင်သူလယ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂ မ
+ တ် ၂၀၂၇\n\nနိုင်ငံ၏ စားနပ်ရိ
+ က္ခာကို စိုက်ပျိုးထုတ်လုပ
+ ်ပေးသော တောင်သူလယ်သမားမျာ
+ းကို ဂုဏ်ပြုသည့်နေ့ ဖြစ်ပြ
+ ီး မတ်လ ၂ ရက်နေ့တွင် ကျရောက
+ ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlFitr-20270309@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:အိဒ်နေ့ (Eid al-Fitr)
+DESCRIPTION:အင်္ဂါ ၉ မတ် ၂၀၂၇ – ဗုဒ္
+ ဓဟူး ၁၀ မတ် ၂၀၂၇\n\nရမ်ဇာန် ဥပ
+ ုသ်လ ကုန်ဆုံးချိန်တွင် ကျင
+ ်းပသော မွတ်စလင်တို့၏ ပွဲတေ
+ ာ် ဖြစ်သည်။ ရက်စွဲသည် အစ္စ
+ လာမ် ပြက္ခဒိန်အတိုင်း ပြော
+ င်းလဲသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20270322@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:တပေါင်းလပြည့်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂
+ ၂ မတ် ၂၀၂၇\n\nမြန်မာနှစ်၏ နော
+ က်ဆုံးလ ဖြစ်သော တပေါင်းလ၏ 
+ လပြည့်နေ့ ဖြစ်သည်။ နိုင်ငံ
+ အနှံ့ ဘုရားပွဲတော်များ ကျင
+ ်းပကြပြီး ရွှေတိဂုံဘုရားပ
+ ွဲသည် အထင်ရှားဆုံး ဖြစ်သည်
+ ။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-fathers-20270322@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:အဖေများနေ့
+DESCRIPTION:တနင်္လာ ၂၂ မတ် ၂၀၂၇\n\nဖခ
+ င်များကို ကျေးဇူးတင်ဂုဏ်ပ
+ ြုသည့်နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-goodFriday-20270326@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:သောကြာနေ့ကြီး
+DESCRIPTION:သောကြာ ၂၆ မတ် ၂၀၂၇\n\nထမြ
+ ောက်ရာနေ့ မတိုင်မီ သောကြာန
+ ေ့တွင် ယေရှုခရစ် လက်ဝါးကပ်
+ တိုင်ပေါ်တွင် အသေခံခြင်းက
+ ို ခရစ်ယာန်များ အောက်မေ့ကြ
+ သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20270327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:တော်လှန်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၂၇ မတ်
+  ၂၀၂၇\n\n၁၉၄၅ ခုနှစ် မတ်လ ၂၇ ရ
+ က်တွင် စတင်ခဲ့သော ဂျပန်ဖက်
+ ဆစ် တော်လှန်ရေးကို အောက်မေ
+ ့သည့်နေ့ ဖြစ်သည်။ တပ်မတော်
+ နေ့ ဟုလည်း ခေါ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-easter-20270328@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:ထမြောက်ရာနေ့
+DESCRIPTION:တနင်္ဂနွေ ၂၈ မတ် ၂၀၂၇\n\n
+ ယေရှုခရစ် ရှင်ပြန်ထမြောက်
+ ခြင်းကို ခရစ်ယာန်များ ကျင်
+ းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aprilFools-20270401@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:ဧပြီအရူးနေ့
+DESCRIPTION:ကြာသပတေး ၁ ဧပြီ ၂၀၂၇\n\nဧ
+ ပြီ ၁ ရက်နေ့တွင် ကျရောက်ပြ
+ ီး ပျော်စရာ နောက်ပြောင်ကြသ
+ ည့်နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20270413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270422
+SUMMARY:သင်္ကြန်နှင့် နှစ်ဆန်းတ
+ စ်ရက်
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၁၃ 
+ ဧပြီ ၂၀၂၇ – ဗုဒ္ဓဟူး ၂၁ ဧပြီ
+  ၂၀၂၇\n\nမြန်မာနှစ်ကုန်တွင် 
+ ကျင်းပသော ရေသဘင်ပွဲတော် ဖြ
+ စ်ပြီး အကြိုနေ့၊ အကျနေ့၊ အ
+ ကြတ်နေ့၊ အတက်နေ့ ပြီးနောက်
+  နှစ်ဆန်းတစ်ရက်နေ့ ရောက်ရှ
+ ိသည်။ နှစ်ဟောင်း၏ အညစ်အကြေ
+ းများ ဆေးကြောရန် ရေပက်ကြပြ
+ ီး ပွဲတော်ကာလနှင့် နှစ်ဆန်
+ းရက်များတွင် ရုံးများ ပိတ်
+ သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-earth-20270422@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:ကမ္ဘာမြေနေ့
+DESCRIPTION:ကြာသပတေး ၂၂ ဧပြီ ၂၀၂၇\n\n
+ ဧပြီ ၂၂ ရက်နေ့တွင် ကမ္ဘာတစ
+ ်ဝန်း သဘာဝပတ်ဝန်းကျင် ထိန်
+ းသိမ်းရေးကို အားပေးသည့်နေ
+ ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20270501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:အလုပ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၁ မေ ၂
+ ၀၂၇\n\nမေလ ၁ ရက်နေ့တွင် ကျရော
+ က်သော အပြည်ပြည်ဆိုင်ရာ အလု
+ ပ်သမားနေ့ ဖြစ်ပြီး လုပ်သား
+ ပြည်သူများကို ဂုဏ်ပြုသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-redCross-20270508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:ကြက်ခြေနီနေ့
+DESCRIPTION:စနေ ၈ မေ ၂၀၂၇\n\nကြက်ခြေန
+ ီ တည်ထောင်သူ ဟင်နရီ ဒူနန့် 
+ မွေးနေ့ ဖြစ်သော မေလ ၈ ရက်တွ
+ င် ကျရောက်သည့် ကမ္ဘာ့ကြက်ခ
+ ြေနီနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20270516@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270518
+SUMMARY:အိဒ်နေ့ (Eid al-Adha)
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၁၆ မေ ၂၀၂၇ – တနင်္လာ ၁၇ မေ ၂
+ ၀၂၇\n\nဟဂ်ျခရီး ပြီးဆုံးချိန
+ ်တွင် ကျင်းပသော မွတ်စလင်တိ
+ ု့၏ ပူဇော်ပွဲ ဖြစ်သည်။ ရက်
+ စွဲသည် အစ္စလာမ် ပြက္ခဒိန်အ
+ တိုင်း ပြောင်းလဲသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20270520@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:ကဆုန်လပြည့် ဗုဒ္ဓနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၂၀ မေ ၂၀၂၇\n\nကဆုန်လပြည့်နေ့
+ သည် မြတ်စွာဘုရား ဖွားမြင်တ
+ ော်မူခြင်း၊ ဘုရားဖြစ်တော်
+ မူခြင်းနှင့် ပရိနိဗ္ဗာန်စ
+ ံဝင်တော်မူခြင်းကို အထိမ်း
+ အမှတ်ပြုသည်။ ဘုရားများရှိ 
+ ဗောဓိညောင်ပင်များကို ရေသွ
+ န်းလောင်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mahathamaya-20270619@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:မဟာသမယနေ့
+DESCRIPTION:စနေ ၁၉ ဇွန် ၂၀၂၇\n\nနယုန်
+ လပြည့်နေ့တွင် မြတ်စွာဘုရာ
+ း နတ်ဗြဟ္မာ အစည်းအဝေးကြီးအ
+ ား မဟာသမယသုတ်ကို ဟောကြားတေ
+ ာ်မူခဲ့ခြင်းကို အောက်မေ့သ
+ ည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20270718@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:ဝါဆိုလပြည့် ဓမ္မစကြာနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၁၈ ဇူလိုင် ၂၀၂၇\n\nဝါဆိုလပြ
+ ည့်နေ့တွင် သုံးလကြာ ဝါတွင်
+ းကာလ စတင်သည်။ ရဟန်းတော်မျာ
+ း ကျောင်းတွင် ဝါကပ်ကြပြီး 
+ လူအများ သီလ ပိုမို စောင့်ထ
+ ိန်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20270719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:အာဇာနည်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁
+ ၉ ဇူလိုင် ၂၀၂၇\n\n၁၉၄၇ ခုနှစ် 
+ ဇူလိုင် ၁၉ ရက်တွင် လုပ်ကြံ
+ ခံခဲ့ရသော ဗိုလ်ချုပ်အောင်
+ ဆန်းနှင့် အစိုးရအဖွဲ့ဝင်မ
+ ျားကို အောက်မေ့သည်။ နံနက် 
+ ၁၀ နာရီ ၃၇ မိနစ်တွင် ဥဩဆွဲ၍ 
+ ငြိမ်သက်စွာ ဂါရဝပြုကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-taungpyone-20270812@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:တောင်ပြုန်းပွဲတော်
+DESCRIPTION:ကြာသပတေး ၁၂ ဩဂုတ် ၂၀၂၇\n\
+ nမန္တလေးအနီး တောင်ပြုန်း၌ 
+ ဝါခေါင်လတွင် ကျင်းပသော တော
+ င်ပြုန်း မင်းညီနောင် နတ်ပွ
+ ဲတော် ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-metta-20270817@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:မေတ္တာနေ့
+DESCRIPTION:အင်္ဂါ ၁၇ ဩဂုတ် ၂၀၂၇\n\nဝ
+ ါခေါင်လပြည့်နေ့ ဖြစ်ပြီး မ
+ ေတ္တာ ပွားများရန် အထူးသတ်မ
+ ှတ်ထားသောနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-yadanagu-20270825@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:ရတနာ့ဂူပွဲတော်
+DESCRIPTION:ဗုဒ္ဓဟူး ၂၅ ဩဂုတ် ၂၀၂၇\n\
+ nအမရပူရအနီး ရတနာ့ဂူ၌ တော်သ
+ လင်းလတွင် ကျင်းပသော ပုပ္ပါ
+ းမယ်တော် နတ်ပွဲတော် ဖြစ်သည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-garudhamma-20270915@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:ဂရုဓမ္မနေ့
+DESCRIPTION:ဗုဒ္ဓဟူး ၁၅ စက်တင်ဘာ ၂၀
+ ၂၇\n\nဝါတွင်းအတွင်း ကျရောက်သ
+ ော တော်သလင်းလပြည့် ဥပုသ်နေ
+ ့ ဖြစ်ပြီး ဘုရားများတွင် သ
+ ီလယူခြင်း၊ လှူဒါန်းခြင်းမ
+ ျား ပြုကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-worldTeachers-20271005@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:ကမ္ဘာ့ဆရာများနေ့
+DESCRIPTION:အင်္ဂါ ၅ အောက်တိုဘာ ၂၀၂
+ ၇\n\nအောက်တိုဘာ ၅ ရက်နေ့တွင် 
+ ကျရောက်သော ယူနက်စကို၏ ကမ္ဘ
+ ာ့ဆရာများနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20271014@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:သီတင်းကျွတ် မီးထွန်းပွဲ
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၁၄ အောက်တိုဘာ ၂၀၂၇ – စနေ ၁၆ 
+ အောက်တိုဘာ ၂၀၂၇\n\nသီတင်းကျွ
+ တ်လပြည့်နေ့တွင် သုံးလကြာ ဝ
+ ါတွင်းကာလ ကုန်ဆုံးသည်။ အိမ
+ ်များနှင့် ဘုရားများကို သု
+ ံးညတိုင်တိုင် ဆီမီး၊ မီးအိ
+ မ်များ ထွန်းညှိကြပြီး လူငယ
+ ်များက မိဘ၊ ဆရာသမားနှင့် သ
+ က်ကြီးဝါကြီးများကို ကန်တေ
+ ာ့ကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-unitedNations-20271024@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:ကုလသမဂ္ဂနေ့
+DESCRIPTION:တနင်္ဂနွေ ၂၄ အောက်တိုဘ
+ ာ ၂၀၂၇\n\n၁၉၄၅ ခုနှစ် အောက်တိ
+ ုဘာ ၂၄ ရက်တွင် ကုလသမဂ္ဂ ဖွဲ
+ ့စည်းတည်ထောင်ခြင်းကို အထိ
+ မ်းအမှတ်ပြုသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20271029@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:ဒီဝါလီ
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၂၉ 
+ အောက်တိုဘာ ၂၀၂၇\n\nဟိန္ဒူဘာသ
+ ာဝင်တို့၏ မီးထွန်းပွဲတော် 
+ ဖြစ်ပြီး ဆီမီးများ ထွန်းညှ
+ ိကာ မုန့်များ ဝေငှ၍ ဆုတောင
+ ်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-halloween-20271031@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:ဟယ်လိုဝင်း
+DESCRIPTION:တနင်္ဂနွေ ၃၁ အောက်တိုဘ
+ ာ ၂၀၂၇\n\nအောက်တိုဘာ ၃၁ ရက်နေ
+ ့ ညတွင် ဝတ်စုံများ ဝတ်ဆင်က
+ ာ ပျော်ရွှင်ကြသည့်နေ့ ဖြစ်
+ သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20271112@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271114
+SUMMARY:တန်ဆောင်တိုင်
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၁၂ 
+ နိုဝင်ဘာ ၂၀၂၇ – စနေ ၁၃ နိုဝင
+ ်ဘာ ၂၀၂၇\n\nတန်ဆောင်မုန်းလပြ
+ ည့်နေ့သည် ကထိန်ကာလ ပြီးဆုံ
+ းရာ မီးထွန်းပွဲတော် ဖြစ်သည
+ ်။ တောင်ကြီးတွင် မီးပုံးပျ
+ ံပွဲ ကျင်းပပြီး ညလုံးပေါက်
+  မသိုးသင်္ကန်း ရက်လုပ်ပြို
+ င်ပွဲများ ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20271123@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:အမျိုးသားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂၃ 
+ နိုဝင်ဘာ ၂၀၂၇\n\nကိုလိုနီ ပည
+ ာရေးဥပဒေကို ဆန့်ကျင်ခဲ့သေ
+ ာ ၁၉၂၀ ပြည့်နှစ် ပထမ ကျောင်
+ းသားသပိတ်ကို အောက်မေ့သည့်
+ နေ့ ဖြစ်သည်။ တန်ဆောင်မုန်း
+  လဆုတ် ၁၀ ရက်နေ့တွင် ကျရောက
+ ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-shanNewYear-20271129@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:ရှမ်းနှစ်သစ်ကူး
+DESCRIPTION:တနင်္လာ ၂၉ နိုဝင်ဘာ ၂၀၂
+ ၇\n\nနတ်တော်လဆန်း ၁ ရက်နေ့တွ
+ င် ကျရောက်သော ရှမ်းနှစ်သစ်
+ ကူးနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-authors-20271129@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:စာဆိုတော်နေ့
+DESCRIPTION:တနင်္လာ ၂၉ နိုဝင်ဘာ ၂၀၂
+ ၇\n\nမြန်မာ စာရေးဆရာ၊ စာဆိုတ
+ ော်များကို ဂုဏ်ပြုသည့်နေ့ 
+ ဖြစ်ပြီး စာပေဟောပြောပွဲ၊ စ
+ ာအုပ်ပြပွဲများ ကျင်းပကြသည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20271225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:ခရစ္စမတ်
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၂၅ ဒီဇ
+ င်ဘာ ၂၀၂၇\n\nခရစ်ယာန်များက ဒ
+ ီဇင်ဘာ ၂၅ ရက်နေ့တွင် ယေရှု
+ ခရစ် မွေးဖွားခြင်းကို ကျင်
+ းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-karenNewYear-20271228@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:ကရင်နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂၈ 
+ ဒီဇင်ဘာ ၂၀၂၇\n\nပြာသိုလဆန်း 
+ ၁ ရက်နေ့တွင် ကျရောက်သော ကရ
+ င်နှစ်သစ်ကူးနေ့ ဖြစ်ပြီး ရ
+ ိုးရာ ကခုန်ဖျော်ဖြေမှုမျာ
+ းဖြင့် ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270107@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270115@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270122@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270130@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270206@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270214@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270221@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270301@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270307@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270315@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270322@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270330@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270406@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270414@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နှောင်း တန်ခူး လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270421@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ခူး လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270429@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ခူး လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270505@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ခူး လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270513@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270520@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270528@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270604@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270612@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270619@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270627@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270703@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270711@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါဆို လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270718@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါဆို လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270726@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါဆို လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270802@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါဆို လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270810@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270817@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270825@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270831@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270908@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270915@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270923@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270930@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271008@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271015@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271023@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271029@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271106@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271113@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လပြည့် ၁
+ ၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271121@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271128@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271206@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271221@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271227@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-newYear-20280101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၁ ဇန်န
+ ဝါရီ ၂၀၂၈\n\nခရစ်နှစ်သစ်၏ ပထ
+ မဆုံးနေ့ ဖြစ်ပြီး ၂၀၁၈ မှ ၂
+ ၀၂၁ ခုနှစ်အထိနှင့် ၂၀၂၅ ခု
+ နှစ်မှစ၍ ရုံးပိတ်ရက် ဖြစ်သ
+ ည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20280104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:လွတ်လပ်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၄ ဇ
+ န်နဝါရီ ၂၀၂၈\n\n၁၉၄၈ ခုနှစ် ဇ
+ န်နဝါရီ ၄ ရက်တွင် ဗြိတိသျှ 
+ ကိုလိုနီ အုပ်ချုပ်မှုမှ လွ
+ တ်လပ်ရေး ရရှိခဲ့ခြင်းကို အ
+ ထိမ်းအမှတ်ပြုသည်။ နိုင်ငံ
+ အနှံ့ အလံလွှင့်ထူကာ ပွဲတော
+ ်များ၊ အားကစားပြိုင်ပွဲမျ
+ ား ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mothers-20280111@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:အမေများနေ့
+DESCRIPTION:အင်္ဂါ ၁၁ ဇန်နဝါရီ ၂၀၂၈
+ \n\nမိခင်များကို ကျေးဇူးတင်ဂ
+ ုဏ်ပြုသည့်နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20280126@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:တရုတ်နှစ်သစ်ကူး
+DESCRIPTION:ရုံးပိတ်ရက် · ဗုဒ္ဓဟူး 
+ ၂၆ ဇန်နဝါရီ ၂၀၂၈\n\nတရုတ်လူမ
+ ျိုးများ မိသားစု စုံညီကြပြ
+ ီး ခြင်္သေ့က၊ အနီရောင် စာအ
+ ိတ်များဖြင့် ကျင်းပကြသော န
+ ှစ်သစ်ကူးပွဲ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-monNational-20280211@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280211
+DTEND;VALUE=DATE:20280212
+SUMMARY:မွန်အမျိုးသားနေ့
+DESCRIPTION:သောကြာ ၁၁ ဖေဖော်ဝါရီ ၂၀
+ ၂၈\n\nတပို့တွဲလပြည့်ကျော် ၁ 
+ ရက်နေ့တွင် ကျရောက်ပြီး ဟံသ
+ ာဝတီ (ပဲခူး) တည်ထောင်ခြင်းက
+ ို အောက်မေ့သည့် မွန်အမျိုး
+ သားနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20280212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280212
+DTEND;VALUE=DATE:20280213
+SUMMARY:ပြည်ထောင်စုနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၁၂ ဖေဖ
+ ော်ဝါရီ ၂၀၂၈\n\n၁၉၄၇ ခုနှစ် ဖ
+ ေဖော်ဝါရီ ၁၂ ရက်တွင် ဗမာ၊ ရ
+ ှမ်း၊ ကချင်၊ ချင်း ခေါင်းဆ
+ ောင်များ ပြည်ထောင်စု ထူထော
+ င်ရန် သဘောတူခဲ့သည့် ပင်လုံ
+ စာချုပ်ကို အောက်မေ့သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aungSanBirthday-20280213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280213
+DTEND;VALUE=DATE:20280214
+SUMMARY:ဗိုလ်ချုပ်အောင်ဆန်း မွေ
+ းနေ့
+DESCRIPTION:တနင်္ဂနွေ ၁၃ ဖေဖော်ဝါရ
+ ီ ၂၀၂၈\n\nမြန်မာ့လွတ်လပ်ရေး 
+ ဖခင် ဗိုလ်ချုပ်အောင်ဆန်း ၁
+ ၉၁၅ ခုနှစ် ဖေဖော်ဝါရီ ၁၃ ရက
+ ်တွင် မွေးဖွားခဲ့သည်။ ကလေး
+ များနေ့ အဖြစ်လည်း ကျင်းပသည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-valentines-20280214@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280214
+DTEND;VALUE=DATE:20280215
+SUMMARY:ချစ်သူများနေ့
+DESCRIPTION:တနင်္လာ ၁၄ ဖေဖော်ဝါရီ ၂
+ ၀၂၈\n\nဖေဖော်ဝါရီ ၁၄ ရက်နေ့တ
+ ွင် ကျရောက်သော ချစ်သူများန
+ ေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlFitr-20280226@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280228
+SUMMARY:အိဒ်နေ့ (Eid al-Fitr)
+DESCRIPTION:စနေ ၂၆ ဖေဖော်ဝါရီ ၂၀၂၈ 
+ – တနင်္ဂနွေ ၂၇ ဖေဖော်ဝါရီ ၂
+ ၀၂၈\n\nရမ်ဇာန် ဥပုသ်လ ကုန်ဆု
+ ံးချိန်တွင် ကျင်းပသော မွတ်
+ စလင်တို့၏ ပွဲတော် ဖြစ်သည်။
+  ရက်စွဲသည် အစ္စလာမ် ပြက္ခဒ
+ ိန်အတိုင်း ပြောင်းလဲသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20280302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:တောင်သူလယ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၂ မတ် ၂၀၂၈\n\nနိုင်ငံ၏ စားနပ်
+ ရိက္ခာကို စိုက်ပျိုးထုတ်လ
+ ုပ်ပေးသော တောင်သူလယ်သမားမ
+ ျားကို ဂုဏ်ပြုသည့်နေ့ ဖြစ်
+ ပြီး မတ်လ ၂ ရက်နေ့တွင် ကျရေ
+ ာက်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20280310@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:တပေါင်းလပြည့်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၁၀ 
+ မတ် ၂၀၂၈\n\nမြန်မာနှစ်၏ နောက
+ ်ဆုံးလ ဖြစ်သော တပေါင်းလ၏ လ
+ ပြည့်နေ့ ဖြစ်သည်။ နိုင်ငံအ
+ နှံ့ ဘုရားပွဲတော်များ ကျင်
+ းပကြပြီး ရွှေတိဂုံဘုရားပွ
+ ဲသည် အထင်ရှားဆုံး ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-fathers-20280310@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:အဖေများနေ့
+DESCRIPTION:သောကြာ ၁၀ မတ် ၂၀၂၈\n\nဖခင
+ ်များကို ကျေးဇူးတင်ဂုဏ်ပြ
+ ုသည့်နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20280327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280327
+DTEND;VALUE=DATE:20280328
+SUMMARY:တော်လှန်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂
+ ၇ မတ် ၂၀၂၈\n\n၁၉၄၅ ခုနှစ် မတ်လ
+  ၂၇ ရက်တွင် စတင်ခဲ့သော ဂျပန
+ ်ဖက်ဆစ် တော်လှန်ရေးကို အော
+ က်မေ့သည့်နေ့ ဖြစ်သည်။ တပ်မ
+ တော်နေ့ ဟုလည်း ခေါ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aprilFools-20280401@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:ဧပြီအရူးနေ့
+DESCRIPTION:စနေ ၁ ဧပြီ ၂၀၂၈\n\nဧပြီ ၁ ရ
+ က်နေ့တွင် ကျရောက်ပြီး ပျော
+ ်စရာ နောက်ပြောင်ကြသည့်နေ့ 
+ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20280413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280422
+SUMMARY:သင်္ကြန်နှင့် နှစ်ဆန်းတ
+ စ်ရက်
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၁၃ ဧပြီ ၂၀၂၈ – သောကြာ ၂၁ ဧပြ
+ ီ ၂၀၂၈\n\nမြန်မာနှစ်ကုန်တွင်
+  ကျင်းပသော ရေသဘင်ပွဲတော် ဖ
+ ြစ်ပြီး အကြိုနေ့၊ အကျနေ့၊ 
+ အကြတ်နေ့၊ အတက်နေ့ ပြီးနောက
+ ် နှစ်ဆန်းတစ်ရက်နေ့ ရောက်ရ
+ ှိသည်။ နှစ်ဟောင်း၏ အညစ်အကြ
+ ေးများ ဆေးကြောရန် ရေပက်ကြပ
+ ြီး ပွဲတော်ကာလနှင့် နှစ်ဆန
+ ်းရက်များတွင် ရုံးများ ပိတ
+ ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-goodFriday-20280414@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:သောကြာနေ့ကြီး
+DESCRIPTION:သောကြာ ၁၄ ဧပြီ ၂၀၂၈\n\nထမ
+ ြောက်ရာနေ့ မတိုင်မီ သောကြာ
+ နေ့တွင် ယေရှုခရစ် လက်ဝါးကပ
+ ်တိုင်ပေါ်တွင် အသေခံခြင်း
+ ကို ခရစ်ယာန်များ အောက်မေ့က
+ ြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-easter-20280416@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:ထမြောက်ရာနေ့
+DESCRIPTION:တနင်္ဂနွေ ၁၆ ဧပြီ ၂၀၂၈\n\
+ nယေရှုခရစ် ရှင်ပြန်ထမြောက်
+ ခြင်းကို ခရစ်ယာန်များ ကျင်
+ းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-earth-20280422@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280422
+DTEND;VALUE=DATE:20280423
+SUMMARY:ကမ္ဘာမြေနေ့
+DESCRIPTION:စနေ ၂၂ ဧပြီ ၂၀၂၈\n\nဧပြီ ၂
+ ၂ ရက်နေ့တွင် ကမ္ဘာတစ်ဝန်း 
+ သဘာဝပတ်ဝန်းကျင် ထိန်းသိမ်
+ းရေးကို အားပေးသည့်နေ့ ဖြစ်
+ သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20280501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:အလုပ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁ 
+ မေ ၂၀၂၈\n\nမေလ ၁ ရက်နေ့တွင် ကျ
+ ရောက်သော အပြည်ပြည်ဆိုင်ရာ 
+ အလုပ်သမားနေ့ ဖြစ်ပြီး လုပ်
+ သားပြည်သူများကို ဂုဏ်ပြုသ
+ ည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20280505@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280507
+SUMMARY:အိဒ်နေ့ (Eid al-Adha)
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၅ မ
+ ေ ၂၀၂၈ – စနေ ၆ မေ ၂၀၂၈\n\nဟဂ်ျခ
+ ရီး ပြီးဆုံးချိန်တွင် ကျင်
+ းပသော မွတ်စလင်တို့၏ ပူဇော်
+ ပွဲ ဖြစ်သည်။ ရက်စွဲသည် အစ္
+ စလာမ် ပြက္ခဒိန်အတိုင်း ပြေ
+ ာင်းလဲသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20280508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:ကဆုန်လပြည့် ဗုဒ္ဓနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၈ 
+ မေ ၂၀၂၈\n\nကဆုန်လပြည့်နေ့သည်
+  မြတ်စွာဘုရား ဖွားမြင်တော်
+ မူခြင်း၊ ဘုရားဖြစ်တော်မူခ
+ ြင်းနှင့် ပရိနိဗ္ဗာန်စံဝင
+ ်တော်မူခြင်းကို အထိမ်းအမှ
+ တ်ပြုသည်။ ဘုရားများရှိ ဗော
+ ဓိညောင်ပင်များကို ရေသွန်း
+ လောင်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-redCross-20280508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:ကြက်ခြေနီနေ့
+DESCRIPTION:တနင်္လာ ၈ မေ ၂၀၂၈\n\nကြက်
+ ခြေနီ တည်ထောင်သူ ဟင်နရီ ဒူ
+ နန့် မွေးနေ့ ဖြစ်သော မေလ ၈ ရ
+ က်တွင် ကျရောက်သည့် ကမ္ဘာ့က
+ ြက်ခြေနီနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mahathamaya-20280607@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280607
+DTEND;VALUE=DATE:20280608
+SUMMARY:မဟာသမယနေ့
+DESCRIPTION:ဗုဒ္ဓဟူး ၇ ဇွန် ၂၀၂၈\n\nန
+ ယုန်လပြည့်နေ့တွင် မြတ်စွာ
+ ဘုရား နတ်ဗြဟ္မာ အစည်းအဝေးက
+ ြီးအား မဟာသမယသုတ်ကို ဟောကြ
+ ားတော်မူခဲ့ခြင်းကို အောက်
+ မေ့သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20280706@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:ဝါဆိုလပြည့် ဓမ္မစကြာနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၆ ဇူလိုင် ၂၀၂၈\n\nဝါဆိုလပြည့
+ ်နေ့တွင် သုံးလကြာ ဝါတွင်းက
+ ာလ စတင်သည်။ ရဟန်းတော်များ 
+ ကျောင်းတွင် ဝါကပ်ကြပြီး လူ
+ အများ သီလ ပိုမို စောင့်ထိန
+ ်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20280719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280719
+DTEND;VALUE=DATE:20280720
+SUMMARY:အာဇာနည်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ဗုဒ္ဓဟူး 
+ ၁၉ ဇူလိုင် ၂၀၂၈\n\n၁၉၄၇ ခုနှစ
+ ် ဇူလိုင် ၁၉ ရက်တွင် လုပ်ကြ
+ ံခံခဲ့ရသော ဗိုလ်ချုပ်အောင
+ ်ဆန်းနှင့် အစိုးရအဖွဲ့ဝင်
+ များကို အောက်မေ့သည်။ နံနက်
+  ၁၀ နာရီ ၃၇ မိနစ်တွင် ဥဩဆွဲ၍
+  ငြိမ်သက်စွာ ဂါရဝပြုကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-taungpyone-20280731@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280731
+DTEND;VALUE=DATE:20280801
+SUMMARY:တောင်ပြုန်းပွဲတော်
+DESCRIPTION:တနင်္လာ ၃၁ ဇူလိုင် ၂၀၂၈
+ \n\nမန္တလေးအနီး တောင်ပြုန်း၌
+  ဝါခေါင်လတွင် ကျင်းပသော တေ
+ ာင်ပြုန်း မင်းညီနောင် နတ်ပ
+ ွဲတော် ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-metta-20280805@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280805
+DTEND;VALUE=DATE:20280806
+SUMMARY:မေတ္တာနေ့
+DESCRIPTION:စနေ ၅ ဩဂုတ် ၂၀၂၈\n\nဝါခေါ
+ င်လပြည့်နေ့ ဖြစ်ပြီး မေတ္တ
+ ာ ပွားများရန် အထူးသတ်မှတ်ထ
+ ားသောနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-yadanagu-20280813@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:ရတနာ့ဂူပွဲတော်
+DESCRIPTION:တနင်္ဂနွေ ၁၃ ဩဂုတ် ၂၀၂၈
+ \n\nအမရပူရအနီး ရတနာ့ဂူ၌ တော်
+ သလင်းလတွင် ကျင်းပသော ပုပ္ပ
+ ါးမယ်တော် နတ်ပွဲတော် ဖြစ်သ
+ ည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-garudhamma-20280903@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280903
+DTEND;VALUE=DATE:20280904
+SUMMARY:ဂရုဓမ္မနေ့
+DESCRIPTION:တနင်္ဂနွေ ၃ စက်တင်ဘာ ၂၀
+ ၂၈\n\nဝါတွင်းအတွင်း ကျရောက်သ
+ ော တော်သလင်းလပြည့် ဥပုသ်နေ
+ ့ ဖြစ်ပြီး ဘုရားများတွင် သ
+ ီလယူခြင်း၊ လှူဒါန်းခြင်းမ
+ ျား ပြုကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20281002@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281002
+DTEND;VALUE=DATE:20281005
+SUMMARY:သီတင်းကျွတ် မီးထွန်းပွဲ
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂ 
+ အောက်တိုဘာ ၂၀၂၈ – ဗုဒ္ဓဟူး 
+ ၄ အောက်တိုဘာ ၂၀၂၈\n\nသီတင်းက
+ ျွတ်လပြည့်နေ့တွင် သုံးလကြ
+ ာ ဝါတွင်းကာလ ကုန်ဆုံးသည်။ 
+ အိမ်များနှင့် ဘုရားများကိ
+ ု သုံးညတိုင်တိုင် ဆီမီး၊ မ
+ ီးအိမ်များ ထွန်းညှိကြပြီး 
+ လူငယ်များက မိဘ၊ ဆရာသမားနှင
+ ့် သက်ကြီးဝါကြီးများကို ကန
+ ်တော့ကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-worldTeachers-20281005@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281005
+DTEND;VALUE=DATE:20281006
+SUMMARY:ကမ္ဘာ့ဆရာများနေ့
+DESCRIPTION:ကြာသပတေး ၅ အောက်တိုဘာ ၂
+ ၀၂၈\n\nအောက်တိုဘာ ၅ ရက်နေ့တွ
+ င် ကျရောက်သော ယူနက်စကို၏ က
+ မ္ဘာ့ဆရာများနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20281017@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:ဒီဝါလီ
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၁၇ 
+ အောက်တိုဘာ ၂၀၂၈\n\nဟိန္ဒူဘာသ
+ ာဝင်တို့၏ မီးထွန်းပွဲတော် 
+ ဖြစ်ပြီး ဆီမီးများ ထွန်းညှ
+ ိကာ မုန့်များ ဝေငှ၍ ဆုတောင
+ ်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-unitedNations-20281024@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281024
+DTEND;VALUE=DATE:20281025
+SUMMARY:ကုလသမဂ္ဂနေ့
+DESCRIPTION:အင်္ဂါ ၂၄ အောက်တိုဘာ ၂၀
+ ၂၈\n\n၁၉၄၅ ခုနှစ် အောက်တိုဘာ 
+ ၂၄ ရက်တွင် ကုလသမဂ္ဂ ဖွဲ့စည
+ ်းတည်ထောင်ခြင်းကို အထိမ်း
+ အမှတ်ပြုသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20281031@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281102
+SUMMARY:တန်ဆောင်တိုင်
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၃၁ 
+ အောက်တိုဘာ ၂၀၂၈ – ဗုဒ္ဓဟူး 
+ ၁ နိုဝင်ဘာ ၂၀၂၈\n\nတန်ဆောင်မ
+ ုန်းလပြည့်နေ့သည် ကထိန်ကာလ 
+ ပြီးဆုံးရာ မီးထွန်းပွဲတော
+ ် ဖြစ်သည်။ တောင်ကြီးတွင် မ
+ ီးပုံးပျံပွဲ ကျင်းပပြီး ညလ
+ ုံးပေါက် မသိုးသင်္ကန်း ရက်
+ လုပ်ပြိုင်ပွဲများ ကျင်းပက
+ ြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-halloween-20281031@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281101
+SUMMARY:ဟယ်လိုဝင်း
+DESCRIPTION:အင်္ဂါ ၃၁ အောက်တိုဘာ ၂၀
+ ၂၈\n\nအောက်တိုဘာ ၃၁ ရက်နေ့ ညတ
+ ွင် ဝတ်စုံများ ဝတ်ဆင်ကာ ပျ
+ ော်ရွှင်ကြသည့်နေ့ ဖြစ်သည်
+ ။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20281111@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281111
+DTEND;VALUE=DATE:20281112
+SUMMARY:အမျိုးသားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၁၁ နို
+ ဝင်ဘာ ၂၀၂၈\n\nကိုလိုနီ ပညာရေ
+ းဥပဒေကို ဆန့်ကျင်ခဲ့သော ၁၉
+ ၂၀ ပြည့်နှစ် ပထမ ကျောင်းသာ
+ းသပိတ်ကို အောက်မေ့သည့်နေ့ 
+ ဖြစ်သည်။ တန်ဆောင်မုန်း လဆု
+ တ် ၁၀ ရက်နေ့တွင် ကျရောက်သည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-shanNewYear-20281117@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281117
+DTEND;VALUE=DATE:20281118
+SUMMARY:ရှမ်းနှစ်သစ်ကူး
+DESCRIPTION:သောကြာ ၁၇ နိုဝင်ဘာ ၂၀၂၈
+ \n\nနတ်တော်လဆန်း ၁ ရက်နေ့တွင
+ ် ကျရောက်သော ရှမ်းနှစ်သစ်က
+ ူးနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-authors-20281117@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281117
+DTEND;VALUE=DATE:20281118
+SUMMARY:စာဆိုတော်နေ့
+DESCRIPTION:သောကြာ ၁၇ နိုဝင်ဘာ ၂၀၂၈
+ \n\nမြန်မာ စာရေးဆရာ၊ စာဆိုတေ
+ ာ်များကို ဂုဏ်ပြုသည့်နေ့ ဖ
+ ြစ်ပြီး စာပေဟောပြောပွဲ၊ စာ
+ အုပ်ပြပွဲများ ကျင်းပကြသည်
+ ။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-karenNewYear-20281216@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281216
+DTEND;VALUE=DATE:20281217
+SUMMARY:ကရင်နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၁၆ ဒီဇ
+ င်ဘာ ၂၀၂၈\n\nပြာသိုလဆန်း ၁ ရက
+ ်နေ့တွင် ကျရောက်သော ကရင်နှ
+ စ်သစ်ကူးနေ့ ဖြစ်ပြီး ရိုးရ
+ ာ ကခုန်ဖျော်ဖြေမှုများဖြင
+ ့် ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20281225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:ခရစ္စမတ်
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂
+ ၅ ဒီဇင်ဘာ ၂၀၂၈\n\nခရစ်ယာန်မျ
+ ားက ဒီဇင်ဘာ ၂၅ ရက်နေ့တွင် ယ
+ ေရှုခရစ် မွေးဖွားခြင်းကို 
+ ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mothers-20281230@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281230
+DTEND;VALUE=DATE:20281231
+SUMMARY:အမေများနေ့
+DESCRIPTION:စနေ ၃၀ ဒီဇင်ဘာ ၂၀၂၈\n\nမိ
+ ခင်များကို ကျေးဇူးတင်ဂုဏ်
+ ပြုသည့်နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280111@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280119@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280126@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280203@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280203
+DTEND;VALUE=DATE:20280204
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280210@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280218@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280218
+DTEND;VALUE=DATE:20280219
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280224@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280224
+DTEND;VALUE=DATE:20280225
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280303@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280303
+DTEND;VALUE=DATE:20280304
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280310@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280318@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280318
+DTEND;VALUE=DATE:20280319
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280325@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280325
+DTEND;VALUE=DATE:20280326
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280402@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280402
+DTEND;VALUE=DATE:20280403
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နှောင်း တန်ခူး လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280409@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280410
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နှောင်း တန်ခူး လပြည့် ၁
+ ၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280417@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ခူး လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280423@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280423
+DTEND;VALUE=DATE:20280424
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ခူး လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280516@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280516
+DTEND;VALUE=DATE:20280517
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280523@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280523
+DTEND;VALUE=DATE:20280524
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280531@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280531
+DTEND;VALUE=DATE:20280601
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280607@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280607
+DTEND;VALUE=DATE:20280608
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280615@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280615
+DTEND;VALUE=DATE:20280616
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280621@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280621
+DTEND;VALUE=DATE:20280622
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280629@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280629
+DTEND;VALUE=DATE:20280630
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါဆို လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280706@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါဆို လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280714@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280714
+DTEND;VALUE=DATE:20280715
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါဆို လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280721@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280721
+DTEND;VALUE=DATE:20280722
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါဆို လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280729@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280729
+DTEND;VALUE=DATE:20280730
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280805@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280805
+DTEND;VALUE=DATE:20280806
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280813@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280819@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280819
+DTEND;VALUE=DATE:20280820
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280827@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280827
+DTEND;VALUE=DATE:20280828
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280903@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280903
+DTEND;VALUE=DATE:20280904
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280911@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280911
+DTEND;VALUE=DATE:20280912
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280918@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280918
+DTEND;VALUE=DATE:20280919
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280926@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280926
+DTEND;VALUE=DATE:20280927
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281003@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281011@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281011
+DTEND;VALUE=DATE:20281012
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281017@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281025@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281025
+DTEND;VALUE=DATE:20281026
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လပြည့် ၁
+ ၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281109@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281109
+DTEND;VALUE=DATE:20281110
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281116@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281116
+DTEND;VALUE=DATE:20281117
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281124@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281124
+DTEND;VALUE=DATE:20281125
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281201@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281201
+DTEND;VALUE=DATE:20281202
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281209@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281209
+DTEND;VALUE=DATE:20281210
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281215@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281215
+DTEND;VALUE=DATE:20281216
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281223@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281223
+DTEND;VALUE=DATE:20281224
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281230@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281230
+DTEND;VALUE=DATE:20281231
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-newYear-20290101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁ 
+ ဇန်နဝါရီ ၂၀၂၉\n\nခရစ်နှစ်သစ်
+ ၏ ပထမဆုံးနေ့ ဖြစ်ပြီး ၂၀၁၈ 
+ မှ ၂၀၂၁ ခုနှစ်အထိနှင့် ၂၀၂
+ ၅ ခုနှစ်မှစ၍ ရုံးပိတ်ရက် ဖ
+ ြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20290104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290104
+DTEND;VALUE=DATE:20290105
+SUMMARY:လွတ်လပ်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၄ ဇန်နဝါရီ ၂၀၂၉\n\n၁၉၄၈ ခုနှစ
+ ် ဇန်နဝါရီ ၄ ရက်တွင် ဗြိတိသ
+ ျှ ကိုလိုနီ အုပ်ချုပ်မှုမှ
+  လွတ်လပ်ရေး ရရှိခဲ့ခြင်းကိ
+ ု အထိမ်းအမှတ်ပြုသည်။ နိုင်
+ ငံအနှံ့ အလံလွှင့်ထူကာ ပွဲတ
+ ော်များ၊ အားကစားပြိုင်ပွဲ
+ များ ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-monNational-20290130@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290130
+DTEND;VALUE=DATE:20290131
+SUMMARY:မွန်အမျိုးသားနေ့
+DESCRIPTION:အင်္ဂါ ၃၀ ဇန်နဝါရီ ၂၀၂၉
+ \n\nတပို့တွဲလပြည့်ကျော် ၁ ရက
+ ်နေ့တွင် ကျရောက်ပြီး ဟံသာဝ
+ တီ (ပဲခူး) တည်ထောင်ခြင်းကို 
+ အောက်မေ့သည့် မွန်အမျိုးသာ
+ းနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20290212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290213
+SUMMARY:ပြည်ထောင်စုနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁
+ ၂ ဖေဖော်ဝါရီ ၂၀၂၉\n\n၁၉၄၇ ခုန
+ ှစ် ဖေဖော်ဝါရီ ၁၂ ရက်တွင် ဗ
+ မာ၊ ရှမ်း၊ ကချင်၊ ချင်း ခေါ
+ င်းဆောင်များ ပြည်ထောင်စု ထ
+ ူထောင်ရန် သဘောတူခဲ့သည့် ပင
+ ်လုံစာချုပ်ကို အောက်မေ့သည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20290213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:တရုတ်နှစ်သစ်ကူး
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၁၃ 
+ ဖေဖော်ဝါရီ ၂၀၂၉\n\nတရုတ်လူမျ
+ ိုးများ မိသားစု စုံညီကြပြီ
+ း ခြင်္သေ့က၊ အနီရောင် စာအိ
+ တ်များဖြင့် ကျင်းပကြသော နှ
+ စ်သစ်ကူးပွဲ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aungSanBirthday-20290213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:ဗိုလ်ချုပ်အောင်ဆန်း မွေ
+ းနေ့
+DESCRIPTION:အင်္ဂါ ၁၃ ဖေဖော်ဝါရီ ၂၀
+ ၂၉\n\nမြန်မာ့လွတ်လပ်ရေး ဖခင်
+  ဗိုလ်ချုပ်အောင်ဆန်း ၁၉၁၅ 
+ ခုနှစ် ဖေဖော်ဝါရီ ၁၃ ရက်တွ
+ င် မွေးဖွားခဲ့သည်။ ကလေးမျာ
+ းနေ့ အဖြစ်လည်း ကျင်းပသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlFitr-20290214@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290216
+SUMMARY:အိဒ်နေ့ (Eid al-Fitr)
+DESCRIPTION:ဗုဒ္ဓဟူး ၁၄ ဖေဖော်ဝါရီ 
+ ၂၀၂၉ – ကြာသပတေး ၁၅ ဖေဖော်ဝါ
+ ရီ ၂၀၂၉\n\nရမ်ဇာန် ဥပုသ်လ ကုန
+ ်ဆုံးချိန်တွင် ကျင်းပသော မ
+ ွတ်စလင်တို့၏ ပွဲတော် ဖြစ်သ
+ ည်။ ရက်စွဲသည် အစ္စလာမ် ပြက
+ ္ခဒိန်အတိုင်း ပြောင်းလဲသည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-valentines-20290214@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290215
+SUMMARY:ချစ်သူများနေ့
+DESCRIPTION:ဗုဒ္ဓဟူး ၁၄ ဖေဖော်ဝါရီ 
+ ၂၀၂၉\n\nဖေဖော်ဝါရီ ၁၄ ရက်နေ့
+ တွင် ကျရောက်သော ချစ်သူများ
+ နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20290227@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:တပေါင်းလပြည့်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂၇ 
+ ဖေဖော်ဝါရီ ၂၀၂၉\n\nမြန်မာနှစ
+ ်၏ နောက်ဆုံးလ ဖြစ်သော တပေါ
+ င်းလ၏ လပြည့်နေ့ ဖြစ်သည်။ န
+ ိုင်ငံအနှံ့ ဘုရားပွဲတော်မ
+ ျား ကျင်းပကြပြီး ရွှေတိဂုံ
+ ဘုရားပွဲသည် အထင်ရှားဆုံး ဖ
+ ြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-fathers-20290227@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:အဖေများနေ့
+DESCRIPTION:အင်္ဂါ ၂၇ ဖေဖော်ဝါရီ ၂၀
+ ၂၉\n\nဖခင်များကို ကျေးဇူးတင်
+ ဂုဏ်ပြုသည့်နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20290302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290302
+DTEND;VALUE=DATE:20290303
+SUMMARY:တောင်သူလယ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၂ မ
+ တ် ၂၀၂၉\n\nနိုင်ငံ၏ စားနပ်ရိ
+ က္ခာကို စိုက်ပျိုးထုတ်လုပ
+ ်ပေးသော တောင်သူလယ်သမားမျာ
+ းကို ဂုဏ်ပြုသည့်နေ့ ဖြစ်ပြ
+ ီး မတ်လ ၂ ရက်နေ့တွင် ကျရောက
+ ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20290327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290327
+DTEND;VALUE=DATE:20290328
+SUMMARY:တော်လှန်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂၇ 
+ မတ် ၂၀၂၉\n\n၁၉၄၅ ခုနှစ် မတ်လ ၂
+ ၇ ရက်တွင် စတင်ခဲ့သော ဂျပန်
+ ဖက်ဆစ် တော်လှန်ရေးကို အောက
+ ်မေ့သည့်နေ့ ဖြစ်သည်။ တပ်မတ
+ ော်နေ့ ဟုလည်း ခေါ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-goodFriday-20290330@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290330
+DTEND;VALUE=DATE:20290331
+SUMMARY:သောကြာနေ့ကြီး
+DESCRIPTION:သောကြာ ၃၀ မတ် ၂၀၂၉\n\nထမြ
+ ောက်ရာနေ့ မတိုင်မီ သောကြာန
+ ေ့တွင် ယေရှုခရစ် လက်ဝါးကပ်
+ တိုင်ပေါ်တွင် အသေခံခြင်းက
+ ို ခရစ်ယာန်များ အောက်မေ့ကြ
+ သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-easter-20290401@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+SUMMARY:ထမြောက်ရာနေ့
+DESCRIPTION:တနင်္ဂနွေ ၁ ဧပြီ ၂၀၂၉\n\n
+ ယေရှုခရစ် ရှင်ပြန်ထမြောက်
+ ခြင်းကို ခရစ်ယာန်များ ကျင်
+ းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aprilFools-20290401@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+SUMMARY:ဧပြီအရူးနေ့
+DESCRIPTION:တနင်္ဂနွေ ၁ ဧပြီ ၂၀၂၉\n\n
+ ဧပြီ ၁ ရက်နေ့တွင် ကျရောက်ပ
+ ြီး ပျော်စရာ နောက်ပြောင်ကြ
+ သည့်နေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20290413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290413
+DTEND;VALUE=DATE:20290422
+SUMMARY:သင်္ကြန်နှင့် နှစ်ဆန်းတ
+ စ်ရက်
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၁၃ 
+ ဧပြီ ၂၀၂၉ – စနေ ၂၁ ဧပြီ ၂၀၂၉\n
+ \nမြန်မာနှစ်ကုန်တွင် ကျင်း
+ ပသော ရေသဘင်ပွဲတော် ဖြစ်ပြီ
+ း အကြိုနေ့၊ အကျနေ့၊ အကြတ်န
+ ေ့၊ အတက်နေ့ ပြီးနောက် နှစ်
+ ဆန်းတစ်ရက်နေ့ ရောက်ရှိသည်
+ ။ နှစ်ဟောင်း၏ အညစ်အကြေးမျာ
+ း ဆေးကြောရန် ရေပက်ကြပြီး ပ
+ ွဲတော်ကာလနှင့် နှစ်ဆန်းရက
+ ်များတွင် ရုံးများ ပိတ်သည်
+ ။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-earth-20290422@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290422
+DTEND;VALUE=DATE:20290423
+SUMMARY:ကမ္ဘာမြေနေ့
+DESCRIPTION:တနင်္ဂနွေ ၂၂ ဧပြီ ၂၀၂၉\n\
+ nဧပြီ ၂၂ ရက်နေ့တွင် ကမ္ဘာတစ
+ ်ဝန်း သဘာဝပတ်ဝန်းကျင် ထိန်
+ းသိမ်းရေးကို အားပေးသည့်နေ
+ ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20290424@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290424
+DTEND;VALUE=DATE:20290426
+SUMMARY:အိဒ်နေ့ (Eid al-Adha)
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂၄ 
+ ဧပြီ ၂၀၂၉ – ဗုဒ္ဓဟူး ၂၅ ဧပြီ
+  ၂၀၂၉\n\nဟဂ်ျခရီး ပြီးဆုံးချ
+ ိန်တွင် ကျင်းပသော မွတ်စလင်
+ တို့၏ ပူဇော်ပွဲ ဖြစ်သည်။ ရ
+ က်စွဲသည် အစ္စလာမ် ပြက္ခဒိန
+ ်အတိုင်း ပြောင်းလဲသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20290427@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290427
+DTEND;VALUE=DATE:20290428
+SUMMARY:ကဆုန်လပြည့် ဗုဒ္ဓနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၂၇ 
+ ဧပြီ ၂၀၂၉\n\nကဆုန်လပြည့်နေ့သ
+ ည် မြတ်စွာဘုရား ဖွားမြင်တေ
+ ာ်မူခြင်း၊ ဘုရားဖြစ်တော်မ
+ ူခြင်းနှင့် ပရိနိဗ္ဗာန်စံ
+ ဝင်တော်မူခြင်းကို အထိမ်းအ
+ မှတ်ပြုသည်။ ဘုရားများရှိ ဗ
+ ောဓိညောင်ပင်များကို ရေသွန
+ ်းလောင်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20290501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290501
+DTEND;VALUE=DATE:20290502
+SUMMARY:အလုပ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၁ မ
+ ေ ၂၀၂၉\n\nမေလ ၁ ရက်နေ့တွင် ကျရ
+ ောက်သော အပြည်ပြည်ဆိုင်ရာ အ
+ လုပ်သမားနေ့ ဖြစ်ပြီး လုပ်သ
+ ားပြည်သူများကို ဂုဏ်ပြုသည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-redCross-20290508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290508
+DTEND;VALUE=DATE:20290509
+SUMMARY:ကြက်ခြေနီနေ့
+DESCRIPTION:အင်္ဂါ ၈ မေ ၂၀၂၉\n\nကြက်ခ
+ ြေနီ တည်ထောင်သူ ဟင်နရီ ဒူန
+ န့် မွေးနေ့ ဖြစ်သော မေလ ၈ ရက
+ ်တွင် ကျရောက်သည့် ကမ္ဘာ့ကြ
+ က်ခြေနီနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mahathamaya-20290527@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290527
+DTEND;VALUE=DATE:20290528
+SUMMARY:မဟာသမယနေ့
+DESCRIPTION:တနင်္ဂနွေ ၂၇ မေ ၂၀၂၉\n\nန
+ ယုန်လပြည့်နေ့တွင် မြတ်စွာ
+ ဘုရား နတ်ဗြဟ္မာ အစည်းအဝေးက
+ ြီးအား မဟာသမယသုတ်ကို ဟောကြ
+ ားတော်မူခဲ့ခြင်းကို အောက်
+ မေ့သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20290719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290719
+DTEND;VALUE=DATE:20290720
+SUMMARY:အာဇာနည်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၁၉ ဇူလိုင် ၂၀၂၉\n\n၁၉၄၇ ခုနှစ
+ ် ဇူလိုင် ၁၉ ရက်တွင် လုပ်ကြ
+ ံခံခဲ့ရသော ဗိုလ်ချုပ်အောင
+ ်ဆန်းနှင့် အစိုးရအဖွဲ့ဝင်
+ များကို အောက်မေ့သည်။ နံနက်
+  ၁၀ နာရီ ၃၇ မိနစ်တွင် ဥဩဆွဲ၍
+  ငြိမ်သက်စွာ ဂါရဝပြုကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20290725@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290725
+DTEND;VALUE=DATE:20290726
+SUMMARY:ဝါဆိုလပြည့် ဓမ္မစကြာနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ဗုဒ္ဓဟူး 
+ ၂၅ ဇူလိုင် ၂၀၂၉\n\nဝါဆိုလပြည
+ ့်နေ့တွင် သုံးလကြာ ဝါတွင်း
+ ကာလ စတင်သည်။ ရဟန်းတော်များ
+  ကျောင်းတွင် ဝါကပ်ကြပြီး လ
+ ူအများ သီလ ပိုမို စောင့်ထိ
+ န်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-taungpyone-20290819@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290819
+DTEND;VALUE=DATE:20290820
+SUMMARY:တောင်ပြုန်းပွဲတော်
+DESCRIPTION:တနင်္ဂနွေ ၁၉ ဩဂုတ် ၂၀၂၉
+ \n\nမန္တလေးအနီး တောင်ပြုန်း၌
+  ဝါခေါင်လတွင် ကျင်းပသော တေ
+ ာင်ပြုန်း မင်းညီနောင် နတ်ပ
+ ွဲတော် ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-metta-20290824@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290824
+DTEND;VALUE=DATE:20290825
+SUMMARY:မေတ္တာနေ့
+DESCRIPTION:သောကြာ ၂၄ ဩဂုတ် ၂၀၂၉\n\nဝ
+ ါခေါင်လပြည့်နေ့ ဖြစ်ပြီး မ
+ ေတ္တာ ပွားများရန် အထူးသတ်မ
+ ှတ်ထားသောနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-yadanagu-20290901@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290901
+DTEND;VALUE=DATE:20290902
+SUMMARY:ရတနာ့ဂူပွဲတော်
+DESCRIPTION:စနေ ၁ စက်တင်ဘာ ၂၀၂၉\n\nအမ
+ ရပူရအနီး ရတနာ့ဂူ၌ တော်သလင်
+ းလတွင် ကျင်းပသော ပုပ္ပါးမယ
+ ်တော် နတ်ပွဲတော် ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-garudhamma-20290922@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290922
+DTEND;VALUE=DATE:20290923
+SUMMARY:ဂရုဓမ္မနေ့
+DESCRIPTION:စနေ ၂၂ စက်တင်ဘာ ၂၀၂၉\n\nဝ
+ ါတွင်းအတွင်း ကျရောက်သော တေ
+ ာ်သလင်းလပြည့် ဥပုသ်နေ့ ဖြစ
+ ်ပြီး ဘုရားများတွင် သီလယူခ
+ ြင်း၊ လှူဒါန်းခြင်းများ ပြ
+ ုကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-worldTeachers-20291005@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291005
+DTEND;VALUE=DATE:20291006
+SUMMARY:ကမ္ဘာ့ဆရာများနေ့
+DESCRIPTION:သောကြာ ၅ အောက်တိုဘာ ၂၀၂
+ ၉\n\nအောက်တိုဘာ ၅ ရက်နေ့တွင် 
+ ကျရောက်သော ယူနက်စကို၏ ကမ္ဘ
+ ာ့ဆရာများနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20291021@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291021
+DTEND;VALUE=DATE:20291024
+SUMMARY:သီတင်းကျွတ် မီးထွန်းပွဲ
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၂၁ အောက်တိုဘာ ၂၀၂၉ – အင်္ဂ
+ ါ ၂၃ အောက်တိုဘာ ၂၀၂၉\n\nသီတင်
+ းကျွတ်လပြည့်နေ့တွင် သုံးလ
+ ကြာ ဝါတွင်းကာလ ကုန်ဆုံးသည်
+ ။ အိမ်များနှင့် ဘုရားများက
+ ို သုံးညတိုင်တိုင် ဆီမီး၊ 
+ မီးအိမ်များ ထွန်းညှိကြပြီ
+ း လူငယ်များက မိဘ၊ ဆရာသမားန
+ ှင့် သက်ကြီးဝါကြီးများကို 
+ ကန်တော့ကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-unitedNations-20291024@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291024
+DTEND;VALUE=DATE:20291025
+SUMMARY:ကုလသမဂ္ဂနေ့
+DESCRIPTION:ဗုဒ္ဓဟူး ၂၄ အောက်တိုဘာ 
+ ၂၀၂၉\n\n၁၉၄၅ ခုနှစ် အောက်တို
+ ဘာ ၂၄ ရက်တွင် ကုလသမဂ္ဂ ဖွဲ့
+ စည်းတည်ထောင်ခြင်းကို အထိမ
+ ်းအမှတ်ပြုသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-halloween-20291031@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291031
+DTEND;VALUE=DATE:20291101
+SUMMARY:ဟယ်လိုဝင်း
+DESCRIPTION:ဗုဒ္ဓဟူး ၃၁ အောက်တိုဘာ 
+ ၂၀၂၉\n\nအောက်တိုဘာ ၃၁ ရက်နေ့ 
+ ညတွင် ဝတ်စုံများ ဝတ်ဆင်ကာ 
+ ပျော်ရွှင်ကြသည့်နေ့ ဖြစ်သ
+ ည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20291105@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:ဒီဝါလီ
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၅ 
+ နိုဝင်ဘာ ၂၀၂၉\n\nဟိန္ဒူဘာသာဝ
+ င်တို့၏ မီးထွန်းပွဲတော် ဖြ
+ စ်ပြီး ဆီမီးများ ထွန်းညှိက
+ ာ မုန့်များ ဝေငှ၍ ဆုတောင်း
+ ကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20291119@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291119
+DTEND;VALUE=DATE:20291121
+SUMMARY:တန်ဆောင်တိုင်
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁
+ ၉ နိုဝင်ဘာ ၂၀၂၉ – အင်္ဂါ ၂၀ 
+ နိုဝင်ဘာ ၂၀၂၉\n\nတန်ဆောင်မုန
+ ်းလပြည့်နေ့သည် ကထိန်ကာလ ပြ
+ ီးဆုံးရာ မီးထွန်းပွဲတော် ဖ
+ ြစ်သည်။ တောင်ကြီးတွင် မီးပ
+ ုံးပျံပွဲ ကျင်းပပြီး ညလုံး
+ ပေါက် မသိုးသင်္ကန်း ရက်လုပ
+ ်ပြိုင်ပွဲများ ကျင်းပကြသည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20291130@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291130
+DTEND;VALUE=DATE:20291201
+SUMMARY:အမျိုးသားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၃၀ 
+ နိုဝင်ဘာ ၂၀၂၉\n\nကိုလိုနီ ပည
+ ာရေးဥပဒေကို ဆန့်ကျင်ခဲ့သေ
+ ာ ၁၉၂၀ ပြည့်နှစ် ပထမ ကျောင်
+ းသားသပိတ်ကို အောက်မေ့သည့်
+ နေ့ ဖြစ်သည်။ တန်ဆောင်မုန်း
+  လဆုတ် ၁၀ ရက်နေ့တွင် ကျရောက
+ ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-shanNewYear-20291206@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291206
+DTEND;VALUE=DATE:20291207
+SUMMARY:ရှမ်းနှစ်သစ်ကူး
+DESCRIPTION:ကြာသပတေး ၆ ဒီဇင်ဘာ ၂၀၂၉
+ \n\nနတ်တော်လဆန်း ၁ ရက်နေ့တွင
+ ် ကျရောက်သော ရှမ်းနှစ်သစ်က
+ ူးနေ့ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-authors-20291206@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291206
+DTEND;VALUE=DATE:20291207
+SUMMARY:စာဆိုတော်နေ့
+DESCRIPTION:ကြာသပတေး ၆ ဒီဇင်ဘာ ၂၀၂၉
+ \n\nမြန်မာ စာရေးဆရာ၊ စာဆိုတေ
+ ာ်များကို ဂုဏ်ပြုသည့်နေ့ ဖ
+ ြစ်ပြီး စာပေဟောပြောပွဲ၊ စာ
+ အုပ်ပြပွဲများ ကျင်းပကြသည်
+ ။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20291225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291225
+DTEND;VALUE=DATE:20291226
+SUMMARY:ခရစ္စမတ်
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂၅ 
+ ဒီဇင်ဘာ ၂၀၂၉\n\nခရစ်ယာန်များ
+ က ဒီဇင်ဘာ ၂၅ ရက်နေ့တွင် ယေရ
+ ှုခရစ် မွေးဖွားခြင်းကို ကျ
+ င်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290107@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290107
+DTEND;VALUE=DATE:20290108
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290114@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290114
+DTEND;VALUE=DATE:20290115
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပြာသို လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290122@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290122
+DTEND;VALUE=DATE:20290123
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290129@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290129
+DTEND;VALUE=DATE:20290130
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290206@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290206
+DTEND;VALUE=DATE:20290207
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290213
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပို့တွဲ လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290220@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290220
+DTEND;VALUE=DATE:20290221
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290227@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290307@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290307
+DTEND;VALUE=DATE:20290308
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290314@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290314
+DTEND;VALUE=DATE:20290315
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တပေါင်း လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290322@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290322
+DTEND;VALUE=DATE:20290323
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နှောင်း တန်ခူး လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290329@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290329
+DTEND;VALUE=DATE:20290330
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နှောင်း တန်ခူး လပြည့် ၁
+ ၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290406@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290406
+DTEND;VALUE=DATE:20290407
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နှောင်း တန်ခူး လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290412@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290412
+DTEND;VALUE=DATE:20290413
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နှောင်း တန်ခူး လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290420@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290420
+DTEND;VALUE=DATE:20290421
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290427@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290427
+DTEND;VALUE=DATE:20290428
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290505@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290505
+DTEND;VALUE=DATE:20290506
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290512@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290512
+DTEND;VALUE=DATE:20290513
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ကဆုန် လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290520@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290520
+DTEND;VALUE=DATE:20290521
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290527@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290527
+DTEND;VALUE=DATE:20290528
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290604@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290604
+DTEND;VALUE=DATE:20290605
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290610@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290610
+DTEND;VALUE=DATE:20290611
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နယုန် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290618@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290618
+DTEND;VALUE=DATE:20290619
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပ ဝါဆို လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290625@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290625
+DTEND;VALUE=DATE:20290626
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပ ဝါဆို လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290703@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290703
+DTEND;VALUE=DATE:20290704
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပ ဝါဆို လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290710@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290710
+DTEND;VALUE=DATE:20290711
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ပ ဝါဆို လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290718@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290718
+DTEND;VALUE=DATE:20290719
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဒု ဝါဆို လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290725@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290725
+DTEND;VALUE=DATE:20290726
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဒု ဝါဆို လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290802@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290802
+DTEND;VALUE=DATE:20290803
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဒု ဝါဆို လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290809@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290809
+DTEND;VALUE=DATE:20290810
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဒု ဝါဆို လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290817@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290817
+DTEND;VALUE=DATE:20290818
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290824@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290824
+DTEND;VALUE=DATE:20290825
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290901@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290901
+DTEND;VALUE=DATE:20290902
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290907@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290907
+DTEND;VALUE=DATE:20290908
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:ဝါခေါင် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290915@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290915
+DTEND;VALUE=DATE:20290916
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290922@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290922
+DTEND;VALUE=DATE:20290923
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290930@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290930
+DTEND;VALUE=DATE:20291001
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291007@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291007
+DTEND;VALUE=DATE:20291008
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တော်သလင်း လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291015@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291015
+DTEND;VALUE=DATE:20291016
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291022@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291022
+DTEND;VALUE=DATE:20291023
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291030@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291030
+DTEND;VALUE=DATE:20291031
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291105@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:သီတင်းကျွတ် လကွယ် ၁၄
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291113@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291113
+DTEND;VALUE=DATE:20291114
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291120@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291120
+DTEND;VALUE=DATE:20291121
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လပြည့် ၁
+ ၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291128@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291128
+DTEND;VALUE=DATE:20291129
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291205@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291205
+DTEND;VALUE=DATE:20291206
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:တန်ဆောင်မုန်း လကွယ် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291213
+DTEND;VALUE=DATE:20291214
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လဆန်း ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291220@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291220
+DTEND;VALUE=DATE:20291221
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လပြည့် ၁၅
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291228@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291228
+DTEND;VALUE=DATE:20291229
+SUMMARY:ဥပုသ်နေ့
+DESCRIPTION:နတ်တော် လဆုတ် ၈
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

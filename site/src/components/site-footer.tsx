@@ -30,6 +30,9 @@ export function SiteFooter({ dict, locale }: { dict: Dictionary; locale: Locale 
           <Link href={`/${locale}/whats-new`} className="text-night-100 hover:text-white">
             {dict.footer.whatsNew}
           </Link>
+          <Link href={`/${locale}/subscribe`} className="text-night-100 hover:text-white">
+            {dict.footer.subscribe}
+          </Link>
           <a href={links.github} className="text-night-100 hover:text-white">
             {dict.footer.github}
           </a>

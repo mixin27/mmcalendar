@@ -11,6 +11,7 @@
     "studio": "Studio",
     "templates": "Templates",
     "whatsNew": "What's new",
+    "subscribe": "Holidays",
     "download": "Download",
     "language": "Language",
     "skip": "Skip to content"
@@ -123,6 +124,7 @@
     "deleteData": "Delete your data",
     "support": "Support",
     "whatsNew": "What's new",
+    "subscribe": "Holiday calendar",
     "github": "Source on GitHub",
     "made": "Made for the Myanmar calendar community",
     "license": "MIT License"
@@ -158,6 +160,31 @@
       "clean-corporate": "An office calendar with your logo, monthly goals and notes.",
       "studio-bold": "A big month number, your logo, key dates and deadlines."
     }
+  },
+  "subscribePage": {
+    "title": "Myanmar holidays in your calendar",
+    "description": "Subscribe once and Myanmar public holidays, or every holiday and Sabbath day, appear in Google Calendar, Apple Calendar or Outlook, and stay up to date.",
+    "coverage": "Covers {first} to {last}. Calendars check for changes about once a week.",
+    "publicTitle": "Public holidays",
+    "publicBody": "Days government offices close, such as Thingyan, Independence Day and the full-moon days of Kason and Thadingyut.",
+    "allTitle": "Holidays and Sabbath days",
+    "allBody": "Every holiday and observance the app shows, and each Sabbath (ဥပုသ်) day with its Myanmar date.",
+    "english": "English",
+    "myanmar": "Myanmar",
+    "subscribe": "Subscribe",
+    "subscribeHint": "Apple Calendar, Outlook and other calendar apps",
+    "google": "Add to Google Calendar",
+    "download": "Download .ics",
+    "copy": "Feed address",
+    "howTitle": "How to add it",
+    "howSteps": [
+      "On an iPhone, iPad or Mac, tap Subscribe and confirm. The holidays appear as a separate calendar you can hide or colour.",
+      "For Google Calendar, open Add to Google Calendar on a computer. On a phone, Google Calendar shows it once it's added on the web.",
+      "For Outlook, choose Add calendar › Subscribe from web and paste the feed address.",
+      "Download .ics adds a one-off copy instead; it won't update."
+    ],
+    "noteTitle": "Good to know",
+    "note": "The dates come from the Myanmar Calendar app's own calculations. The government sometimes announces extra days off at short notice; the app and these feeds add them when they're known."
   },
   "whatsNewPage": {
     "eyebrow": "Release notes",

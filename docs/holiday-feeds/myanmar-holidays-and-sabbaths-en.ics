@@ -1,0 +1,3466 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Myanmar Calendar//Holiday feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Myanmar holidays and Sabbath days
+X-WR-CALDESC:From the Myanmar Calendar app (mmcalendar.kyawzayartun.com)
+X-WR-TIMEZONE:Asia/Yangon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+X-MMCALENDAR-YEARS:2026-2029
+BEGIN:VEVENT
+UID:holiday-newYear-20260101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday · Thursday 1 January 2026\n\nThe first day of t
+ he Gregorian year\, a public holiday in Myanmar from 2018 to 2021 and agai
+ n since 2025.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mothers-20260102@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:Mother's Day
+DESCRIPTION:Friday 2 January 2026\n\nA day to thank and honour mothers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20260104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday · Sunday 4 January 2026\n\nMarks Myanmar's inde
+ pendence from British rule on 4 January 1948. Flags go up across the count
+ ry\, and many towns hold fairs and sports.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-monNational-20260202@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260202
+DTEND;VALUE=DATE:20260203
+SUMMARY:Mon National Day
+DESCRIPTION:Monday 2 February 2026\n\nFalls the day after the full moon of 
+ Tabodwe and recalls the founding of Hanthawaddy (Bago).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20260212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:Union Day
+DESCRIPTION:Public holiday · Thursday 12 February 2026\n\nCommemorates the
+  Panglong Agreement of 12 February 1947\, when leaders of the Bamar\, Shan
+ \, Kachin and Chin peoples agreed to form a union.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aungSanBirthday-20260213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+SUMMARY:General Aung San's Birthday
+DESCRIPTION:Friday 13 February 2026\n\nGeneral Aung San\, the father of Mya
+ nmar's independence\, was born on 13 February 1915. The day is also Childr
+ en's Day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-valentines-20260214@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+SUMMARY:Valentine's Day
+DESCRIPTION:Saturday 14 February 2026\n\nA day for sweethearts\, on 14 Febr
+ uary.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20260216@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260218
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday · Monday 16 February 2026 – Tuesday 17 Februa
+ ry 2026\n\nThe Lunar New Year\, celebrated by Chinese communities with fam
+ ily reunions\, lion dances and red envelopes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20260302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Peasants' Day
+DESCRIPTION:Public holiday · Monday 2 March 2026\n\nHonours the farmers wh
+ o grow the country's food. It falls on 2 March.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20260302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Full Moon of Tabaung
+DESCRIPTION:Public holiday · Monday 2 March 2026\n\nThe full moon of Tabau
+ ng\, the last month of the Myanmar year. Pagoda festivals are held across 
+ the country\, the best known at Shwedagon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-fathers-20260302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Father's Day
+DESCRIPTION:Monday 2 March 2026\n\nA day to thank and honour fathers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlFitr-20260320@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260322
+SUMMARY:Eid al-Fitr
+DESCRIPTION:Friday 20 March 2026 – Saturday 21 March 2026\n\nThe Muslim f
+ estival that ends the fasting month of Ramadan. Its date follows the Islam
+ ic lunar calendar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20260327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:Resistance Day
+DESCRIPTION:Public holiday · Friday 27 March 2026\n\nRecalls the armed upr
+ ising against the Japanese occupation that began on 27 March 1945. It is a
+ lso called Armed Forces Day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aprilFools-20260401@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:April Fools' Day
+DESCRIPTION:Wednesday 1 April 2026\n\nA day for practical jokes\, on 1 Apri
+ l.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-goodFriday-20260403@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Friday 3 April 2026\n\nChristians remember the crucifixion of J
+ esus on the Friday before Easter.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-easter-20260405@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Easter
+DESCRIPTION:Sunday 5 April 2026\n\nChristians celebrate the resurrection of
+  Jesus.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20260413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260422
+SUMMARY:Thingyan and Myanmar New Year
+DESCRIPTION:Public holiday · Monday 13 April 2026 – Tuesday 21 April 202
+ 6\n\nThe water festival that ends the Myanmar year: Akyo\, Akya\, Akyat an
+ d Atat\, then New Year's Day. People splash water to wash away the old yea
+ r\, and offices stay closed through the festival and the days after New Ye
+ ar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-earth-20260422@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:Earth Day
+DESCRIPTION:Wednesday 22 April 2026\n\nA worldwide day for protecting the e
+ nvironment\, on 22 April.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20260430@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:Buddha Day
+DESCRIPTION:Public holiday · Thursday 30 April 2026\n\nThe full moon of Ka
+ son marks the Buddha's birth\, enlightenment and passing. People pour wate
+ r on the Bodhi trees at pagodas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20260501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday · Friday 1 May 2026\n\nInternational Workers' D
+ ay on 1 May\, honouring working people.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-redCross-20260508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Red Cross Day
+DESCRIPTION:Friday 8 May 2026\n\nWorld Red Cross Day\, on 8 May\, the birth
+ day of its founder Henry Dunant.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20260527@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260529
+SUMMARY:Eid al-Adha
+DESCRIPTION:Public holiday · Wednesday 27 May 2026 – Thursday 28 May 202
+ 6\n\nThe Muslim festival of sacrifice\, at the end of the Hajj pilgrimage.
+  Its date follows the Islamic lunar calendar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mahathamaya-20260530@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:Mahathamaya Day
+DESCRIPTION:Saturday 30 May 2026\n\nThe full moon of Nayon recalls the Budd
+ ha teaching the Mahasamaya Sutta to a great gathering of devas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20260719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Martyrs' Day
+DESCRIPTION:Public holiday · Sunday 19 July 2026\n\nRemembers General Aung
+  San and the cabinet members assassinated on 19 July 1947. Sirens sound at
+  10:37 am\, the time of the attack.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20260729@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:Start of Buddhist Lent
+DESCRIPTION:Public holiday · Wednesday 29 July 2026\n\nThe full moon of Wa
+ so begins the three-month Buddhist Lent. Monks stay in their monasteries\,
+  and many people keep extra precepts.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-taungpyone-20260823@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:Taungpyone Festival
+DESCRIPTION:Sunday 23 August 2026\n\nThe nat festival at Taungpyone near Ma
+ ndalay\, held in Wagaung for the two Taungpyone brother spirits.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-metta-20260828@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Metta Day
+DESCRIPTION:Friday 28 August 2026\n\nThe full moon of Wagaung\, a day for p
+ ractising loving-kindness.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-yadanagu-20260905@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:Yadanagu Festival
+DESCRIPTION:Saturday 5 September 2026\n\nThe nat festival at Yadanagu near 
+ Amarapura\, held in Tawthalin for the mother of the Taungpyone brothers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-garudhamma-20260926@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:Garudhamma Day
+DESCRIPTION:Saturday 26 September 2026\n\nThe full moon of Tawthalin\, one 
+ of the Buddhist observance days of Lent\, kept with precepts and offerings
+  at pagodas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-worldTeachers-20261005@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:World Teachers' Day
+DESCRIPTION:Monday 5 October 2026\n\nUNESCO's day for teachers\, on 5 Octob
+ er.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-unitedNations-20261024@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:United Nations Day
+DESCRIPTION:Saturday 24 October 2026\n\nMarks the founding of the United Na
+ tions on 24 October 1945.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20261025@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261028
+SUMMARY:Thadingyut
+DESCRIPTION:Public holiday · Sunday 25 October 2026 – Tuesday 27 October
+  2026\n\nThe full moon of Thadingyut ends the three-month Buddhist Lent. H
+ omes and pagodas are lit with candles and lanterns for three nights\, and 
+ younger people pay respects to parents\, teachers and elders.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-halloween-20261031@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Halloween
+DESCRIPTION:Saturday 31 October 2026\n\nAn evening of costumes and treats\,
+  on 31 October.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20261108@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Diwali
+DESCRIPTION:Public holiday · Sunday 8 November 2026\n\nThe Hindu festival 
+ of lights\, celebrated with oil lamps\, sweets and prayers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20261123@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261125
+SUMMARY:Tazaungdaing
+DESCRIPTION:Public holiday · Monday 23 November 2026 – Tuesday 24 Novemb
+ er 2026\n\nThe full moon of Tazaungmon closes the robe-offering season. It
+  is a festival of lights\, with fire balloons in Taunggyi and overnight co
+ ntests weaving monks' robes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20261204@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:National Day
+DESCRIPTION:Public holiday · Friday 4 December 2026\n\nCommemorates the 19
+ 20 university students' strike against the colonial education law\, the st
+ art of the national movement. It falls on the 10th day of the waning moon 
+ of Tazaungmon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-shanNewYear-20261210@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Shan New Year
+DESCRIPTION:Thursday 10 December 2026\n\nThe Shan New Year\, on the first d
+ ay of the waxing moon of Nadaw.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-authors-20261210@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Authors' Day
+DESCRIPTION:Thursday 10 December 2026\n\nHonours Myanmar writers and poets\
+ , with literary talks and book fairs.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20261225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas
+DESCRIPTION:Public holiday · Friday 25 December 2026\n\nChristians celebra
+ te the birth of Jesus on 25 December.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260102@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260110@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260117@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260125@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260201@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260209@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260209
+DTEND;VALUE=DATE:20260210
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260215@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260223@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260310@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260317@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260325@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:Sabbath day
+DESCRIPTION:Late Tagu Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260401@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Sabbath day
+DESCRIPTION:Late Tagu Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260409@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:Sabbath day
+DESCRIPTION:Late Tagu Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260415@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:Sabbath day
+DESCRIPTION:Late Tagu New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260423@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:Sabbath day
+DESCRIPTION:Kason Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260430@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:Sabbath day
+DESCRIPTION:Kason Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Sabbath day
+DESCRIPTION:Kason Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260515@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Sabbath day
+DESCRIPTION:Kason New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260523@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260530@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260607@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260614@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260622@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:Sabbath day
+DESCRIPTION:First Waso Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260629@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:Sabbath day
+DESCRIPTION:First Waso Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260707@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:Sabbath day
+DESCRIPTION:First Waso Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260714@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:Sabbath day
+DESCRIPTION:First Waso New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260722@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:Sabbath day
+DESCRIPTION:Second Waso Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260729@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:Sabbath day
+DESCRIPTION:Second Waso Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260806@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:Sabbath day
+DESCRIPTION:Second Waso Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260813@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:Sabbath day
+DESCRIPTION:Second Waso New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260821@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260828@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260905@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260911@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260919@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20260926@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261004@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261011@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261019@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261026@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261103@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261109@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261117@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261124@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261202@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261209@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261217@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20261224@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-newYear-20270101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday · Friday 1 January 2027\n\nThe first day of the
+  Gregorian year\, a public holiday in Myanmar from 2018 to 2021 and again 
+ since 2025.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20270104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday · Monday 4 January 2027\n\nMarks Myanmar's inde
+ pendence from British rule on 4 January 1948. Flags go up across the count
+ ry\, and many towns hold fairs and sports.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-karenNewYear-20270108@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Karen New Year
+DESCRIPTION:Public holiday · Friday 8 January 2027\n\nThe Karen New Year\,
+  on the first day of the month of Pyatho\, celebrated with traditional dan
+ ces and music.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mothers-20270122@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Mother's Day
+DESCRIPTION:Friday 22 January 2027\n\nA day to thank and honour mothers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20270207@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday · Sunday 7 February 2027\n\nThe Lunar New Year\
+ , celebrated by Chinese communities with family reunions\, lion dances and
+  red envelopes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20270212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Union Day
+DESCRIPTION:Public holiday · Friday 12 February 2027\n\nCommemorates the P
+ anglong Agreement of 12 February 1947\, when leaders of the Bamar\, Shan\,
+  Kachin and Chin peoples agreed to form a union.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aungSanBirthday-20270213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:General Aung San's Birthday
+DESCRIPTION:Saturday 13 February 2027\n\nGeneral Aung San\, the father of M
+ yanmar's independence\, was born on 13 February 1915. The day is also Chil
+ dren's Day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-valentines-20270214@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Valentine's Day
+DESCRIPTION:Sunday 14 February 2027\n\nA day for sweethearts\, on 14 Februa
+ ry.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-monNational-20270222@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Mon National Day
+DESCRIPTION:Monday 22 February 2027\n\nFalls the day after the full moon of
+  Tabodwe and recalls the founding of Hanthawaddy (Bago).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20270302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Peasants' Day
+DESCRIPTION:Public holiday · Tuesday 2 March 2027\n\nHonours the farmers w
+ ho grow the country's food. It falls on 2 March.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlFitr-20270309@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:Eid al-Fitr
+DESCRIPTION:Tuesday 9 March 2027 – Wednesday 10 March 2027\n\nThe Muslim 
+ festival that ends the fasting month of Ramadan. Its date follows the Isla
+ mic lunar calendar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20270322@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Full Moon of Tabaung
+DESCRIPTION:Public holiday · Monday 22 March 2027\n\nThe full moon of Taba
+ ung\, the last month of the Myanmar year. Pagoda festivals are held across
+  the country\, the best known at Shwedagon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-fathers-20270322@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Father's Day
+DESCRIPTION:Monday 22 March 2027\n\nA day to thank and honour fathers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-goodFriday-20270326@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Friday 26 March 2027\n\nChristians remember the crucifixion of 
+ Jesus on the Friday before Easter.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20270327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Resistance Day
+DESCRIPTION:Public holiday · Saturday 27 March 2027\n\nRecalls the armed u
+ prising against the Japanese occupation that began on 27 March 1945. It is
+  also called Armed Forces Day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-easter-20270328@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter
+DESCRIPTION:Sunday 28 March 2027\n\nChristians celebrate the resurrection o
+ f Jesus.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aprilFools-20270401@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:April Fools' Day
+DESCRIPTION:Thursday 1 April 2027\n\nA day for practical jokes\, on 1 April
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20270413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270422
+SUMMARY:Thingyan and Myanmar New Year
+DESCRIPTION:Public holiday · Tuesday 13 April 2027 – Wednesday 21 April 
+ 2027\n\nThe water festival that ends the Myanmar year: Akyo\, Akya\, Akyat
+  and Atat\, then New Year's Day. People splash water to wash away the old 
+ year\, and offices stay closed through the festival and the days after New
+  Year.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-earth-20270422@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Earth Day
+DESCRIPTION:Thursday 22 April 2027\n\nA worldwide day for protecting the en
+ vironment\, on 22 April.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20270501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday · Saturday 1 May 2027\n\nInternational Workers'
+  Day on 1 May\, honouring working people.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-redCross-20270508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Red Cross Day
+DESCRIPTION:Saturday 8 May 2027\n\nWorld Red Cross Day\, on 8 May\, the bir
+ thday of its founder Henry Dunant.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20270516@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270518
+SUMMARY:Eid al-Adha
+DESCRIPTION:Public holiday · Sunday 16 May 2027 – Monday 17 May 2027\n\n
+ The Muslim festival of sacrifice\, at the end of the Hajj pilgrimage. Its 
+ date follows the Islamic lunar calendar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20270520@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha Day
+DESCRIPTION:Public holiday · Thursday 20 May 2027\n\nThe full moon of Kaso
+ n marks the Buddha's birth\, enlightenment and passing. People pour water 
+ on the Bodhi trees at pagodas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mahathamaya-20270619@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Mahathamaya Day
+DESCRIPTION:Saturday 19 June 2027\n\nThe full moon of Nayon recalls the Bud
+ dha teaching the Mahasamaya Sutta to a great gathering of devas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20270718@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Start of Buddhist Lent
+DESCRIPTION:Public holiday · Sunday 18 July 2027\n\nThe full moon of Waso 
+ begins the three-month Buddhist Lent. Monks stay in their monasteries\, an
+ d many people keep extra precepts.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20270719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Martyrs' Day
+DESCRIPTION:Public holiday · Monday 19 July 2027\n\nRemembers General Aung
+  San and the cabinet members assassinated on 19 July 1947. Sirens sound at
+  10:37 am\, the time of the attack.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-taungpyone-20270812@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Taungpyone Festival
+DESCRIPTION:Thursday 12 August 2027\n\nThe nat festival at Taungpyone near 
+ Mandalay\, held in Wagaung for the two Taungpyone brother spirits.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-metta-20270817@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Metta Day
+DESCRIPTION:Tuesday 17 August 2027\n\nThe full moon of Wagaung\, a day for 
+ practising loving-kindness.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-yadanagu-20270825@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Yadanagu Festival
+DESCRIPTION:Wednesday 25 August 2027\n\nThe nat festival at Yadanagu near A
+ marapura\, held in Tawthalin for the mother of the Taungpyone brothers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-garudhamma-20270915@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Garudhamma Day
+DESCRIPTION:Wednesday 15 September 2027\n\nThe full moon of Tawthalin\, one
+  of the Buddhist observance days of Lent\, kept with precepts and offering
+ s at pagodas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-worldTeachers-20271005@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:World Teachers' Day
+DESCRIPTION:Tuesday 5 October 2027\n\nUNESCO's day for teachers\, on 5 Octo
+ ber.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20271014@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:Thadingyut
+DESCRIPTION:Public holiday · Thursday 14 October 2027 – Saturday 16 Octo
+ ber 2027\n\nThe full moon of Thadingyut ends the three-month Buddhist Lent
+ . Homes and pagodas are lit with candles and lanterns for three nights\, a
+ nd younger people pay respects to parents\, teachers and elders.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-unitedNations-20271024@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:United Nations Day
+DESCRIPTION:Sunday 24 October 2027\n\nMarks the founding of the United Nati
+ ons on 24 October 1945.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20271029@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Diwali
+DESCRIPTION:Public holiday · Friday 29 October 2027\n\nThe Hindu festival 
+ of lights\, celebrated with oil lamps\, sweets and prayers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-halloween-20271031@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Halloween
+DESCRIPTION:Sunday 31 October 2027\n\nAn evening of costumes and treats\, o
+ n 31 October.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20271112@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271114
+SUMMARY:Tazaungdaing
+DESCRIPTION:Public holiday · Friday 12 November 2027 – Saturday 13 Novem
+ ber 2027\n\nThe full moon of Tazaungmon closes the robe-offering season. I
+ t is a festival of lights\, with fire balloons in Taunggyi and overnight c
+ ontests weaving monks' robes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20271123@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:National Day
+DESCRIPTION:Public holiday · Tuesday 23 November 2027\n\nCommemorates the 
+ 1920 university students' strike against the colonial education law\, the 
+ start of the national movement. It falls on the 10th day of the waning moo
+ n of Tazaungmon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-shanNewYear-20271129@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Shan New Year
+DESCRIPTION:Monday 29 November 2027\n\nThe Shan New Year\, on the first day
+  of the waxing moon of Nadaw.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-authors-20271129@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Authors' Day
+DESCRIPTION:Monday 29 November 2027\n\nHonours Myanmar writers and poets\, 
+ with literary talks and book fairs.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20271225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas
+DESCRIPTION:Public holiday · Saturday 25 December 2027\n\nChristians celeb
+ rate the birth of Jesus on 25 December.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-karenNewYear-20271228@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Karen New Year
+DESCRIPTION:Public holiday · Tuesday 28 December 2027\n\nThe Karen New Yea
+ r\, on the first day of the month of Pyatho\, celebrated with traditional 
+ dances and music.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270107@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270115@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270122@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270130@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270206@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270214@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270221@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270301@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270307@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270315@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270322@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270330@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270406@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270414@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Sabbath day
+DESCRIPTION:Late Tagu Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270421@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Sabbath day
+DESCRIPTION:Tagu Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270429@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Sabbath day
+DESCRIPTION:Tagu Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270505@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Sabbath day
+DESCRIPTION:Tagu New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270513@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Sabbath day
+DESCRIPTION:Kason Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270520@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Sabbath day
+DESCRIPTION:Kason Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270528@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Sabbath day
+DESCRIPTION:Kason Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270604@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Sabbath day
+DESCRIPTION:Kason New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270612@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270619@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270627@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270703@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270711@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Sabbath day
+DESCRIPTION:Waso Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270718@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Sabbath day
+DESCRIPTION:Waso Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270726@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Sabbath day
+DESCRIPTION:Waso Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270802@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Sabbath day
+DESCRIPTION:Waso New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270810@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270817@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270825@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270831@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270908@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270915@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270923@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20270930@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271008@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271015@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271023@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271029@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271106@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271113@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271121@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271128@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271206@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271221@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20271227@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-newYear-20280101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday · Saturday 1 January 2028\n\nThe first day of t
+ he Gregorian year\, a public holiday in Myanmar from 2018 to 2021 and agai
+ n since 2025.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20280104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday · Tuesday 4 January 2028\n\nMarks Myanmar's ind
+ ependence from British rule on 4 January 1948. Flags go up across the coun
+ try\, and many towns hold fairs and sports.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mothers-20280111@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:Mother's Day
+DESCRIPTION:Tuesday 11 January 2028\n\nA day to thank and honour mothers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20280126@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday · Wednesday 26 January 2028\n\nThe Lunar New Ye
+ ar\, celebrated by Chinese communities with family reunions\, lion dances 
+ and red envelopes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-monNational-20280211@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280211
+DTEND;VALUE=DATE:20280212
+SUMMARY:Mon National Day
+DESCRIPTION:Friday 11 February 2028\n\nFalls the day after the full moon of
+  Tabodwe and recalls the founding of Hanthawaddy (Bago).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20280212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280212
+DTEND;VALUE=DATE:20280213
+SUMMARY:Union Day
+DESCRIPTION:Public holiday · Saturday 12 February 2028\n\nCommemorates the
+  Panglong Agreement of 12 February 1947\, when leaders of the Bamar\, Shan
+ \, Kachin and Chin peoples agreed to form a union.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aungSanBirthday-20280213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280213
+DTEND;VALUE=DATE:20280214
+SUMMARY:General Aung San's Birthday
+DESCRIPTION:Sunday 13 February 2028\n\nGeneral Aung San\, the father of Mya
+ nmar's independence\, was born on 13 February 1915. The day is also Childr
+ en's Day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-valentines-20280214@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280214
+DTEND;VALUE=DATE:20280215
+SUMMARY:Valentine's Day
+DESCRIPTION:Monday 14 February 2028\n\nA day for sweethearts\, on 14 Februa
+ ry.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlFitr-20280226@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280228
+SUMMARY:Eid al-Fitr
+DESCRIPTION:Saturday 26 February 2028 – Sunday 27 February 2028\n\nThe Mu
+ slim festival that ends the fasting month of Ramadan. Its date follows the
+  Islamic lunar calendar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20280302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:Peasants' Day
+DESCRIPTION:Public holiday · Thursday 2 March 2028\n\nHonours the farmers 
+ who grow the country's food. It falls on 2 March.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20280310@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:Full Moon of Tabaung
+DESCRIPTION:Public holiday · Friday 10 March 2028\n\nThe full moon of Taba
+ ung\, the last month of the Myanmar year. Pagoda festivals are held across
+  the country\, the best known at Shwedagon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-fathers-20280310@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:Father's Day
+DESCRIPTION:Friday 10 March 2028\n\nA day to thank and honour fathers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20280327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280327
+DTEND;VALUE=DATE:20280328
+SUMMARY:Resistance Day
+DESCRIPTION:Public holiday · Monday 27 March 2028\n\nRecalls the armed upr
+ ising against the Japanese occupation that began on 27 March 1945. It is a
+ lso called Armed Forces Day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aprilFools-20280401@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:April Fools' Day
+DESCRIPTION:Saturday 1 April 2028\n\nA day for practical jokes\, on 1 April
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20280413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280422
+SUMMARY:Thingyan and Myanmar New Year
+DESCRIPTION:Public holiday · Thursday 13 April 2028 – Friday 21 April 20
+ 28\n\nThe water festival that ends the Myanmar year: Akyo\, Akya\, Akyat a
+ nd Atat\, then New Year's Day. People splash water to wash away the old ye
+ ar\, and offices stay closed through the festival and the days after New Y
+ ear.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-goodFriday-20280414@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Friday 14 April 2028\n\nChristians remember the crucifixion of 
+ Jesus on the Friday before Easter.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-easter-20280416@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Easter
+DESCRIPTION:Sunday 16 April 2028\n\nChristians celebrate the resurrection o
+ f Jesus.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-earth-20280422@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280422
+DTEND;VALUE=DATE:20280423
+SUMMARY:Earth Day
+DESCRIPTION:Saturday 22 April 2028\n\nA worldwide day for protecting the en
+ vironment\, on 22 April.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20280501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday · Monday 1 May 2028\n\nInternational Workers' D
+ ay on 1 May\, honouring working people.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20280505@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280507
+SUMMARY:Eid al-Adha
+DESCRIPTION:Public holiday · Friday 5 May 2028 – Saturday 6 May 2028\n\n
+ The Muslim festival of sacrifice\, at the end of the Hajj pilgrimage. Its 
+ date follows the Islamic lunar calendar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20280508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Buddha Day
+DESCRIPTION:Public holiday · Monday 8 May 2028\n\nThe full moon of Kason m
+ arks the Buddha's birth\, enlightenment and passing. People pour water on 
+ the Bodhi trees at pagodas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-redCross-20280508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Red Cross Day
+DESCRIPTION:Monday 8 May 2028\n\nWorld Red Cross Day\, on 8 May\, the birth
+ day of its founder Henry Dunant.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mahathamaya-20280607@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280607
+DTEND;VALUE=DATE:20280608
+SUMMARY:Mahathamaya Day
+DESCRIPTION:Wednesday 7 June 2028\n\nThe full moon of Nayon recalls the Bud
+ dha teaching the Mahasamaya Sutta to a great gathering of devas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20280706@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:Start of Buddhist Lent
+DESCRIPTION:Public holiday · Thursday 6 July 2028\n\nThe full moon of Waso
+  begins the three-month Buddhist Lent. Monks stay in their monasteries\, a
+ nd many people keep extra precepts.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20280719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280719
+DTEND;VALUE=DATE:20280720
+SUMMARY:Martyrs' Day
+DESCRIPTION:Public holiday · Wednesday 19 July 2028\n\nRemembers General A
+ ung San and the cabinet members assassinated on 19 July 1947. Sirens sound
+  at 10:37 am\, the time of the attack.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-taungpyone-20280731@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280731
+DTEND;VALUE=DATE:20280801
+SUMMARY:Taungpyone Festival
+DESCRIPTION:Monday 31 July 2028\n\nThe nat festival at Taungpyone near Mand
+ alay\, held in Wagaung for the two Taungpyone brother spirits.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-metta-20280805@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280805
+DTEND;VALUE=DATE:20280806
+SUMMARY:Metta Day
+DESCRIPTION:Saturday 5 August 2028\n\nThe full moon of Wagaung\, a day for 
+ practising loving-kindness.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-yadanagu-20280813@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:Yadanagu Festival
+DESCRIPTION:Sunday 13 August 2028\n\nThe nat festival at Yadanagu near Amar
+ apura\, held in Tawthalin for the mother of the Taungpyone brothers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-garudhamma-20280903@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280903
+DTEND;VALUE=DATE:20280904
+SUMMARY:Garudhamma Day
+DESCRIPTION:Sunday 3 September 2028\n\nThe full moon of Tawthalin\, one of 
+ the Buddhist observance days of Lent\, kept with precepts and offerings at
+  pagodas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20281002@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281002
+DTEND;VALUE=DATE:20281005
+SUMMARY:Thadingyut
+DESCRIPTION:Public holiday · Monday 2 October 2028 – Wednesday 4 October
+  2028\n\nThe full moon of Thadingyut ends the three-month Buddhist Lent. H
+ omes and pagodas are lit with candles and lanterns for three nights\, and 
+ younger people pay respects to parents\, teachers and elders.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-worldTeachers-20281005@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281005
+DTEND;VALUE=DATE:20281006
+SUMMARY:World Teachers' Day
+DESCRIPTION:Thursday 5 October 2028\n\nUNESCO's day for teachers\, on 5 Oct
+ ober.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20281017@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:Diwali
+DESCRIPTION:Public holiday · Tuesday 17 October 2028\n\nThe Hindu festival
+  of lights\, celebrated with oil lamps\, sweets and prayers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-unitedNations-20281024@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281024
+DTEND;VALUE=DATE:20281025
+SUMMARY:United Nations Day
+DESCRIPTION:Tuesday 24 October 2028\n\nMarks the founding of the United Nat
+ ions on 24 October 1945.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20281031@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281102
+SUMMARY:Tazaungdaing
+DESCRIPTION:Public holiday · Tuesday 31 October 2028 – Wednesday 1 Novem
+ ber 2028\n\nThe full moon of Tazaungmon closes the robe-offering season. I
+ t is a festival of lights\, with fire balloons in Taunggyi and overnight c
+ ontests weaving monks' robes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-halloween-20281031@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281101
+SUMMARY:Halloween
+DESCRIPTION:Tuesday 31 October 2028\n\nAn evening of costumes and treats\, 
+ on 31 October.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20281111@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281111
+DTEND;VALUE=DATE:20281112
+SUMMARY:National Day
+DESCRIPTION:Public holiday · Saturday 11 November 2028\n\nCommemorates the
+  1920 university students' strike against the colonial education law\, the
+  start of the national movement. It falls on the 10th day of the waning mo
+ on of Tazaungmon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-shanNewYear-20281117@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281117
+DTEND;VALUE=DATE:20281118
+SUMMARY:Shan New Year
+DESCRIPTION:Friday 17 November 2028\n\nThe Shan New Year\, on the first day
+  of the waxing moon of Nadaw.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-authors-20281117@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281117
+DTEND;VALUE=DATE:20281118
+SUMMARY:Authors' Day
+DESCRIPTION:Friday 17 November 2028\n\nHonours Myanmar writers and poets\, 
+ with literary talks and book fairs.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-karenNewYear-20281216@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281216
+DTEND;VALUE=DATE:20281217
+SUMMARY:Karen New Year
+DESCRIPTION:Public holiday · Saturday 16 December 2028\n\nThe Karen New Ye
+ ar\, on the first day of the month of Pyatho\, celebrated with traditional
+  dances and music.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20281225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas
+DESCRIPTION:Public holiday · Monday 25 December 2028\n\nChristians celebra
+ te the birth of Jesus on 25 December.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mothers-20281230@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281230
+DTEND;VALUE=DATE:20281231
+SUMMARY:Mother's Day
+DESCRIPTION:Saturday 30 December 2028\n\nA day to thank and honour mothers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280111@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280119@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280126@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280203@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280203
+DTEND;VALUE=DATE:20280204
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280210@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280218@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280218
+DTEND;VALUE=DATE:20280219
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280224@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280224
+DTEND;VALUE=DATE:20280225
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280303@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280303
+DTEND;VALUE=DATE:20280304
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280310@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280318@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280318
+DTEND;VALUE=DATE:20280319
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280325@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280325
+DTEND;VALUE=DATE:20280326
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280402@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280402
+DTEND;VALUE=DATE:20280403
+SUMMARY:Sabbath day
+DESCRIPTION:Late Tagu Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280409@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280410
+SUMMARY:Sabbath day
+DESCRIPTION:Late Tagu Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280417@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Sabbath day
+DESCRIPTION:Tagu Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280423@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280423
+DTEND;VALUE=DATE:20280424
+SUMMARY:Sabbath day
+DESCRIPTION:Tagu New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Sabbath day
+DESCRIPTION:Kason Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Sabbath day
+DESCRIPTION:Kason Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280516@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280516
+DTEND;VALUE=DATE:20280517
+SUMMARY:Sabbath day
+DESCRIPTION:Kason Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280523@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280523
+DTEND;VALUE=DATE:20280524
+SUMMARY:Sabbath day
+DESCRIPTION:Kason New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280531@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280531
+DTEND;VALUE=DATE:20280601
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280607@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280607
+DTEND;VALUE=DATE:20280608
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280615@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280615
+DTEND;VALUE=DATE:20280616
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280621@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280621
+DTEND;VALUE=DATE:20280622
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280629@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280629
+DTEND;VALUE=DATE:20280630
+SUMMARY:Sabbath day
+DESCRIPTION:Waso Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280706@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:Sabbath day
+DESCRIPTION:Waso Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280714@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280714
+DTEND;VALUE=DATE:20280715
+SUMMARY:Sabbath day
+DESCRIPTION:Waso Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280721@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280721
+DTEND;VALUE=DATE:20280722
+SUMMARY:Sabbath day
+DESCRIPTION:Waso New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280729@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280729
+DTEND;VALUE=DATE:20280730
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280805@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280805
+DTEND;VALUE=DATE:20280806
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280813@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280819@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280819
+DTEND;VALUE=DATE:20280820
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280827@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280827
+DTEND;VALUE=DATE:20280828
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280903@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280903
+DTEND;VALUE=DATE:20280904
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280911@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280911
+DTEND;VALUE=DATE:20280912
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280918@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280918
+DTEND;VALUE=DATE:20280919
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20280926@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280926
+DTEND;VALUE=DATE:20280927
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281003@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281011@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281011
+DTEND;VALUE=DATE:20281012
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281017@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281025@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281025
+DTEND;VALUE=DATE:20281026
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281109@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281109
+DTEND;VALUE=DATE:20281110
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281116@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281116
+DTEND;VALUE=DATE:20281117
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281124@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281124
+DTEND;VALUE=DATE:20281125
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281201@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281201
+DTEND;VALUE=DATE:20281202
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281209@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281209
+DTEND;VALUE=DATE:20281210
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281215@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281215
+DTEND;VALUE=DATE:20281216
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281223@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281223
+DTEND;VALUE=DATE:20281224
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20281230@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281230
+DTEND;VALUE=DATE:20281231
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-newYear-20290101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:New Year's Day
+DESCRIPTION:Public holiday · Monday 1 January 2029\n\nThe first day of the
+  Gregorian year\, a public holiday in Myanmar from 2018 to 2021 and again 
+ since 2025.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20290104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290104
+DTEND;VALUE=DATE:20290105
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday · Thursday 4 January 2029\n\nMarks Myanmar's in
+ dependence from British rule on 4 January 1948. Flags go up across the cou
+ ntry\, and many towns hold fairs and sports.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-monNational-20290130@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290130
+DTEND;VALUE=DATE:20290131
+SUMMARY:Mon National Day
+DESCRIPTION:Tuesday 30 January 2029\n\nFalls the day after the full moon of
+  Tabodwe and recalls the founding of Hanthawaddy (Bago).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20290212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290213
+SUMMARY:Union Day
+DESCRIPTION:Public holiday · Monday 12 February 2029\n\nCommemorates the P
+ anglong Agreement of 12 February 1947\, when leaders of the Bamar\, Shan\,
+  Kachin and Chin peoples agreed to form a union.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20290213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday · Tuesday 13 February 2029\n\nThe Lunar New Yea
+ r\, celebrated by Chinese communities with family reunions\, lion dances a
+ nd red envelopes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aungSanBirthday-20290213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:General Aung San's Birthday
+DESCRIPTION:Tuesday 13 February 2029\n\nGeneral Aung San\, the father of My
+ anmar's independence\, was born on 13 February 1915. The day is also Child
+ ren's Day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlFitr-20290214@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290216
+SUMMARY:Eid al-Fitr
+DESCRIPTION:Wednesday 14 February 2029 – Thursday 15 February 2029\n\nThe
+  Muslim festival that ends the fasting month of Ramadan. Its date follows 
+ the Islamic lunar calendar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-valentines-20290214@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290215
+SUMMARY:Valentine's Day
+DESCRIPTION:Wednesday 14 February 2029\n\nA day for sweethearts\, on 14 Feb
+ ruary.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20290227@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:Full Moon of Tabaung
+DESCRIPTION:Public holiday · Tuesday 27 February 2029\n\nThe full moon of 
+ Tabaung\, the last month of the Myanmar year. Pagoda festivals are held ac
+ ross the country\, the best known at Shwedagon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-fathers-20290227@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:Father's Day
+DESCRIPTION:Tuesday 27 February 2029\n\nA day to thank and honour fathers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20290302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290302
+DTEND;VALUE=DATE:20290303
+SUMMARY:Peasants' Day
+DESCRIPTION:Public holiday · Friday 2 March 2029\n\nHonours the farmers wh
+ o grow the country's food. It falls on 2 March.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20290327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290327
+DTEND;VALUE=DATE:20290328
+SUMMARY:Resistance Day
+DESCRIPTION:Public holiday · Tuesday 27 March 2029\n\nRecalls the armed up
+ rising against the Japanese occupation that began on 27 March 1945. It is 
+ also called Armed Forces Day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-goodFriday-20290330@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290330
+DTEND;VALUE=DATE:20290331
+SUMMARY:Good Friday
+DESCRIPTION:Friday 30 March 2029\n\nChristians remember the crucifixion of 
+ Jesus on the Friday before Easter.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-easter-20290401@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+SUMMARY:Easter
+DESCRIPTION:Sunday 1 April 2029\n\nChristians celebrate the resurrection of
+  Jesus.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-aprilFools-20290401@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+SUMMARY:April Fools' Day
+DESCRIPTION:Sunday 1 April 2029\n\nA day for practical jokes\, on 1 April.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20290413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290413
+DTEND;VALUE=DATE:20290422
+SUMMARY:Thingyan and Myanmar New Year
+DESCRIPTION:Public holiday · Friday 13 April 2029 – Saturday 21 April 20
+ 29\n\nThe water festival that ends the Myanmar year: Akyo\, Akya\, Akyat a
+ nd Atat\, then New Year's Day. People splash water to wash away the old ye
+ ar\, and offices stay closed through the festival and the days after New Y
+ ear.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-earth-20290422@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290422
+DTEND;VALUE=DATE:20290423
+SUMMARY:Earth Day
+DESCRIPTION:Sunday 22 April 2029\n\nA worldwide day for protecting the envi
+ ronment\, on 22 April.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20290424@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290424
+DTEND;VALUE=DATE:20290426
+SUMMARY:Eid al-Adha
+DESCRIPTION:Public holiday · Tuesday 24 April 2029 – Wednesday 25 April 
+ 2029\n\nThe Muslim festival of sacrifice\, at the end of the Hajj pilgrima
+ ge. Its date follows the Islamic lunar calendar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20290427@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290427
+DTEND;VALUE=DATE:20290428
+SUMMARY:Buddha Day
+DESCRIPTION:Public holiday · Friday 27 April 2029\n\nThe full moon of Kaso
+ n marks the Buddha's birth\, enlightenment and passing. People pour water 
+ on the Bodhi trees at pagodas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20290501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290501
+DTEND;VALUE=DATE:20290502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday · Tuesday 1 May 2029\n\nInternational Workers' 
+ Day on 1 May\, honouring working people.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-redCross-20290508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290508
+DTEND;VALUE=DATE:20290509
+SUMMARY:Red Cross Day
+DESCRIPTION:Tuesday 8 May 2029\n\nWorld Red Cross Day\, on 8 May\, the birt
+ hday of its founder Henry Dunant.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-mahathamaya-20290527@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290527
+DTEND;VALUE=DATE:20290528
+SUMMARY:Mahathamaya Day
+DESCRIPTION:Sunday 27 May 2029\n\nThe full moon of Nayon recalls the Buddha
+  teaching the Mahasamaya Sutta to a great gathering of devas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20290719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290719
+DTEND;VALUE=DATE:20290720
+SUMMARY:Martyrs' Day
+DESCRIPTION:Public holiday · Thursday 19 July 2029\n\nRemembers General Au
+ ng San and the cabinet members assassinated on 19 July 1947. Sirens sound 
+ at 10:37 am\, the time of the attack.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20290725@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290725
+DTEND;VALUE=DATE:20290726
+SUMMARY:Start of Buddhist Lent
+DESCRIPTION:Public holiday · Wednesday 25 July 2029\n\nThe full moon of Wa
+ so begins the three-month Buddhist Lent. Monks stay in their monasteries\,
+  and many people keep extra precepts.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-taungpyone-20290819@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290819
+DTEND;VALUE=DATE:20290820
+SUMMARY:Taungpyone Festival
+DESCRIPTION:Sunday 19 August 2029\n\nThe nat festival at Taungpyone near Ma
+ ndalay\, held in Wagaung for the two Taungpyone brother spirits.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-metta-20290824@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290824
+DTEND;VALUE=DATE:20290825
+SUMMARY:Metta Day
+DESCRIPTION:Friday 24 August 2029\n\nThe full moon of Wagaung\, a day for p
+ ractising loving-kindness.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-yadanagu-20290901@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290901
+DTEND;VALUE=DATE:20290902
+SUMMARY:Yadanagu Festival
+DESCRIPTION:Saturday 1 September 2029\n\nThe nat festival at Yadanagu near 
+ Amarapura\, held in Tawthalin for the mother of the Taungpyone brothers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-garudhamma-20290922@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290922
+DTEND;VALUE=DATE:20290923
+SUMMARY:Garudhamma Day
+DESCRIPTION:Saturday 22 September 2029\n\nThe full moon of Tawthalin\, one 
+ of the Buddhist observance days of Lent\, kept with precepts and offerings
+  at pagodas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-worldTeachers-20291005@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291005
+DTEND;VALUE=DATE:20291006
+SUMMARY:World Teachers' Day
+DESCRIPTION:Friday 5 October 2029\n\nUNESCO's day for teachers\, on 5 Octob
+ er.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20291021@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291021
+DTEND;VALUE=DATE:20291024
+SUMMARY:Thadingyut
+DESCRIPTION:Public holiday · Sunday 21 October 2029 – Tuesday 23 October
+  2029\n\nThe full moon of Thadingyut ends the three-month Buddhist Lent. H
+ omes and pagodas are lit with candles and lanterns for three nights\, and 
+ younger people pay respects to parents\, teachers and elders.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-unitedNations-20291024@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291024
+DTEND;VALUE=DATE:20291025
+SUMMARY:United Nations Day
+DESCRIPTION:Wednesday 24 October 2029\n\nMarks the founding of the United N
+ ations on 24 October 1945.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-halloween-20291031@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291031
+DTEND;VALUE=DATE:20291101
+SUMMARY:Halloween
+DESCRIPTION:Wednesday 31 October 2029\n\nAn evening of costumes and treats\
+ , on 31 October.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20291105@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:Diwali
+DESCRIPTION:Public holiday · Monday 5 November 2029\n\nThe Hindu festival 
+ of lights\, celebrated with oil lamps\, sweets and prayers.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20291119@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291119
+DTEND;VALUE=DATE:20291121
+SUMMARY:Tazaungdaing
+DESCRIPTION:Public holiday · Monday 19 November 2029 – Tuesday 20 Novemb
+ er 2029\n\nThe full moon of Tazaungmon closes the robe-offering season. It
+  is a festival of lights\, with fire balloons in Taunggyi and overnight co
+ ntests weaving monks' robes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20291130@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291130
+DTEND;VALUE=DATE:20291201
+SUMMARY:National Day
+DESCRIPTION:Public holiday · Friday 30 November 2029\n\nCommemorates the 1
+ 920 university students' strike against the colonial education law\, the s
+ tart of the national movement. It falls on the 10th day of the waning moon
+  of Tazaungmon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-shanNewYear-20291206@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291206
+DTEND;VALUE=DATE:20291207
+SUMMARY:Shan New Year
+DESCRIPTION:Thursday 6 December 2029\n\nThe Shan New Year\, on the first da
+ y of the waxing moon of Nadaw.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-authors-20291206@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291206
+DTEND;VALUE=DATE:20291207
+SUMMARY:Authors' Day
+DESCRIPTION:Thursday 6 December 2029\n\nHonours Myanmar writers and poets\,
+  with literary talks and book fairs.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20291225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291225
+DTEND;VALUE=DATE:20291226
+SUMMARY:Christmas
+DESCRIPTION:Public holiday · Tuesday 25 December 2029\n\nChristians celebr
+ ate the birth of Jesus on 25 December.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290107@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290107
+DTEND;VALUE=DATE:20290108
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290114@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290114
+DTEND;VALUE=DATE:20290115
+SUMMARY:Sabbath day
+DESCRIPTION:Pyatho New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290122@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290122
+DTEND;VALUE=DATE:20290123
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290129@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290129
+DTEND;VALUE=DATE:20290130
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290206@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290206
+DTEND;VALUE=DATE:20290207
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290213
+SUMMARY:Sabbath day
+DESCRIPTION:Tabodwe New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290220@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290220
+DTEND;VALUE=DATE:20290221
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290227@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290307@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290307
+DTEND;VALUE=DATE:20290308
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290314@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290314
+DTEND;VALUE=DATE:20290315
+SUMMARY:Sabbath day
+DESCRIPTION:Tabaung New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290322@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290322
+DTEND;VALUE=DATE:20290323
+SUMMARY:Sabbath day
+DESCRIPTION:Late Tagu Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290329@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290329
+DTEND;VALUE=DATE:20290330
+SUMMARY:Sabbath day
+DESCRIPTION:Late Tagu Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290406@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290406
+DTEND;VALUE=DATE:20290407
+SUMMARY:Sabbath day
+DESCRIPTION:Late Tagu Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290412@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290412
+DTEND;VALUE=DATE:20290413
+SUMMARY:Sabbath day
+DESCRIPTION:Late Tagu New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290420@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290420
+DTEND;VALUE=DATE:20290421
+SUMMARY:Sabbath day
+DESCRIPTION:Kason Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290427@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290427
+DTEND;VALUE=DATE:20290428
+SUMMARY:Sabbath day
+DESCRIPTION:Kason Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290505@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290505
+DTEND;VALUE=DATE:20290506
+SUMMARY:Sabbath day
+DESCRIPTION:Kason Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290512@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290512
+DTEND;VALUE=DATE:20290513
+SUMMARY:Sabbath day
+DESCRIPTION:Kason New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290520@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290520
+DTEND;VALUE=DATE:20290521
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290527@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290527
+DTEND;VALUE=DATE:20290528
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290604@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290604
+DTEND;VALUE=DATE:20290605
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290610@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290610
+DTEND;VALUE=DATE:20290611
+SUMMARY:Sabbath day
+DESCRIPTION:Nayon New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290618@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290618
+DTEND;VALUE=DATE:20290619
+SUMMARY:Sabbath day
+DESCRIPTION:First Waso Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290625@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290625
+DTEND;VALUE=DATE:20290626
+SUMMARY:Sabbath day
+DESCRIPTION:First Waso Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290703@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290703
+DTEND;VALUE=DATE:20290704
+SUMMARY:Sabbath day
+DESCRIPTION:First Waso Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290710@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290710
+DTEND;VALUE=DATE:20290711
+SUMMARY:Sabbath day
+DESCRIPTION:First Waso New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290718@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290718
+DTEND;VALUE=DATE:20290719
+SUMMARY:Sabbath day
+DESCRIPTION:Second Waso Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290725@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290725
+DTEND;VALUE=DATE:20290726
+SUMMARY:Sabbath day
+DESCRIPTION:Second Waso Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290802@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290802
+DTEND;VALUE=DATE:20290803
+SUMMARY:Sabbath day
+DESCRIPTION:Second Waso Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290809@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290809
+DTEND;VALUE=DATE:20290810
+SUMMARY:Sabbath day
+DESCRIPTION:Second Waso New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290817@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290817
+DTEND;VALUE=DATE:20290818
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290824@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290824
+DTEND;VALUE=DATE:20290825
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290901@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290901
+DTEND;VALUE=DATE:20290902
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290907@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290907
+DTEND;VALUE=DATE:20290908
+SUMMARY:Sabbath day
+DESCRIPTION:Wagaung New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290915@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290915
+DTEND;VALUE=DATE:20290916
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290922@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290922
+DTEND;VALUE=DATE:20290923
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20290930@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290930
+DTEND;VALUE=DATE:20291001
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291007@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291007
+DTEND;VALUE=DATE:20291008
+SUMMARY:Sabbath day
+DESCRIPTION:Tawthalin New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291015@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291015
+DTEND;VALUE=DATE:20291016
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291022@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291022
+DTEND;VALUE=DATE:20291023
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291030@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291030
+DTEND;VALUE=DATE:20291031
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291105@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:Sabbath day
+DESCRIPTION:Thadingyut New Moon 14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291113@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291113
+DTEND;VALUE=DATE:20291114
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291120@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291120
+DTEND;VALUE=DATE:20291121
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291128@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291128
+DTEND;VALUE=DATE:20291129
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291205@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291205
+DTEND;VALUE=DATE:20291206
+SUMMARY:Sabbath day
+DESCRIPTION:Tazaungmon New Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291213
+DTEND;VALUE=DATE:20291214
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw Waxing 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291220@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291220
+DTEND;VALUE=DATE:20291221
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw Full Moon 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabbath-20291228@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291228
+DTEND;VALUE=DATE:20291229
+SUMMARY:Sabbath day
+DESCRIPTION:Nadaw Waning 8
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

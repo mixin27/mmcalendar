@@ -9,8 +9,8 @@ Ideas that weren't picked are in [ideas.md](ideas.md).
 | 1 | Web storage fixes | M | Done (#99) |
 | 2 | Buddhist Lent tracker | S | Done (#101) |
 | 3 | Sunrise, sunset and moonrise | M | Done (#102) |
-| 4 | People & birthdays | M | In review |
-| 5 | Holiday calendar feed | S–M | To do |
+| 4 | People & birthdays | M | Done (#103) |
+| 5 | Holiday calendar feed | S–M | In review |
 | 6 | Auto backup | M | To do |
 | 7 | Installable web app (PWA) | S | To do |
 
@@ -92,6 +92,13 @@ On web, settings, events and Studio projects are all stored in the drift (SQLite
   - The files go in `site/public/feeds/` through `site/scripts/sync-content.mjs`, so the site's `ignoreCommand` needs the holidays path.
   - A "Subscribe" page lists `webcal://` and Google Calendar "add by URL" links for each feed.
 - **Refresh:** a CI check fails if the committed feeds are out of date with the holiday code.
+- **As built:**
+  - The feeds are committed in `docs/holiday-feeds/`, built by `HolidayFeed` in the holidays package.
+  - `holiday_feeds_test.dart` regenerates them with `UPDATE_HOLIDAY_FEEDS=1`. Without the flag, it's the CI check: it fails when they're stale or end before next year.
+  - The site's page is `/subscribe`, linked as "Holidays" in the header and footer.
+  - Each feed carries stable event ids and a fixed timestamp, so re-downloads don't duplicate events.
+  - The `.ics` helpers moved to `shared_core` (`Ics`), shared with the events export.
+- **Between rounds:** Lucide, then Hugeicons, replaced Material icons (#104).
 
 ## 6. Auto backup (M)
 - **Settings › Privacy & Data › Backup:** "Back up automatically", weekly or monthly, using the existing backup file format.

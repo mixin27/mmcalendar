@@ -1,0 +1,1189 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Myanmar Calendar//Holiday feed//MY
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:မြန်မာ ရုံးပိတ်ရက်မျာ
+ း
+X-WR-CALDESC:မြန်မာပြက္ခဒိန် အက်ပ်
+ မှ (mmcalendar.kyawzayartun.com)
+X-WR-TIMEZONE:Asia/Yangon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+X-MMCALENDAR-YEARS:2026-2029
+BEGIN:VEVENT
+UID:holiday-newYear-20260101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၁ ဇန်နဝါရီ ၂၀၂၆\n\nခရစ်နှစ်သ
+ စ်၏ ပထမဆုံးနေ့ ဖြစ်ပြီး ၂၀
+ ၁၈ မှ ၂၀၂၁ ခုနှစ်အထိနှင့် ၂
+ ၀၂၅ ခုနှစ်မှစ၍ ရုံးပိတ်ရက်
+  ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20260104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:လွတ်လပ်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၄ ဇန်နဝါရီ ၂၀၂၆\n\n၁၉၄၈ ခုနှ
+ စ် ဇန်နဝါရီ ၄ ရက်တွင် ဗြိတိ
+ သျှ ကိုလိုနီ အုပ်ချုပ်မှုမ
+ ှ လွတ်လပ်ရေး ရရှိခဲ့ခြင်းက
+ ို အထိမ်းအမှတ်ပြုသည်။ နိုင
+ ်ငံအနှံ့ အလံလွှင့်ထူကာ ပွဲ
+ တော်များ၊ အားကစားပြိုင်ပွ
+ ဲများ ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20260212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:ပြည်ထောင်စုနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၁၂ ဖေဖော်ဝါရီ ၂၀၂၆\n\n၁၉၄၇ ခု
+ နှစ် ဖေဖော်ဝါရီ ၁၂ ရက်တွင် 
+ ဗမာ၊ ရှမ်း၊ ကချင်၊ ချင်း ခေ
+ ါင်းဆောင်များ ပြည်ထောင်စု 
+ ထူထောင်ရန် သဘောတူခဲ့သည့် ပ
+ င်လုံစာချုပ်ကို အောက်မေ့သ
+ ည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20260216@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260218
+SUMMARY:တရုတ်နှစ်သစ်ကူး
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁
+ ၆ ဖေဖော်ဝါရီ ၂၀၂၆ – အင်္ဂါ ၁
+ ၇ ဖေဖော်ဝါရီ ၂၀၂၆\n\nတရုတ်လူ
+ မျိုးများ မိသားစု စုံညီကြပ
+ ြီး ခြင်္သေ့က၊ အနီရောင် စာ
+ အိတ်များဖြင့် ကျင်းပကြသော 
+ နှစ်သစ်ကူးပွဲ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20260302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:တောင်သူလယ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂ 
+ မတ် ၂၀၂၆\n\nနိုင်ငံ၏ စားနပ်ရ
+ ိက္ခာကို စိုက်ပျိုးထုတ်လု
+ ပ်ပေးသော တောင်သူလယ်သမားမျ
+ ားကို ဂုဏ်ပြုသည့်နေ့ ဖြစ်ပ
+ ြီး မတ်လ ၂ ရက်နေ့တွင် ကျရော
+ က်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20260302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:တပေါင်းလပြည့်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂ 
+ မတ် ၂၀၂၆\n\nမြန်မာနှစ်၏ နောက
+ ်ဆုံးလ ဖြစ်သော တပေါင်းလ၏ လ
+ ပြည့်နေ့ ဖြစ်သည်။ နိုင်ငံအ
+ နှံ့ ဘုရားပွဲတော်များ ကျင်
+ းပကြပြီး ရွှေတိဂုံဘုရားပွ
+ ဲသည် အထင်ရှားဆုံး ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20260327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:တော်လှန်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၂၇ 
+ မတ် ၂၀၂၆\n\n၁၉၄၅ ခုနှစ် မတ်လ ၂
+ ၇ ရက်တွင် စတင်ခဲ့သော ဂျပန်
+ ဖက်ဆစ် တော်လှန်ရေးကို အောက
+ ်မေ့သည့်နေ့ ဖြစ်သည်။ တပ်မတ
+ ော်နေ့ ဟုလည်း ခေါ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20260413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260422
+SUMMARY:သင်္ကြန်နှင့် နှစ်ဆန်းတ
+ စ်ရက်
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁
+ ၃ ဧပြီ ၂၀၂၆ – အင်္ဂါ ၂၁ ဧပြီ 
+ ၂၀၂၆\n\nမြန်မာနှစ်ကုန်တွင် က
+ ျင်းပသော ရေသဘင်ပွဲတော် ဖြစ
+ ်ပြီး အကြိုနေ့၊ အကျနေ့၊ အက
+ ြတ်နေ့၊ အတက်နေ့ ပြီးနောက် 
+ နှစ်ဆန်းတစ်ရက်နေ့ ရောက်ရှ
+ ိသည်။ နှစ်ဟောင်း၏ အညစ်အကြေ
+ းများ ဆေးကြောရန် ရေပက်ကြပြ
+ ီး ပွဲတော်ကာလနှင့် နှစ်ဆန်
+ းရက်များတွင် ရုံးများ ပိတ်
+ သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20260430@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:ကဆုန်လပြည့် ဗုဒ္ဓနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၃၀ ဧပြီ ၂၀၂၆\n\nကဆုန်လပြည့်န
+ ေ့သည် မြတ်စွာဘုရား ဖွားမြင
+ ်တော်မူခြင်း၊ ဘုရားဖြစ်တေ
+ ာ်မူခြင်းနှင့် ပရိနိဗ္ဗာန
+ ်စံဝင်တော်မူခြင်းကို အထိမ
+ ်းအမှတ်ပြုသည်။ ဘုရားများရ
+ ှိ ဗောဓိညောင်ပင်များကို ရေ
+ သွန်းလောင်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20260501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:အလုပ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၁ မ
+ ေ ၂၀၂၆\n\nမေလ ၁ ရက်နေ့တွင် ကျရ
+ ောက်သော အပြည်ပြည်ဆိုင်ရာ အ
+ လုပ်သမားနေ့ ဖြစ်ပြီး လုပ်သ
+ ားပြည်သူများကို ဂုဏ်ပြုသည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20260527@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260529
+SUMMARY:အိဒ်နေ့ (Eid al-Adha)
+DESCRIPTION:ရုံးပိတ်ရက် · ဗုဒ္ဓဟူး 
+ ၂၇ မေ ၂၀၂၆ – ကြာသပတေး ၂၈ မေ ၂
+ ၀၂၆\n\nဟဂ်ျခရီး ပြီးဆုံးချိန
+ ်တွင် ကျင်းပသော မွတ်စလင်တိ
+ ု့၏ ပူဇော်ပွဲ ဖြစ်သည်။ ရက်
+ စွဲသည် အစ္စလာမ် ပြက္ခဒိန်အ
+ တိုင်း ပြောင်းလဲသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20260719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:အာဇာနည်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၁၉ ဇူလိုင် ၂၀၂၆\n\n၁၉၄၇ ခုနှ
+ စ် ဇူလိုင် ၁၉ ရက်တွင် လုပ်က
+ ြံခံခဲ့ရသော ဗိုလ်ချုပ်အော
+ င်ဆန်းနှင့် အစိုးရအဖွဲ့ဝင
+ ်များကို အောက်မေ့သည်။ နံနက
+ ် ၁၀ နာရီ ၃၇ မိနစ်တွင် ဥဩဆွဲ
+ ၍ ငြိမ်သက်စွာ ဂါရဝပြုကြသည်
+ ။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20260729@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:ဝါဆိုလပြည့် ဓမ္မစကြာနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ဗုဒ္ဓဟူး 
+ ၂၉ ဇူလိုင် ၂၀၂၆\n\nဝါဆိုလပြည
+ ့်နေ့တွင် သုံးလကြာ ဝါတွင်း
+ ကာလ စတင်သည်။ ရဟန်းတော်များ
+  ကျောင်းတွင် ဝါကပ်ကြပြီး လ
+ ူအများ သီလ ပိုမို စောင့်ထိ
+ န်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20261025@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261028
+SUMMARY:သီတင်းကျွတ် မီးထွန်းပွဲ
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၂၅ အောက်တိုဘာ ၂၀၂၆ – အင်္ဂ
+ ါ ၂၇ အောက်တိုဘာ ၂၀၂၆\n\nသီတင်
+ းကျွတ်လပြည့်နေ့တွင် သုံးလ
+ ကြာ ဝါတွင်းကာလ ကုန်ဆုံးသည်
+ ။ အိမ်များနှင့် ဘုရားများက
+ ို သုံးညတိုင်တိုင် ဆီမီး၊ 
+ မီးအိမ်များ ထွန်းညှိကြပြီ
+ း လူငယ်များက မိဘ၊ ဆရာသမားန
+ ှင့် သက်ကြီးဝါကြီးများကို 
+ ကန်တော့ကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20261108@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:ဒီဝါလီ
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၈ နိုဝင်ဘာ ၂၀၂၆\n\nဟိန္ဒူဘာ
+ သာဝင်တို့၏ မီးထွန်းပွဲတော
+ ် ဖြစ်ပြီး ဆီမီးများ ထွန်း
+ ညှိကာ မုန့်များ ဝေငှ၍ ဆုတေ
+ ာင်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20261123@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261125
+SUMMARY:တန်ဆောင်တိုင်
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂
+ ၃ နိုဝင်ဘာ ၂၀၂၆ – အင်္ဂါ ၂၄ 
+ နိုဝင်ဘာ ၂၀၂၆\n\nတန်ဆောင်မုန
+ ်းလပြည့်နေ့သည် ကထိန်ကာလ ပြ
+ ီးဆုံးရာ မီးထွန်းပွဲတော် ဖ
+ ြစ်သည်။ တောင်ကြီးတွင် မီးပ
+ ုံးပျံပွဲ ကျင်းပပြီး ညလုံး
+ ပေါက် မသိုးသင်္ကန်း ရက်လုပ
+ ်ပြိုင်ပွဲများ ကျင်းပကြသည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20261204@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:အမျိုးသားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၄ ဒ
+ ီဇင်ဘာ ၂၀၂၆\n\nကိုလိုနီ ပညာရ
+ ေးဥပဒေကို ဆန့်ကျင်ခဲ့သော ၁
+ ၉၂၀ ပြည့်နှစ် ပထမ ကျောင်းသ
+ ားသပိတ်ကို အောက်မေ့သည့်နေ
+ ့ ဖြစ်သည်။ တန်ဆောင်မုန်း လ
+ ဆုတ် ၁၀ ရက်နေ့တွင် ကျရောက်
+ သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20261225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:ခရစ္စမတ်
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၂၅ 
+ ဒီဇင်ဘာ ၂၀၂၆\n\nခရစ်ယာန်များ
+ က ဒီဇင်ဘာ ၂၅ ရက်နေ့တွင် ယေရ
+ ှုခရစ် မွေးဖွားခြင်းကို ကျ
+ င်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-newYear-20270101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၁ ဇ
+ န်နဝါရီ ၂၀၂၇\n\nခရစ်နှစ်သစ်၏
+  ပထမဆုံးနေ့ ဖြစ်ပြီး ၂၀၁၈ မ
+ ှ ၂၀၂၁ ခုနှစ်အထိနှင့် ၂၀၂၅ 
+ ခုနှစ်မှစ၍ ရုံးပိတ်ရက် ဖြစ
+ ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20270104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:လွတ်လပ်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၄ 
+ ဇန်နဝါရီ ၂၀၂၇\n\n၁၉၄၈ ခုနှစ် 
+ ဇန်နဝါရီ ၄ ရက်တွင် ဗြိတိသျ
+ ှ ကိုလိုနီ အုပ်ချုပ်မှုမှ 
+ လွတ်လပ်ရေး ရရှိခဲ့ခြင်းကိ
+ ု အထိမ်းအမှတ်ပြုသည်။ နိုင်
+ ငံအနှံ့ အလံလွှင့်ထူကာ ပွဲတ
+ ော်များ၊ အားကစားပြိုင်ပွဲ
+ များ ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-karenNewYear-20270108@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:ကရင်နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၈ ဇ
+ န်နဝါရီ ၂၀၂၇\n\nပြာသိုလဆန်း 
+ ၁ ရက်နေ့တွင် ကျရောက်သော ကရ
+ င်နှစ်သစ်ကူးနေ့ ဖြစ်ပြီး ရ
+ ိုးရာ ကခုန်ဖျော်ဖြေမှုမျာ
+ းဖြင့် ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20270207@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:တရုတ်နှစ်သစ်ကူး
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၇ ဖေဖော်ဝါရီ ၂၀၂၇\n\nတရုတ်လ
+ ူမျိုးများ မိသားစု စုံညီကြ
+ ပြီး ခြင်္သေ့က၊ အနီရောင် စ
+ ာအိတ်များဖြင့် ကျင်းပကြသေ
+ ာ နှစ်သစ်ကူးပွဲ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20270212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:ပြည်ထောင်စုနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၁၂ 
+ ဖေဖော်ဝါရီ ၂၀၂၇\n\n၁၉၄၇ ခုနှ
+ စ် ဖေဖော်ဝါရီ ၁၂ ရက်တွင် ဗမ
+ ာ၊ ရှမ်း၊ ကချင်၊ ချင်း ခေါင
+ ်းဆောင်များ ပြည်ထောင်စု ထူ
+ ထောင်ရန် သဘောတူခဲ့သည့် ပင်
+ လုံစာချုပ်ကို အောက်မေ့သည်
+ ။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20270302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:တောင်သူလယ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂ မ
+ တ် ၂၀၂၇\n\nနိုင်ငံ၏ စားနပ်ရိ
+ က္ခာကို စိုက်ပျိုးထုတ်လုပ
+ ်ပေးသော တောင်သူလယ်သမားမျာ
+ းကို ဂုဏ်ပြုသည့်နေ့ ဖြစ်ပြ
+ ီး မတ်လ ၂ ရက်နေ့တွင် ကျရောက
+ ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20270322@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:တပေါင်းလပြည့်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂
+ ၂ မတ် ၂၀၂၇\n\nမြန်မာနှစ်၏ နော
+ က်ဆုံးလ ဖြစ်သော တပေါင်းလ၏ 
+ လပြည့်နေ့ ဖြစ်သည်။ နိုင်ငံ
+ အနှံ့ ဘုရားပွဲတော်များ ကျင
+ ်းပကြပြီး ရွှေတိဂုံဘုရားပ
+ ွဲသည် အထင်ရှားဆုံး ဖြစ်သည်
+ ။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20270327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:တော်လှန်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၂၇ မတ်
+  ၂၀၂၇\n\n၁၉၄၅ ခုနှစ် မတ်လ ၂၇ ရ
+ က်တွင် စတင်ခဲ့သော ဂျပန်ဖက်
+ ဆစ် တော်လှန်ရေးကို အောက်မေ
+ ့သည့်နေ့ ဖြစ်သည်။ တပ်မတော်
+ နေ့ ဟုလည်း ခေါ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20270413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270422
+SUMMARY:သင်္ကြန်နှင့် နှစ်ဆန်းတ
+ စ်ရက်
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၁၃ 
+ ဧပြီ ၂၀၂၇ – ဗုဒ္ဓဟူး ၂၁ ဧပြီ
+  ၂၀၂၇\n\nမြန်မာနှစ်ကုန်တွင် 
+ ကျင်းပသော ရေသဘင်ပွဲတော် ဖြ
+ စ်ပြီး အကြိုနေ့၊ အကျနေ့၊ အ
+ ကြတ်နေ့၊ အတက်နေ့ ပြီးနောက်
+  နှစ်ဆန်းတစ်ရက်နေ့ ရောက်ရှ
+ ိသည်။ နှစ်ဟောင်း၏ အညစ်အကြေ
+ းများ ဆေးကြောရန် ရေပက်ကြပြ
+ ီး ပွဲတော်ကာလနှင့် နှစ်ဆန်
+ းရက်များတွင် ရုံးများ ပိတ်
+ သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20270501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:အလုပ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၁ မေ ၂
+ ၀၂၇\n\nမေလ ၁ ရက်နေ့တွင် ကျရော
+ က်သော အပြည်ပြည်ဆိုင်ရာ အလု
+ ပ်သမားနေ့ ဖြစ်ပြီး လုပ်သား
+ ပြည်သူများကို ဂုဏ်ပြုသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20270516@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270518
+SUMMARY:အိဒ်နေ့ (Eid al-Adha)
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၁၆ မေ ၂၀၂၇ – တနင်္လာ ၁၇ မေ ၂
+ ၀၂၇\n\nဟဂ်ျခရီး ပြီးဆုံးချိန
+ ်တွင် ကျင်းပသော မွတ်စလင်တိ
+ ု့၏ ပူဇော်ပွဲ ဖြစ်သည်။ ရက်
+ စွဲသည် အစ္စလာမ် ပြက္ခဒိန်အ
+ တိုင်း ပြောင်းလဲသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20270520@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:ကဆုန်လပြည့် ဗုဒ္ဓနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၂၀ မေ ၂၀၂၇\n\nကဆုန်လပြည့်နေ့
+ သည် မြတ်စွာဘုရား ဖွားမြင်တ
+ ော်မူခြင်း၊ ဘုရားဖြစ်တော်
+ မူခြင်းနှင့် ပရိနိဗ္ဗာန်စ
+ ံဝင်တော်မူခြင်းကို အထိမ်း
+ အမှတ်ပြုသည်။ ဘုရားများရှိ 
+ ဗောဓိညောင်ပင်များကို ရေသွ
+ န်းလောင်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20270718@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:ဝါဆိုလပြည့် ဓမ္မစကြာနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၁၈ ဇူလိုင် ၂၀၂၇\n\nဝါဆိုလပြ
+ ည့်နေ့တွင် သုံးလကြာ ဝါတွင်
+ းကာလ စတင်သည်။ ရဟန်းတော်မျာ
+ း ကျောင်းတွင် ဝါကပ်ကြပြီး 
+ လူအများ သီလ ပိုမို စောင့်ထ
+ ိန်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20270719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:အာဇာနည်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁
+ ၉ ဇူလိုင် ၂၀၂၇\n\n၁၉၄၇ ခုနှစ် 
+ ဇူလိုင် ၁၉ ရက်တွင် လုပ်ကြံ
+ ခံခဲ့ရသော ဗိုလ်ချုပ်အောင်
+ ဆန်းနှင့် အစိုးရအဖွဲ့ဝင်မ
+ ျားကို အောက်မေ့သည်။ နံနက် 
+ ၁၀ နာရီ ၃၇ မိနစ်တွင် ဥဩဆွဲ၍ 
+ ငြိမ်သက်စွာ ဂါရဝပြုကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20271014@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:သီတင်းကျွတ် မီးထွန်းပွဲ
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၁၄ အောက်တိုဘာ ၂၀၂၇ – စနေ ၁၆ 
+ အောက်တိုဘာ ၂၀၂၇\n\nသီတင်းကျွ
+ တ်လပြည့်နေ့တွင် သုံးလကြာ ဝ
+ ါတွင်းကာလ ကုန်ဆုံးသည်။ အိမ
+ ်များနှင့် ဘုရားများကို သု
+ ံးညတိုင်တိုင် ဆီမီး၊ မီးအိ
+ မ်များ ထွန်းညှိကြပြီး လူငယ
+ ်များက မိဘ၊ ဆရာသမားနှင့် သ
+ က်ကြီးဝါကြီးများကို ကန်တေ
+ ာ့ကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20271029@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:ဒီဝါလီ
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၂၉ 
+ အောက်တိုဘာ ၂၀၂၇\n\nဟိန္ဒူဘာသ
+ ာဝင်တို့၏ မီးထွန်းပွဲတော် 
+ ဖြစ်ပြီး ဆီမီးများ ထွန်းညှ
+ ိကာ မုန့်များ ဝေငှ၍ ဆုတောင
+ ်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20271112@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271114
+SUMMARY:တန်ဆောင်တိုင်
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၁၂ 
+ နိုဝင်ဘာ ၂၀၂၇ – စနေ ၁၃ နိုဝင
+ ်ဘာ ၂၀၂၇\n\nတန်ဆောင်မုန်းလပြ
+ ည့်နေ့သည် ကထိန်ကာလ ပြီးဆုံ
+ းရာ မီးထွန်းပွဲတော် ဖြစ်သည
+ ်။ တောင်ကြီးတွင် မီးပုံးပျ
+ ံပွဲ ကျင်းပပြီး ညလုံးပေါက်
+  မသိုးသင်္ကန်း ရက်လုပ်ပြို
+ င်ပွဲများ ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20271123@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:အမျိုးသားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂၃ 
+ နိုဝင်ဘာ ၂၀၂၇\n\nကိုလိုနီ ပည
+ ာရေးဥပဒေကို ဆန့်ကျင်ခဲ့သေ
+ ာ ၁၉၂၀ ပြည့်နှစ် ပထမ ကျောင်
+ းသားသပိတ်ကို အောက်မေ့သည့်
+ နေ့ ဖြစ်သည်။ တန်ဆောင်မုန်း
+  လဆုတ် ၁၀ ရက်နေ့တွင် ကျရောက
+ ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20271225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:ခရစ္စမတ်
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၂၅ ဒီဇ
+ င်ဘာ ၂၀၂၇\n\nခရစ်ယာန်များက ဒ
+ ီဇင်ဘာ ၂၅ ရက်နေ့တွင် ယေရှု
+ ခရစ် မွေးဖွားခြင်းကို ကျင်
+ းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-karenNewYear-20271228@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:ကရင်နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂၈ 
+ ဒီဇင်ဘာ ၂၀၂၇\n\nပြာသိုလဆန်း 
+ ၁ ရက်နေ့တွင် ကျရောက်သော ကရ
+ င်နှစ်သစ်ကူးနေ့ ဖြစ်ပြီး ရ
+ ိုးရာ ကခုန်ဖျော်ဖြေမှုမျာ
+ းဖြင့် ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-newYear-20280101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၁ ဇန်န
+ ဝါရီ ၂၀၂၈\n\nခရစ်နှစ်သစ်၏ ပထ
+ မဆုံးနေ့ ဖြစ်ပြီး ၂၀၁၈ မှ ၂
+ ၀၂၁ ခုနှစ်အထိနှင့် ၂၀၂၅ ခု
+ နှစ်မှစ၍ ရုံးပိတ်ရက် ဖြစ်သ
+ ည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20280104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:လွတ်လပ်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၄ ဇ
+ န်နဝါရီ ၂၀၂၈\n\n၁၉၄၈ ခုနှစ် ဇ
+ န်နဝါရီ ၄ ရက်တွင် ဗြိတိသျှ 
+ ကိုလိုနီ အုပ်ချုပ်မှုမှ လွ
+ တ်လပ်ရေး ရရှိခဲ့ခြင်းကို အ
+ ထိမ်းအမှတ်ပြုသည်။ နိုင်ငံ
+ အနှံ့ အလံလွှင့်ထူကာ ပွဲတော
+ ်များ၊ အားကစားပြိုင်ပွဲမျ
+ ား ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20280126@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:တရုတ်နှစ်သစ်ကူး
+DESCRIPTION:ရုံးပိတ်ရက် · ဗုဒ္ဓဟူး 
+ ၂၆ ဇန်နဝါရီ ၂၀၂၈\n\nတရုတ်လူမ
+ ျိုးများ မိသားစု စုံညီကြပြ
+ ီး ခြင်္သေ့က၊ အနီရောင် စာအ
+ ိတ်များဖြင့် ကျင်းပကြသော န
+ ှစ်သစ်ကူးပွဲ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20280212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280212
+DTEND;VALUE=DATE:20280213
+SUMMARY:ပြည်ထောင်စုနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၁၂ ဖေဖ
+ ော်ဝါရီ ၂၀၂၈\n\n၁၉၄၇ ခုနှစ် ဖ
+ ေဖော်ဝါရီ ၁၂ ရက်တွင် ဗမာ၊ ရ
+ ှမ်း၊ ကချင်၊ ချင်း ခေါင်းဆ
+ ောင်များ ပြည်ထောင်စု ထူထော
+ င်ရန် သဘောတူခဲ့သည့် ပင်လုံ
+ စာချုပ်ကို အောက်မေ့သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20280302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:တောင်သူလယ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၂ မတ် ၂၀၂၈\n\nနိုင်ငံ၏ စားနပ်
+ ရိက္ခာကို စိုက်ပျိုးထုတ်လ
+ ုပ်ပေးသော တောင်သူလယ်သမားမ
+ ျားကို ဂုဏ်ပြုသည့်နေ့ ဖြစ်
+ ပြီး မတ်လ ၂ ရက်နေ့တွင် ကျရေ
+ ာက်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20280310@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:တပေါင်းလပြည့်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၁၀ 
+ မတ် ၂၀၂၈\n\nမြန်မာနှစ်၏ နောက
+ ်ဆုံးလ ဖြစ်သော တပေါင်းလ၏ လ
+ ပြည့်နေ့ ဖြစ်သည်။ နိုင်ငံအ
+ နှံ့ ဘုရားပွဲတော်များ ကျင်
+ းပကြပြီး ရွှေတိဂုံဘုရားပွ
+ ဲသည် အထင်ရှားဆုံး ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20280327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280327
+DTEND;VALUE=DATE:20280328
+SUMMARY:တော်လှန်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂
+ ၇ မတ် ၂၀၂၈\n\n၁၉၄၅ ခုနှစ် မတ်လ
+  ၂၇ ရက်တွင် စတင်ခဲ့သော ဂျပန
+ ်ဖက်ဆစ် တော်လှန်ရေးကို အော
+ က်မေ့သည့်နေ့ ဖြစ်သည်။ တပ်မ
+ တော်နေ့ ဟုလည်း ခေါ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20280413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280422
+SUMMARY:သင်္ကြန်နှင့် နှစ်ဆန်းတ
+ စ်ရက်
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၁၃ ဧပြီ ၂၀၂၈ – သောကြာ ၂၁ ဧပြ
+ ီ ၂၀၂၈\n\nမြန်မာနှစ်ကုန်တွင်
+  ကျင်းပသော ရေသဘင်ပွဲတော် ဖ
+ ြစ်ပြီး အကြိုနေ့၊ အကျနေ့၊ 
+ အကြတ်နေ့၊ အတက်နေ့ ပြီးနောက
+ ် နှစ်ဆန်းတစ်ရက်နေ့ ရောက်ရ
+ ှိသည်။ နှစ်ဟောင်း၏ အညစ်အကြ
+ ေးများ ဆေးကြောရန် ရေပက်ကြပ
+ ြီး ပွဲတော်ကာလနှင့် နှစ်ဆန
+ ်းရက်များတွင် ရုံးများ ပိတ
+ ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20280501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:အလုပ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁ 
+ မေ ၂၀၂၈\n\nမေလ ၁ ရက်နေ့တွင် ကျ
+ ရောက်သော အပြည်ပြည်ဆိုင်ရာ 
+ အလုပ်သမားနေ့ ဖြစ်ပြီး လုပ်
+ သားပြည်သူများကို ဂုဏ်ပြုသ
+ ည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20280505@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280507
+SUMMARY:အိဒ်နေ့ (Eid al-Adha)
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၅ မ
+ ေ ၂၀၂၈ – စနေ ၆ မေ ၂၀၂၈\n\nဟဂ်ျခ
+ ရီး ပြီးဆုံးချိန်တွင် ကျင်
+ းပသော မွတ်စလင်တို့၏ ပူဇော်
+ ပွဲ ဖြစ်သည်။ ရက်စွဲသည် အစ္
+ စလာမ် ပြက္ခဒိန်အတိုင်း ပြေ
+ ာင်းလဲသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20280508@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:ကဆုန်လပြည့် ဗုဒ္ဓနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၈ 
+ မေ ၂၀၂၈\n\nကဆုန်လပြည့်နေ့သည်
+  မြတ်စွာဘုရား ဖွားမြင်တော်
+ မူခြင်း၊ ဘုရားဖြစ်တော်မူခ
+ ြင်းနှင့် ပရိနိဗ္ဗာန်စံဝင
+ ်တော်မူခြင်းကို အထိမ်းအမှ
+ တ်ပြုသည်။ ဘုရားများရှိ ဗော
+ ဓိညောင်ပင်များကို ရေသွန်း
+ လောင်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20280706@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:ဝါဆိုလပြည့် ဓမ္မစကြာနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၆ ဇူလိုင် ၂၀၂၈\n\nဝါဆိုလပြည့
+ ်နေ့တွင် သုံးလကြာ ဝါတွင်းက
+ ာလ စတင်သည်။ ရဟန်းတော်များ 
+ ကျောင်းတွင် ဝါကပ်ကြပြီး လူ
+ အများ သီလ ပိုမို စောင့်ထိန
+ ်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20280719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280719
+DTEND;VALUE=DATE:20280720
+SUMMARY:အာဇာနည်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ဗုဒ္ဓဟူး 
+ ၁၉ ဇူလိုင် ၂၀၂၈\n\n၁၉၄၇ ခုနှစ
+ ် ဇူလိုင် ၁၉ ရက်တွင် လုပ်ကြ
+ ံခံခဲ့ရသော ဗိုလ်ချုပ်အောင
+ ်ဆန်းနှင့် အစိုးရအဖွဲ့ဝင်
+ များကို အောက်မေ့သည်။ နံနက်
+  ၁၀ နာရီ ၃၇ မိနစ်တွင် ဥဩဆွဲ၍
+  ငြိမ်သက်စွာ ဂါရဝပြုကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20281002@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281002
+DTEND;VALUE=DATE:20281005
+SUMMARY:သီတင်းကျွတ် မီးထွန်းပွဲ
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂ 
+ အောက်တိုဘာ ၂၀၂၈ – ဗုဒ္ဓဟူး 
+ ၄ အောက်တိုဘာ ၂၀၂၈\n\nသီတင်းက
+ ျွတ်လပြည့်နေ့တွင် သုံးလကြ
+ ာ ဝါတွင်းကာလ ကုန်ဆုံးသည်။ 
+ အိမ်များနှင့် ဘုရားများကိ
+ ု သုံးညတိုင်တိုင် ဆီမီး၊ မ
+ ီးအိမ်များ ထွန်းညှိကြပြီး 
+ လူငယ်များက မိဘ၊ ဆရာသမားနှင
+ ့် သက်ကြီးဝါကြီးများကို ကန
+ ်တော့ကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20281017@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:ဒီဝါလီ
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၁၇ 
+ အောက်တိုဘာ ၂၀၂၈\n\nဟိန္ဒူဘာသ
+ ာဝင်တို့၏ မီးထွန်းပွဲတော် 
+ ဖြစ်ပြီး ဆီမီးများ ထွန်းညှ
+ ိကာ မုန့်များ ဝေငှ၍ ဆုတောင
+ ်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20281031@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281102
+SUMMARY:တန်ဆောင်တိုင်
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၃၁ 
+ အောက်တိုဘာ ၂၀၂၈ – ဗုဒ္ဓဟူး 
+ ၁ နိုဝင်ဘာ ၂၀၂၈\n\nတန်ဆောင်မ
+ ုန်းလပြည့်နေ့သည် ကထိန်ကာလ 
+ ပြီးဆုံးရာ မီးထွန်းပွဲတော
+ ် ဖြစ်သည်။ တောင်ကြီးတွင် မ
+ ီးပုံးပျံပွဲ ကျင်းပပြီး ညလ
+ ုံးပေါက် မသိုးသင်္ကန်း ရက်
+ လုပ်ပြိုင်ပွဲများ ကျင်းပက
+ ြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20281111@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281111
+DTEND;VALUE=DATE:20281112
+SUMMARY:အမျိုးသားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၁၁ နို
+ ဝင်ဘာ ၂၀၂၈\n\nကိုလိုနီ ပညာရေ
+ းဥပဒေကို ဆန့်ကျင်ခဲ့သော ၁၉
+ ၂၀ ပြည့်နှစ် ပထမ ကျောင်းသာ
+ းသပိတ်ကို အောက်မေ့သည့်နေ့ 
+ ဖြစ်သည်။ တန်ဆောင်မုန်း လဆု
+ တ် ၁၀ ရက်နေ့တွင် ကျရောက်သည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-karenNewYear-20281216@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281216
+DTEND;VALUE=DATE:20281217
+SUMMARY:ကရင်နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · စနေ ၁၆ ဒီဇ
+ င်ဘာ ၂၀၂၈\n\nပြာသိုလဆန်း ၁ ရက
+ ်နေ့တွင် ကျရောက်သော ကရင်နှ
+ စ်သစ်ကူးနေ့ ဖြစ်ပြီး ရိုးရ
+ ာ ကခုန်ဖျော်ဖြေမှုများဖြင
+ ့် ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20281225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:ခရစ္စမတ်
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၂
+ ၅ ဒီဇင်ဘာ ၂၀၂၈\n\nခရစ်ယာန်မျ
+ ားက ဒီဇင်ဘာ ၂၅ ရက်နေ့တွင် ယ
+ ေရှုခရစ် မွေးဖွားခြင်းကို 
+ ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-newYear-20290101@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:နှစ်သစ်ကူးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁ 
+ ဇန်နဝါရီ ၂၀၂၉\n\nခရစ်နှစ်သစ်
+ ၏ ပထမဆုံးနေ့ ဖြစ်ပြီး ၂၀၁၈ 
+ မှ ၂၀၂၁ ခုနှစ်အထိနှင့် ၂၀၂
+ ၅ ခုနှစ်မှစ၍ ရုံးပိတ်ရက် ဖ
+ ြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-independence-20290104@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290104
+DTEND;VALUE=DATE:20290105
+SUMMARY:လွတ်လပ်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၄ ဇန်နဝါရီ ၂၀၂၉\n\n၁၉၄၈ ခုနှစ
+ ် ဇန်နဝါရီ ၄ ရက်တွင် ဗြိတိသ
+ ျှ ကိုလိုနီ အုပ်ချုပ်မှုမှ
+  လွတ်လပ်ရေး ရရှိခဲ့ခြင်းကိ
+ ု အထိမ်းအမှတ်ပြုသည်။ နိုင်
+ ငံအနှံ့ အလံလွှင့်ထူကာ ပွဲတ
+ ော်များ၊ အားကစားပြိုင်ပွဲ
+ များ ကျင်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-union-20290212@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290213
+SUMMARY:ပြည်ထောင်စုနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁
+ ၂ ဖေဖော်ဝါရီ ၂၀၂၉\n\n၁၉၄၇ ခုန
+ ှစ် ဖေဖော်ဝါရီ ၁၂ ရက်တွင် ဗ
+ မာ၊ ရှမ်း၊ ကချင်၊ ချင်း ခေါ
+ င်းဆောင်များ ပြည်ထောင်စု ထ
+ ူထောင်ရန် သဘောတူခဲ့သည့် ပင
+ ်လုံစာချုပ်ကို အောက်မေ့သည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-chineseNewYear-20290213@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:တရုတ်နှစ်သစ်ကူး
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၁၃ 
+ ဖေဖော်ဝါရီ ၂၀၂၉\n\nတရုတ်လူမျ
+ ိုးများ မိသားစု စုံညီကြပြီ
+ း ခြင်္သေ့က၊ အနီရောင် စာအိ
+ တ်များဖြင့် ကျင်းပကြသော နှ
+ စ်သစ်ကူးပွဲ ဖြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tabaung-20290227@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:တပေါင်းလပြည့်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂၇ 
+ ဖေဖော်ဝါရီ ၂၀၂၉\n\nမြန်မာနှစ
+ ်၏ နောက်ဆုံးလ ဖြစ်သော တပေါ
+ င်းလ၏ လပြည့်နေ့ ဖြစ်သည်။ န
+ ိုင်ငံအနှံ့ ဘုရားပွဲတော်မ
+ ျား ကျင်းပကြပြီး ရွှေတိဂုံ
+ ဘုရားပွဲသည် အထင်ရှားဆုံး ဖ
+ ြစ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-peasants-20290302@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290302
+DTEND;VALUE=DATE:20290303
+SUMMARY:တောင်သူလယ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၂ မ
+ တ် ၂၀၂၉\n\nနိုင်ငံ၏ စားနပ်ရိ
+ က္ခာကို စိုက်ပျိုးထုတ်လုပ
+ ်ပေးသော တောင်သူလယ်သမားမျာ
+ းကို ဂုဏ်ပြုသည့်နေ့ ဖြစ်ပြ
+ ီး မတ်လ ၂ ရက်နေ့တွင် ကျရောက
+ ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-resistance-20290327@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290327
+DTEND;VALUE=DATE:20290328
+SUMMARY:တော်လှန်ရေးနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂၇ 
+ မတ် ၂၀၂၉\n\n၁၉၄၅ ခုနှစ် မတ်လ ၂
+ ၇ ရက်တွင် စတင်ခဲ့သော ဂျပန်
+ ဖက်ဆစ် တော်လှန်ရေးကို အောက
+ ်မေ့သည့်နေ့ ဖြစ်သည်။ တပ်မတ
+ ော်နေ့ ဟုလည်း ခေါ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thingyan-20290413@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290413
+DTEND;VALUE=DATE:20290422
+SUMMARY:သင်္ကြန်နှင့် နှစ်ဆန်းတ
+ စ်ရက်
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၁၃ 
+ ဧပြီ ၂၀၂၉ – စနေ ၂၁ ဧပြီ ၂၀၂၉\n
+ \nမြန်မာနှစ်ကုန်တွင် ကျင်း
+ ပသော ရေသဘင်ပွဲတော် ဖြစ်ပြီ
+ း အကြိုနေ့၊ အကျနေ့၊ အကြတ်န
+ ေ့၊ အတက်နေ့ ပြီးနောက် နှစ်
+ ဆန်းတစ်ရက်နေ့ ရောက်ရှိသည်
+ ။ နှစ်ဟောင်း၏ အညစ်အကြေးမျာ
+ း ဆေးကြောရန် ရေပက်ကြပြီး ပ
+ ွဲတော်ကာလနှင့် နှစ်ဆန်းရက
+ ်များတွင် ရုံးများ ပိတ်သည်
+ ။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-eidAlAdha-20290424@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290424
+DTEND;VALUE=DATE:20290426
+SUMMARY:အိဒ်နေ့ (Eid al-Adha)
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂၄ 
+ ဧပြီ ၂၀၂၉ – ဗုဒ္ဓဟူး ၂၅ ဧပြီ
+  ၂၀၂၉\n\nဟဂ်ျခရီး ပြီးဆုံးချ
+ ိန်တွင် ကျင်းပသော မွတ်စလင်
+ တို့၏ ပူဇော်ပွဲ ဖြစ်သည်။ ရ
+ က်စွဲသည် အစ္စလာမ် ပြက္ခဒိန
+ ်အတိုင်း ပြောင်းလဲသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-buddhaDay-20290427@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290427
+DTEND;VALUE=DATE:20290428
+SUMMARY:ကဆုန်လပြည့် ဗုဒ္ဓနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၂၇ 
+ ဧပြီ ၂၀၂၉\n\nကဆုန်လပြည့်နေ့သ
+ ည် မြတ်စွာဘုရား ဖွားမြင်တေ
+ ာ်မူခြင်း၊ ဘုရားဖြစ်တော်မ
+ ူခြင်းနှင့် ပရိနိဗ္ဗာန်စံ
+ ဝင်တော်မူခြင်းကို အထိမ်းအ
+ မှတ်ပြုသည်။ ဘုရားများရှိ ဗ
+ ောဓိညောင်ပင်များကို ရေသွန
+ ်းလောင်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-labour-20290501@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290501
+DTEND;VALUE=DATE:20290502
+SUMMARY:အလုပ်သမားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၁ မ
+ ေ ၂၀၂၉\n\nမေလ ၁ ရက်နေ့တွင် ကျရ
+ ောက်သော အပြည်ပြည်ဆိုင်ရာ အ
+ လုပ်သမားနေ့ ဖြစ်ပြီး လုပ်သ
+ ားပြည်သူများကို ဂုဏ်ပြုသည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-martyrs-20290719@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290719
+DTEND;VALUE=DATE:20290720
+SUMMARY:အာဇာနည်နေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ကြာသပတေး 
+ ၁၉ ဇူလိုင် ၂၀၂၉\n\n၁၉၄၇ ခုနှစ
+ ် ဇူလိုင် ၁၉ ရက်တွင် လုပ်ကြ
+ ံခံခဲ့ရသော ဗိုလ်ချုပ်အောင
+ ်ဆန်းနှင့် အစိုးရအဖွဲ့ဝင်
+ များကို အောက်မေ့သည်။ နံနက်
+  ၁၀ နာရီ ၃၇ မိနစ်တွင် ဥဩဆွဲ၍
+  ငြိမ်သက်စွာ ဂါရဝပြုကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lentStart-20290725@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290725
+DTEND;VALUE=DATE:20290726
+SUMMARY:ဝါဆိုလပြည့် ဓမ္မစကြာနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · ဗုဒ္ဓဟူး 
+ ၂၅ ဇူလိုင် ၂၀၂၉\n\nဝါဆိုလပြည
+ ့်နေ့တွင် သုံးလကြာ ဝါတွင်း
+ ကာလ စတင်သည်။ ရဟန်းတော်များ
+  ကျောင်းတွင် ဝါကပ်ကြပြီး လ
+ ူအများ သီလ ပိုမို စောင့်ထိ
+ န်းကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-thadingyut-20291021@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291021
+DTEND;VALUE=DATE:20291024
+SUMMARY:သီတင်းကျွတ် မီးထွန်းပွဲ
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္ဂနွ
+ ေ ၂၁ အောက်တိုဘာ ၂၀၂၉ – အင်္ဂ
+ ါ ၂၃ အောက်တိုဘာ ၂၀၂၉\n\nသီတင်
+ းကျွတ်လပြည့်နေ့တွင် သုံးလ
+ ကြာ ဝါတွင်းကာလ ကုန်ဆုံးသည်
+ ။ အိမ်များနှင့် ဘုရားများက
+ ို သုံးညတိုင်တိုင် ဆီမီး၊ 
+ မီးအိမ်များ ထွန်းညှိကြပြီ
+ း လူငယ်များက မိဘ၊ ဆရာသမားန
+ ှင့် သက်ကြီးဝါကြီးများကို 
+ ကန်တော့ကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-diwali-20291105@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:ဒီဝါလီ
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၅ 
+ နိုဝင်ဘာ ၂၀၂၉\n\nဟိန္ဒူဘာသာဝ
+ င်တို့၏ မီးထွန်းပွဲတော် ဖြ
+ စ်ပြီး ဆီမီးများ ထွန်းညှိက
+ ာ မုန့်များ ဝေငှ၍ ဆုတောင်း
+ ကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-tazaungdaing-20291119@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291119
+DTEND;VALUE=DATE:20291121
+SUMMARY:တန်ဆောင်တိုင်
+DESCRIPTION:ရုံးပိတ်ရက် · တနင်္လာ ၁
+ ၉ နိုဝင်ဘာ ၂၀၂၉ – အင်္ဂါ ၂၀ 
+ နိုဝင်ဘာ ၂၀၂၉\n\nတန်ဆောင်မုန
+ ်းလပြည့်နေ့သည် ကထိန်ကာလ ပြ
+ ီးဆုံးရာ မီးထွန်းပွဲတော် ဖ
+ ြစ်သည်။ တောင်ကြီးတွင် မီးပ
+ ုံးပျံပွဲ ကျင်းပပြီး ညလုံး
+ ပေါက် မသိုးသင်္ကန်း ရက်လုပ
+ ်ပြိုင်ပွဲများ ကျင်းပကြသည
+ ်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-nationalDay-20291130@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291130
+DTEND;VALUE=DATE:20291201
+SUMMARY:အမျိုးသားနေ့
+DESCRIPTION:ရုံးပိတ်ရက် · သောကြာ ၃၀ 
+ နိုဝင်ဘာ ၂၀၂၉\n\nကိုလိုနီ ပည
+ ာရေးဥပဒေကို ဆန့်ကျင်ခဲ့သေ
+ ာ ၁၉၂၀ ပြည့်နှစ် ပထမ ကျောင်
+ းသားသပိတ်ကို အောက်မေ့သည့်
+ နေ့ ဖြစ်သည်။ တန်ဆောင်မုန်း
+  လဆုတ် ၁၀ ရက်နေ့တွင် ကျရောက
+ ်သည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-christmas-20291225@mmcalendar.kyawzayartun.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291225
+DTEND;VALUE=DATE:20291226
+SUMMARY:ခရစ္စမတ်
+DESCRIPTION:ရုံးပိတ်ရက် · အင်္ဂါ ၂၅ 
+ ဒီဇင်ဘာ ၂၀၂၉\n\nခရစ်ယာန်များ
+ က ဒီဇင်ဘာ ၂၅ ရက်နေ့တွင် ယေရ
+ ှုခရစ် မွေးဖွားခြင်းကို ကျ
+ င်းပကြသည်။
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
