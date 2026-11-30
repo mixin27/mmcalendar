@@ -1,85 +1,10 @@
+import 'package:backup_folder/backup_folder.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/services.dart';
-import 'package:holidays/holidays.dart' show holidayReminders;
+import 'package:holidays/holidays.dart' show HolidayReminders, holidayReminders;
 import 'package:integrations_database/integrations_database.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// A folder picked once by the person, and the files in it.
-abstract interface class BackupFolder {
-  /// Opens the system folder picker; null when cancelled.
-  Future<({String id, String name})?> pick();
-
-  /// The folder's name, or null when the app can no longer use it.
-  Future<String?> name(String id);
-
-  Future<List<BackupFolderFile>> list(String id);
-  Future<void> write(String id, String name, Uint8List bytes);
-  Future<Uint8List> read(String id, String name);
-  Future<void> delete(String id, String name);
-}
-
-@immutable
-class BackupFolderFile {
-  const BackupFolderFile(this.name, this.modified, [this.size = 0]);
-
-  final String name;
-  final DateTime modified;
-  final int size;
-}
-
-/// [BackupFolder] through the app's native code: the Storage Access
-/// Framework on Android, a security-scoped bookmark on iOS.
-class MethodChannelBackupFolder implements BackupFolder {
-  static const _channel = MethodChannel('dev.mixin27.mmcalendar/backup_folder');
-
-  @override
-  Future<({String id, String name})?> pick() async {
-    final r = await _channel.invokeMapMethod<String, Object?>('pickFolder');
-    if (r == null) return null;
-    return (id: r['id']! as String, name: (r['name'] as String?) ?? '');
-  }
-
-  @override
-  Future<String?> name(String id) async {
-    try {
-      return await _channel.invokeMethod<String>('folderName', {'id': id});
-    } on PlatformException {
-      return null;
-    }
-  }
-
-  @override
-  Future<List<BackupFolderFile>> list(String id) async {
-    final rows =
-        await _channel.invokeListMethod<Map<Object?, Object?>>('list', {
-          'id': id,
-        }) ??
-        const [];
-    return [
-      for (final r in rows)
-        BackupFolderFile(
-          r['name']! as String,
-          DateTime.fromMillisecondsSinceEpoch((r['modified'] as num).toInt()),
-          (r['size'] as num?)?.toInt() ?? 0,
-        ),
-    ];
-  }
-
-  @override
-  Future<void> write(String id, String name, Uint8List bytes) => _channel
-      .invokeMethod<void>('write', {'id': id, 'name': name, 'bytes': bytes});
-
-  @override
-  Future<Uint8List> read(String id, String name) async =>
-      (await _channel.invokeMethod<Uint8List>('read', {
-        'id': id,
-        'name': name,
-      }))!;
-
-  @override
-  Future<void> delete(String id, String name) =>
-      _channel.invokeMethod<void>('delete', {'id': id, 'name': name});
-}
+export 'package:backup_folder/backup_folder.dart';
 
 /// How often an automatic backup is made.
 enum AutoBackupFrequency {
@@ -94,8 +19,8 @@ enum AutoBackupFrequency {
 }
 
 /// Settings › Backup › Back up automatically: a backup file written to the
-/// picked folder when one is due, checked when the app opens and comes
-/// back to the front (the database can't be opened in the background).
+/// picked folder when one is due, checked by the daily background task
+/// ([runInBackground]) and when the app opens or comes back to the front.
 /// The newest [keep] automatic files stay; older ones are deleted. Files
 /// the person saved themselves are never touched.
 class AutoBackup extends ChangeNotifier {
@@ -104,15 +29,56 @@ class AutoBackup extends ChangeNotifier {
     required BackupFolder folder,
     required Future<List<int>> Function() export,
     DateTime Function()? clock,
+    this.scheduleDaily,
   }) : _prefs = preferences,
        _folder = folder,
        _export = export,
        _clock = clock ?? DateTime.now;
 
+  /// From the daily Workmanager task: writes a backup when one is due,
+  /// opening the database only then. Never throws.
+  static Future<void> runInBackground({BackupFolder? folder}) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      // The app may have changed the settings since this isolate started.
+      await prefs.reload();
+      final backupFolder = folder ?? MethodChannelBackupFolder();
+      AppDatabase? db;
+      // The reminder choices, read from the same settings the app keeps
+      // them in (the app's HolidayReminders isn't set up here).
+      final reminders = HolidayReminders(
+        preferences: prefs,
+        requestPermission: () async => false,
+      );
+      final auto = AutoBackup(
+        preferences: prefs,
+        folder: backupFolder,
+        export: () => exportApp(
+          db ??= AppDatabase(),
+          reminderChoices: reminders.toBackup(),
+        ),
+      );
+      try {
+        await auto.runIfDue();
+      } finally {
+        await db?.close();
+      }
+    } on Object catch (e) {
+      debugPrint('Background backup failed: $e');
+    }
+  }
+
   /// The app's backup, as Back up now makes it.
-  static Future<List<int>> exportApp(AppDatabase db) => AppBackup(
-    db,
-  ).export(settings: {'holidayReminders': ?holidayReminders?.toBackup()});
+  /// [reminderChoices] are the holiday reminder settings; the app's own
+  /// when null.
+  static Future<List<int>> exportApp(
+    AppDatabase db, {
+    Map<String, Object?>? reminderChoices,
+  }) => AppBackup(db).export(
+    settings: {
+      'holidayReminders': ?(reminderChoices ?? holidayReminders?.toBackup()),
+    },
+  );
 
   /// Automatic files start with this; the date and time follow.
   static const prefix = 'myanmar-calendar-auto-';
@@ -130,6 +96,21 @@ class AutoBackup extends ChangeNotifier {
   final Future<List<int>> Function() _export;
   final DateTime Function() _clock;
   bool _running = false;
+
+  /// Makes sure the daily background task is scheduled (the one the
+  /// widgets use too); called when backups are on.
+  final Future<void> Function()? scheduleDaily;
+
+  /// Schedules the daily background task when backups are on. Never
+  /// throws.
+  Future<void> ensureScheduled() async {
+    if (!enabled || folderId == null) return;
+    try {
+      await scheduleDaily?.call();
+    } on Object catch (e) {
+      debugPrint('Could not schedule background backups: $e');
+    }
+  }
 
   bool get enabled => _prefs.getBool(_enabledKey) ?? false;
   AutoBackupFrequency get frequency =>
@@ -160,6 +141,7 @@ class AutoBackup extends ChangeNotifier {
     await _prefs.setBool(_enabledKey, true);
     await _prefs.setBool(_failedKey, false);
     notifyListeners();
+    await ensureScheduled();
     await backUpNow();
     return true;
   }
@@ -167,7 +149,10 @@ class AutoBackup extends ChangeNotifier {
   Future<void> setEnabled(bool on) async {
     await _prefs.setBool(_enabledKey, on);
     notifyListeners();
-    if (on) await runIfDue();
+    if (on) {
+      await ensureScheduled();
+      await runIfDue();
+    }
   }
 
   Future<void> setFrequency(AutoBackupFrequency value) async {

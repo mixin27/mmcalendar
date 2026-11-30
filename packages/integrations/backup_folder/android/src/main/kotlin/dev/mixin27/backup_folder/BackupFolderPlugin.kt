@@ -1,44 +1,77 @@
-package dev.mixin27.mmcalendar
+package dev.mixin27.backup_folder
 
 import android.app.Activity
+import android.content.ContentResolver
+import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.os.Handler
 import android.os.Looper
 import android.provider.DocumentsContract
-import io.flutter.plugin.common.BinaryMessenger
+import io.flutter.embedding.engine.plugins.FlutterPlugin
+import io.flutter.embedding.engine.plugins.activity.ActivityAware
+import io.flutter.embedding.engine.plugins.activity.ActivityPluginBinding
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
+import io.flutter.plugin.common.PluginRegistry
 import java.util.concurrent.Executors
 
 /**
- * Settings › Backup › Back up automatically: a folder the person picks once
- * through the Storage Access Framework (on the phone, an SD card, or a
- * cloud drive such as Google Drive), kept with a persistable permission,
- * and the backup files in it.
+ * A folder the person picks once through the Storage Access Framework (on
+ * the phone, an SD card, or a cloud drive such as Google Drive), kept with a
+ * persistable permission, and the files in it.
  *
- * A folder's id is its tree URI. Files are found by display name.
+ * Registered in every engine, including the Workmanager one: picking needs
+ * an Activity, everything else only the app's content resolver, so
+ * background backups work. A folder's id is its tree URI; files are found
+ * by display name.
  */
-class BackupFolderChannel(
-    private val activity: Activity,
-    messenger: BinaryMessenger,
-) {
+class BackupFolderPlugin :
+    FlutterPlugin,
+    MethodChannel.MethodCallHandler,
+    ActivityAware,
+    PluginRegistry.ActivityResultListener {
     companion object {
-        const val NAME = "dev.mixin27.mmcalendar/backup_folder"
+        const val CHANNEL = "dev.mixin27.mmcalendar/backup_folder"
         private const val PICK_FOLDER = 4127
         private const val MIME = "application/octet-stream"
     }
 
-    private val channel = MethodChannel(messenger, NAME)
+    private lateinit var channel: MethodChannel
+    private lateinit var context: Context
     private val io = Executors.newSingleThreadExecutor()
     private val main = Handler(Looper.getMainLooper())
+    private var binding: ActivityPluginBinding? = null
     private var pending: MethodChannel.Result? = null
 
-    init {
-        channel.setMethodCallHandler(::handle)
+    private val resolver: ContentResolver get() = context.contentResolver
+
+    override fun onAttachedToEngine(flutter: FlutterPlugin.FlutterPluginBinding) {
+        context = flutter.applicationContext
+        channel = MethodChannel(flutter.binaryMessenger, CHANNEL)
+        channel.setMethodCallHandler(this)
     }
 
-    private fun handle(call: MethodCall, result: MethodChannel.Result) {
+    override fun onDetachedFromEngine(flutter: FlutterPlugin.FlutterPluginBinding) {
+        channel.setMethodCallHandler(null)
+    }
+
+    override fun onAttachedToActivity(binding: ActivityPluginBinding) {
+        this.binding = binding
+        binding.addActivityResultListener(this)
+    }
+
+    override fun onDetachedFromActivity() {
+        binding?.removeActivityResultListener(this)
+        binding = null
+    }
+
+    override fun onReattachedToActivityForConfigChanges(binding: ActivityPluginBinding) =
+        onAttachedToActivity(binding)
+
+    override fun onDetachedFromActivityForConfigChanges() = onDetachedFromActivity()
+
+    override fun onMethodCall(call: MethodCall, result: MethodChannel.Result) {
         when (call.method) {
             "pickFolder" -> pickFolder(result)
             "folderName" -> background(result) { folderName(tree(call)) }
@@ -72,6 +105,10 @@ class BackupFolderChannel(
     }
 
     private fun pickFolder(result: MethodChannel.Result) {
+        val activity: Activity = binding?.activity ?: run {
+            result.error("no_activity", "A folder can only be picked from the app.", null)
+            return
+        }
         if (pending != null) {
             result.error("busy", "A folder picker is already open.", null)
             return
@@ -85,8 +122,7 @@ class BackupFolderChannel(
         activity.startActivityForResult(intent, PICK_FOLDER)
     }
 
-    /** From MainActivity.onActivityResult; true when it was ours. */
-    fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?): Boolean {
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?): Boolean {
         if (requestCode != PICK_FOLDER) return false
         val result = pending ?: return true
         pending = null
@@ -96,7 +132,7 @@ class BackupFolderChannel(
             return true
         }
         background(result) {
-            activity.contentResolver.takePersistableUriPermission(
+            resolver.takePersistableUriPermission(
                 uri,
                 Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
             )
@@ -110,11 +146,9 @@ class BackupFolderChannel(
 
     /** The folder's name, or null when the permission is gone. */
     private fun folderName(tree: Uri): String? {
-        val held = activity.contentResolver.persistedUriPermissions.any {
-            it.uri == tree && it.isWritePermission
-        }
+        val held = resolver.persistedUriPermissions.any { it.uri == tree && it.isWritePermission }
         if (!held) return null
-        activity.contentResolver.query(
+        resolver.query(
             folderDocument(tree),
             arrayOf(DocumentsContract.Document.COLUMN_DISPLAY_NAME),
             null, null, null,
@@ -130,7 +164,7 @@ class BackupFolderChannel(
             DocumentsContract.getTreeDocumentId(tree),
         )
         val out = mutableListOf<Child>()
-        activity.contentResolver.query(
+        resolver.query(
             uri,
             arrayOf(
                 DocumentsContract.Document.COLUMN_DOCUMENT_ID,
@@ -158,19 +192,19 @@ class BackupFolderChannel(
 
     private fun write(tree: Uri, name: String, bytes: ByteArray) {
         val target = child(tree, name)
-            ?: DocumentsContract.createDocument(activity.contentResolver, folderDocument(tree), MIME, name)
+            ?: DocumentsContract.createDocument(resolver, folderDocument(tree), MIME, name)
             ?: throw IllegalStateException("The file couldn't be created.")
-        activity.contentResolver.openOutputStream(target, "wt")?.use { it.write(bytes) }
+        resolver.openOutputStream(target, "wt")?.use { it.write(bytes) }
             ?: throw IllegalStateException("The file couldn't be written.")
     }
 
     private fun read(tree: Uri, name: String): ByteArray {
         val target = child(tree, name) ?: throw IllegalStateException("No file named $name.")
-        return activity.contentResolver.openInputStream(target)?.use { it.readBytes() }
+        return resolver.openInputStream(target)?.use { it.readBytes() }
             ?: throw IllegalStateException("The file couldn't be read.")
     }
 
     private fun delete(tree: Uri, name: String) {
-        child(tree, name)?.let { DocumentsContract.deleteDocument(activity.contentResolver, it) }
+        child(tree, name)?.let { DocumentsContract.deleteDocument(resolver, it) }
     }
 }

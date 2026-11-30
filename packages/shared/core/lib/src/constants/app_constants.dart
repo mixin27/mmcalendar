@@ -77,7 +77,7 @@ Some features send data only when you use them, and only where you send it:
 
 - **Backup** (Settings › Privacy & Data › Backup and restore) makes one file with your events, reminders, repeats, categories, custom holidays, day notes, merit entries, people and reminder choices. The file is not encrypted. It goes wherever you save or send it (for example Files, Google Drive or iCloud), and anyone with the file can read it.
 
-- **Automatic backups**, if you turn them on, write the same file to a folder you choose (for example Google Drive, iCloud Drive or a folder on your phone) when you open the app and one is due, keeping the newest five. The files go only to that folder, which belongs to you and your storage provider; we never receive them. You can turn automatic backups off or delete the files at any time.
+- **Automatic backups**, if you turn them on, write the same file to a folder you choose (for example Google Drive, iCloud Drive or a folder on your phone) when one is due, from a background task once a day or when you open the app, keeping the newest five. The files go only to that folder, which belongs to you and your storage provider; we never receive them. You can turn automatic backups off or delete the files at any time.
 - **.ics export and import** move events to and from other calendar apps, using files you pick.
 - **Sharing an event** creates a link, a QR code or an .ics file that contains the event's title, date, time, notes, location, category name and repeat. Anyone you give it to can read those details. The link opens in Myanmar Calendar; it is not stored on any server.
 - **Sharing a day** creates an image or text of the date, Myanmar date, moon, holidays and astrology. It contains no events or notes.

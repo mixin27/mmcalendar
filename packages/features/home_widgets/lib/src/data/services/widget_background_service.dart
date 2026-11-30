@@ -19,64 +19,68 @@ import '../../home_widget_configuration.dart';
 /// IMPORTANT: This must be a top-level function, not inside a class
 @pragma('vm:entry-point')
 void callbackDispatcher() {
-  Workmanager().executeTask((task, inputData) async {
-    debugPrint('Background task started: $task');
-    final startTime = DateTime.now();
+  Workmanager().executeTask((task, inputData) => runWidgetBackgroundTask(task));
+}
 
-    try {
-      // Initialize Flutter binding for background task
-      WidgetsFlutterBinding.ensureInitialized();
+/// The widgets' part of the daily background task: rebuilds their data.
+/// The app's own dispatcher calls it, then does its other daily work
+/// (automatic backups). True when it succeeded.
+Future<bool> runWidgetBackgroundTask(String task) async {
+  debugPrint('Background task started: $task');
+  final startTime = DateTime.now();
 
-      if (Platform.isIOS) {
-        await HomeWidget.setAppGroupId(homeWidgetAppGroupId);
-      }
+  try {
+    // Initialize Flutter binding for background task
+    WidgetsFlutterBinding.ensureInitialized();
 
-      final prefs = await SharedPreferences.getInstance();
-      final languageCode =
-          prefs.getString(StorageKeys.calendarLanguage) ??
-          Language.myanmar.code;
-      final useDeviceTimezone =
-          prefs.getBool(StorageKeys.useDeviceTimezone) ?? true;
-
-      // The app caches its calendar settings and holiday overrides (from
-      // Remote Config, which this isolate can't reach), so background data
-      // matches the app's.
-      final cached = WidgetBackgroundCache.read(prefs);
-      final holidays = HolidayService(
-        holidayConfigPort: _CachedHolidayConfig(cached.holidayConfig),
-      );
-      applyMyanmarCalendarRuntimeConfig(
-        baseConfig: cached.calendarConfig,
-        language: Language.fromCode(languageCode),
-        useDeviceTimezone: useDeviceTimezone,
-        customHolidayRules: holidays.getCustomHolidayRules(),
-        disabledHolidays: holidays.getDisabledHolidays(),
-        disabledHolidaysByYear: holidays.getDisabledHolidaysByYear(),
-        disabledHolidaysByDate: holidays.getDisabledHolidaysByDate(),
-        cacheProfile: MyanmarCalendarCacheProfile.memoryEfficient,
-      );
-
-      // Events can't be read here; the last ones the app wrote are kept.
-      await WidgetLocalDataSource(prefs).writePayload();
-
-      // Calculate execution time
-      final duration = DateTime.now().difference(startTime);
-
-      // Log success to SharedPreferences
-      await _logBackgroundSuccess(prefs, task, duration);
-
-      debugPrint('Background widget update completed');
-      return true;
-    } catch (e, stackTrace) {
-      // Log error to SharedPreferences (instead of Firebase Crashlytics)
-      final duration = DateTime.now().difference(startTime);
-      await _logBackgroundError(e, stackTrace, task, duration);
-
-      debugPrint('Background task failed: $e');
-      debugPrint('Stack trace: $stackTrace');
-      return false;
+    if (Platform.isIOS) {
+      await HomeWidget.setAppGroupId(homeWidgetAppGroupId);
     }
-  });
+
+    final prefs = await SharedPreferences.getInstance();
+    final languageCode =
+        prefs.getString(StorageKeys.calendarLanguage) ?? Language.myanmar.code;
+    final useDeviceTimezone =
+        prefs.getBool(StorageKeys.useDeviceTimezone) ?? true;
+
+    // The app caches its calendar settings and holiday overrides (from
+    // Remote Config, which this isolate can't reach), so background data
+    // matches the app's.
+    final cached = WidgetBackgroundCache.read(prefs);
+    final holidays = HolidayService(
+      holidayConfigPort: _CachedHolidayConfig(cached.holidayConfig),
+    );
+    applyMyanmarCalendarRuntimeConfig(
+      baseConfig: cached.calendarConfig,
+      language: Language.fromCode(languageCode),
+      useDeviceTimezone: useDeviceTimezone,
+      customHolidayRules: holidays.getCustomHolidayRules(),
+      disabledHolidays: holidays.getDisabledHolidays(),
+      disabledHolidaysByYear: holidays.getDisabledHolidaysByYear(),
+      disabledHolidaysByDate: holidays.getDisabledHolidaysByDate(),
+      cacheProfile: MyanmarCalendarCacheProfile.memoryEfficient,
+    );
+
+    // Events can't be read here; the last ones the app wrote are kept.
+    await WidgetLocalDataSource(prefs).writePayload();
+
+    // Calculate execution time
+    final duration = DateTime.now().difference(startTime);
+
+    // Log success to SharedPreferences
+    await _logBackgroundSuccess(prefs, task, duration);
+
+    debugPrint('Background widget update completed');
+    return true;
+  } catch (e, stackTrace) {
+    // Log error to SharedPreferences (instead of Firebase Crashlytics)
+    final duration = DateTime.now().difference(startTime);
+    await _logBackgroundError(e, stackTrace, task, duration);
+
+    debugPrint('Background task failed: $e');
+    debugPrint('Stack trace: $stackTrace');
+    return false;
+  }
 }
 
 /// Log background task success to SharedPreferences

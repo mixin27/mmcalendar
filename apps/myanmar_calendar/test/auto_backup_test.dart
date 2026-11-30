@@ -1,6 +1,8 @@
 import 'dart:typed_data';
 
+import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:integrations_database/integrations_database.dart';
 import 'package:mmcalendar/services/auto_backup.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -81,6 +83,26 @@ void main() {
     },
   );
 
+  test('turning backups on schedules the daily background task', () async {
+    var scheduled = 0;
+    final scheduling = AutoBackup(
+      preferences: await SharedPreferences.getInstance(),
+      folder: folder,
+      export: () async => [1],
+      clock: () => now,
+      scheduleDaily: () async => scheduled++,
+    );
+    await scheduling.ensureScheduled();
+    expect(scheduled, 0);
+    await scheduling.chooseFolder();
+    expect(scheduled, 1);
+    await scheduling.setEnabled(false);
+    await scheduling.ensureScheduled();
+    expect(scheduled, 1);
+    await scheduling.setEnabled(true);
+    expect(scheduled, 2);
+  });
+
   test('cancelling the picker changes nothing', () async {
     folder.picked = null;
     expect(await auto.chooseFolder(), isFalse);
@@ -149,5 +171,35 @@ void main() {
     now = now.add(const Duration(days: 30));
     await auto.runIfDue();
     expect(folder.files, hasLength(1));
+  });
+
+  group('in the background', () {
+    test('does nothing when no backup is due', () async {
+      SharedPreferences.setMockInitialValues({});
+      await AutoBackup.runInBackground(folder: folder);
+      expect(folder.files, isEmpty);
+    });
+
+    test('writes a backup from the database when one is due', () async {
+      SharedPreferences.setMockInitialValues({
+        'auto_backup_enabled': true,
+        'auto_backup_folder_id': 'tree://backups',
+        'auto_backup_folder_name': 'Backups',
+        'auto_backup_last': DateTime(2020).toIso8601String(),
+      });
+      // The database it opens (AppDatabase is one per isolate).
+      AppDatabase(NativeDatabase.memory());
+      await AutoBackup.runInBackground(folder: folder);
+      expect(folder.files, hasLength(1));
+      final file = AppBackup.read(folder.files.values.single);
+      expect(file.summary.events, 0);
+      // The holiday reminder choices come along, as from the app.
+      expect(
+        (file.settings['holidayReminders']! as Map)['holiday_reminders_time'],
+        'evening',
+      );
+      final prefs = await SharedPreferences.getInstance();
+      expect(prefs.getString('auto_backup_last'), isNot(startsWith('2020')));
+    });
   });
 }

@@ -1,0 +1,29 @@
+name: backup_folder
+description: A folder the person picks once and the files in it, for automatic backups (Storage Access Framework on Android, a security-scoped bookmark on iOS).
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.11.0
+  flutter: ">=3.3.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  # A plugin, so every Flutter engine registers it: the app's and the
+  # Workmanager engine that runs background backups.
+  plugin:
+    platforms:
+      android:
+        package: dev.mixin27.backup_folder
+        pluginClass: BackupFolderPlugin
+      ios:
+        pluginClass: BackupFolderPlugin

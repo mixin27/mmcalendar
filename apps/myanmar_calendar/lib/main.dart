@@ -23,6 +23,7 @@ import 'package:workmanager/workmanager.dart';
 import 'package:timezone/data/latest.dart' as tz;
 
 import 'app.dart';
+import 'background_tasks.dart';
 import 'services/auto_backup.dart';
 import 'config/bloc_observer.dart';
 import 'config/di_setup.dart' as app_di;
@@ -137,7 +138,10 @@ Future<void> _runPostLaunchInitialization() async {
   if (!kIsWeb) {
     try {
       debugPrint('🔧 Initializing WorkManager...');
-      await Workmanager().initialize(callbackDispatcher);
+      await Workmanager().initialize(appCallbackDispatcher);
+      if (app_di.getIt.isRegistered<AutoBackup>()) {
+        await app_di.getIt<AutoBackup>().ensureScheduled();
+      }
     } catch (error) {
       debugPrint('⚠️ Failed to initialize WorkManager: $error');
     }

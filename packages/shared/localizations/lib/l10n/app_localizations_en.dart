@@ -3450,7 +3450,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String autoBackupFooter(String count) {
-    return 'A backup goes to a folder you choose, such as Google Drive or iCloud Drive, when one is due and you open the app. The newest $count are kept; files you saved yourself are left alone.';
+    return 'A backup goes to a folder you choose, such as Google Drive or iCloud Drive, when one is due: in the background once a day, or when you open the app. The newest $count are kept; files you saved yourself are left alone.';
   }
 
   @override

@@ -109,7 +109,7 @@ On web, settings, events and Studio projects are all stored in the drift (SQLite
 - **Privacy policy:** a line saying backups go only to the user's own storage.
 - **As built:**
   - Both platforms have the person pick a folder once. On Android that's the Storage Access Framework (Google Drive works). On iOS it's the Files picker with a security-scoped bookmark (iCloud Drive or On My iPhone), so no iCloud container or Apple portal setup is needed.
-  - The backup runs when the app opens or comes back to the front and one is due, not from Workmanager: background tasks can't open the database.
+  - The backup runs from the daily background task (Workmanager on Android, background app refresh on iOS), and also when the app opens or comes back to the front. The background task opens the database through drift's `shareAcrossIsolates`. The folder code is a local plugin (`packages/integrations/backup_folder`), so the background engine has it too.
   - The newest 5 automatic files are kept, named `myanmar-calendar-auto-YYYY-MM-DD-HHmm.mmcbackup`.
   - Restore lists them, newest first. A fresh install needs the folder picked again (or Restore from a backup), so there's no first-launch prompt.
   - The privacy policy now also covers people (#103) and the chosen city (#102).

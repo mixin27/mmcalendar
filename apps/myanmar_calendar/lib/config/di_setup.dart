@@ -19,6 +19,7 @@ import 'package:shared_core/shared_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:telegram_web/telegram_web.dart';
 import 'package:views/views.dart';
+import 'package:workmanager/workmanager.dart';
 
 import '../services/auto_backup.dart';
 import 'legacy_cleanup.dart';
@@ -129,6 +130,13 @@ Future<void> initializeDependencies({bool firebaseInitialized = true}) async {
         preferences: sharedPreferences,
         folder: MethodChannelBackupFolder(),
         export: () => AutoBackup.exportApp(database),
+        // The daily task the widgets use; its dispatcher also backs up.
+        scheduleDaily: () => Workmanager().registerPeriodicTask(
+          homeWidgetPeriodicTaskId,
+          homeWidgetPeriodicTaskId,
+          frequency: const Duration(hours: 24),
+          existingWorkPolicy: ExistingPeriodicWorkPolicy.keep,
+        ),
       ),
     );
   }

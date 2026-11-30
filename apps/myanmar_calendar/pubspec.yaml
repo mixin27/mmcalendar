@@ -34,6 +34,8 @@ dependencies:
     path: ../../packages/features/calendar
   settings:
     path: ../../packages/features/settings
+  backup_folder:
+    path: ../../packages/integrations/backup_folder
   views:
     path: ../../packages/features/views
   converter:
