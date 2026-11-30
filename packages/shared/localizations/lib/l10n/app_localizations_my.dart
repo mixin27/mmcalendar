@@ -2717,6 +2717,48 @@ class AppLocalizationsMy extends AppLocalizations {
   String get whatsNewWatchBody_270 => 'Apple Watch နှင့် Wear OS ပေါ်တွင် မြန်မာ ရက်စွဲ၊ ရုံးပိတ်ရက်နှင့် လအခြေအနေကို နာရီမျက်နှာပြင် complication များဖြင့် ကြည့်နိုင်ပါပြီ။';
 
   @override
+  String get whatsNewLentTitle_280 => 'ဝါတွင်း';
+
+  @override
+  String get whatsNewLentBody_280 => 'ဝါတွင်း ဘယ်နှရက်မြောက်၊ ကျန်သော ဥပုသ်နေ့များနှင့် ရှေ့တွင်ရှိသော အထူးနေ့များကို ပင်မစာမျက်နှာနှင့် Views › ဝါတွင်း တွင် ကြည့်နိုင်ပါပြီ။';
+
+  @override
+  String get whatsNewLentAction_280 => 'ဝါတွင်း ဖွင့်ရန်';
+
+  @override
+  String get whatsNewSkyTimesTitle_280 => 'နေနှင့် လ အချိန်';
+
+  @override
+  String get whatsNewSkyTimesBody_280 => 'မြို့ကို ရွေးပြီး နေထွက်၊ နေဝင်၊ လထွက်၊ လဝင် အချိန်များနှင့် ဥပုသ်နေ့ အရုဏ်တက်ချိန်ကို နေ့အသေးစိတ်တွင် ကြည့်နိုင်ပါပြီ။ တည်နေရာ ခွင့်ပြုချက် မလိုပါ။';
+
+  @override
+  String get whatsNewSkyTimesAction_280 => 'မြို့ ရွေးရန်';
+
+  @override
+  String get whatsNewPeopleTitle_280 => 'လူများနှင့် မွေးနေ့များ';
+
+  @override
+  String get whatsNewPeopleBody_280 => 'မိသားစုနှင့် မိတ်ဆွေများ၏ မွေးနေ့ကို မှတ်ထားပြီး အသက်၊ မွေးနေ့ နံနှင့် အင်္ဂလိပ်၊ မြန်မာ မွေးနေ့ သတိပေးချက်များ ရနိုင်ပါပြီ။';
+
+  @override
+  String get whatsNewPeopleAction_280 => 'လူ ထည့်ရန်';
+
+  @override
+  String get whatsNewAutoBackupTitle_280 => 'အလိုအလျောက် အရန်သိမ်းခြင်း';
+
+  @override
+  String get whatsNewAutoBackupBody_280 => 'ဖုန်း၊ Google Drive သို့မဟုတ် iCloud Drive ရှိ ဖိုင်တွဲတစ်ခုကို တစ်ကြိမ် ရွေးထားလျှင် အပတ်စဉ် သို့မဟုတ် လစဉ် အရန်ဖိုင် သိမ်းပေးပါမည်။';
+
+  @override
+  String get whatsNewAutoBackupAction_280 => 'ဖွင့်ရန်';
+
+  @override
+  String get whatsNewNewIconsTitle_280 => 'ပုံစံသစ်';
+
+  @override
+  String get whatsNewNewIconsBody_280 => 'အက်ပ်တစ်ခုလုံးတွင် ပိုရှင်းလင်းသော အိုင်ကွန်အသစ်များနှင့် ရောက်နေသော tab ကို ပိုထင်ရှားစွာ ပြပါပြီ။';
+
+  @override
   String get notesTitle => 'မှတ်စုများ';
 
   @override

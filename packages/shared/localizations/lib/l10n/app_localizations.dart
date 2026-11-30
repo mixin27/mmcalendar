@@ -4914,6 +4914,90 @@ abstract class AppLocalizations {
   /// **'Myanmar dates, holidays and the moon on Apple Watch and Wear OS, with watch-face complications.'**
   String get whatsNewWatchBody_270;
 
+  /// Feature title. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Buddhist Lent'**
+  String get whatsNewLentTitle_280;
+
+  /// Feature description. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'See which day of Lent it is, the Sabbath days left and the key days ahead, on Home and in Views › Buddhist Lent.'**
+  String get whatsNewLentBody_280;
+
+  /// Feature button. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Open Lent'**
+  String get whatsNewLentAction_280;
+
+  /// Feature title. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Sun and moon times'**
+  String get whatsNewSkyTimesTitle_280;
+
+  /// Feature description. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Pick your city to see sunrise, sunset, moonrise and moonset in day details, and dawn on Sabbath days. No location permission needed.'**
+  String get whatsNewSkyTimesBody_280;
+
+  /// Feature button. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a city'**
+  String get whatsNewSkyTimesAction_280;
+
+  /// Feature title. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'People and birthdays'**
+  String get whatsNewPeopleTitle_280;
+
+  /// Feature description. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Keep family and friends with their birth dates: ages, birth signs, and reminders for Western and Myanmar birthdays.'**
+  String get whatsNewPeopleBody_280;
+
+  /// Feature button. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Add someone'**
+  String get whatsNewPeopleAction_280;
+
+  /// Feature title. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic backups'**
+  String get whatsNewAutoBackupTitle_280;
+
+  /// Feature description. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Pick a folder once, on your phone or in Google Drive or iCloud Drive, and a backup is saved there every week or month.'**
+  String get whatsNewAutoBackupBody_280;
+
+  /// Feature button. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on'**
+  String get whatsNewAutoBackupAction_280;
+
+  /// Feature title. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'A fresh look'**
+  String get whatsNewNewIconsTitle_280;
+
+  /// Feature description. (2.8.0)
+  ///
+  /// In en, this message translates to:
+  /// **'New, clearer icons throughout the app, with a bolder icon for the tab you\'re on.'**
+  String get whatsNewNewIconsBody_280;
+
   /// Notes page title.
   ///
   /// In en, this message translates to:

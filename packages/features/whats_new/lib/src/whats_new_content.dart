@@ -40,6 +40,52 @@ class WhatsNewRelease {
 /// Every release with something to announce, newest first. Add a release
 /// here with its strings in the ARB files when a version ships features.
 const whatsNewReleases = <WhatsNewRelease>[
+  WhatsNewRelease('2.8.0', [
+    WhatsNewItem(
+      id: 'lent',
+      icon: AppIcons.moon,
+      color: Color(0xFFB7700B),
+      title: _wnLentTitle,
+      body: _wnLentBody,
+      action: _wnLentAction,
+      route: '${RoutePaths.views}/${RoutePaths.lent}',
+    ),
+    WhatsNewItem(
+      id: 'skyTimes',
+      icon: AppIcons.sunrise,
+      color: Color(0xFFF08A1C),
+      title: _wnSkyTimesTitle,
+      body: _wnSkyTimesBody,
+      action: _wnSkyTimesAction,
+      route: '${RoutePaths.settings}/${RoutePaths.skyLocation}',
+    ),
+    WhatsNewItem(
+      id: 'people',
+      icon: AppIcons.cake,
+      color: Color(0xFFE0457B),
+      title: _wnPeopleTitle,
+      body: _wnPeopleBody,
+      action: _wnPeopleAction,
+      route: '${RoutePaths.views}/${RoutePaths.people}',
+    ),
+    WhatsNewItem(
+      id: 'autoBackup',
+      icon: AppIcons.backup,
+      color: Color(0xFF16A3B0),
+      title: _wnAutoBackupTitle,
+      body: _wnAutoBackupBody,
+      action: _wnAutoBackupAction,
+      route:
+          '${RoutePaths.settings}/${RoutePaths.privacyAndData}/${RoutePaths.backup}',
+    ),
+    WhatsNewItem(
+      id: 'newIcons',
+      icon: AppIcons.sparkles,
+      color: Color(0xFF4C5BD4),
+      title: _wnNewIconsTitle,
+      body: _wnNewIconsBody,
+    ),
+  ]),
   WhatsNewRelease('2.7.0', [
     WhatsNewItem(
       id: 'longWeekends',
@@ -399,3 +445,19 @@ String _wnWidgetTicksAction(AppLocalizations l) =>
     l.whatsNewWidgetTicksAction_270;
 String _wnWatchTitle(AppLocalizations l) => l.whatsNewWatchTitle_270;
 String _wnWatchBody(AppLocalizations l) => l.whatsNewWatchBody_270;
+
+String _wnLentTitle(AppLocalizations l) => l.whatsNewLentTitle_280;
+String _wnLentBody(AppLocalizations l) => l.whatsNewLentBody_280;
+String _wnLentAction(AppLocalizations l) => l.whatsNewLentAction_280;
+String _wnSkyTimesTitle(AppLocalizations l) => l.whatsNewSkyTimesTitle_280;
+String _wnSkyTimesBody(AppLocalizations l) => l.whatsNewSkyTimesBody_280;
+String _wnSkyTimesAction(AppLocalizations l) => l.whatsNewSkyTimesAction_280;
+String _wnPeopleTitle(AppLocalizations l) => l.whatsNewPeopleTitle_280;
+String _wnPeopleBody(AppLocalizations l) => l.whatsNewPeopleBody_280;
+String _wnPeopleAction(AppLocalizations l) => l.whatsNewPeopleAction_280;
+String _wnAutoBackupTitle(AppLocalizations l) => l.whatsNewAutoBackupTitle_280;
+String _wnAutoBackupBody(AppLocalizations l) => l.whatsNewAutoBackupBody_280;
+String _wnAutoBackupAction(AppLocalizations l) =>
+    l.whatsNewAutoBackupAction_280;
+String _wnNewIconsTitle(AppLocalizations l) => l.whatsNewNewIconsTitle_280;
+String _wnNewIconsBody(AppLocalizations l) => l.whatsNewNewIconsBody_280;
