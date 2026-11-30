@@ -43,7 +43,7 @@ class StudioImageInspector extends StatelessWidget {
               color: tokens.primaryContainer,
               borderRadius: BorderRadius.circular(12),
             ),
-            child: const Icon(AppIcons.image),
+            child: const AppIcon(AppIcons.image),
           ),
           title: Text(
             block.content['assetName'] as String? ?? StudioStrings.image,
@@ -68,20 +68,20 @@ class StudioImageInspector extends StatelessWidget {
                   FilledButton.tonalIcon(
                     key: const ValueKey('calendar-studio-edit-image'),
                     onPressed: () => editImage(block),
-                    icon: const Icon(AppIcons.magic),
+                    icon: const AppIcon(AppIcons.magic),
                     label: const Text(StudioStrings.editImage),
                   ),
                 if (removeBackground != null)
                   FilledButton.tonalIcon(
                     key: const ValueKey('calendar-studio-remove-background'),
                     onPressed: () => removeBackground(block),
-                    icon: const Icon(AppIcons.sparkles),
+                    icon: const AppIcon(AppIcons.sparkles),
                     label: const Text(StudioStrings.removeBackground),
                   ),
                 if (block.content['originalAssetId'] != null)
                   OutlinedButton.icon(
                     onPressed: () => host.revertImage(block),
-                    icon: const Icon(AppIcons.restore),
+                    icon: const AppIcon(AppIcons.restore),
                     label: const Text(StudioStrings.revertToOriginal),
                   ),
               ],

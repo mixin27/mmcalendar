@@ -46,7 +46,7 @@ class _PendingNotificationListPageState
               // Check for duplicates
               await checker.checkRecurringEvents();
             },
-            icon: const Icon(AppIcons.info),
+            icon: const AppIcon(AppIcons.info),
           ),
           IconButton(
             onPressed: () async {
@@ -55,7 +55,7 @@ class _PendingNotificationListPageState
               // If duplicates found, clean them up
               await checker.cleanupDuplicateRecurringEvents();
             },
-            icon: const Icon(AppIcons.delete),
+            icon: const AppIcon(AppIcons.delete),
           ),
         ],
       ),

@@ -87,17 +87,17 @@ class _YearViewPageState extends State<YearViewPage>
           previousTitle: l10n?.views ?? 'Views',
           actions: [
             IconButton(
-              icon: const Icon(AppIcons.chevronLeft),
+              icon: const AppIcon(AppIcons.chevronLeft),
               tooltip: l10n?.previousYear ?? 'Previous Year',
               onPressed: () => go(const NavigateYearPrevious()),
             ),
             IconButton(
-              icon: const Icon(AppIcons.today),
+              icon: const AppIcon(AppIcons.today),
               tooltip: l10n?.viewsThisYear ?? 'This Year',
               onPressed: () => go(LoadYearView(DateTime.now().year)),
             ),
             IconButton(
-              icon: const Icon(AppIcons.chevronRight),
+              icon: const AppIcon(AppIcons.chevronRight),
               tooltip: l10n?.nextYear ?? 'Next Year',
               onPressed: () => go(const NavigateYearNext()),
             ),
@@ -265,7 +265,7 @@ class _MonthTile extends StatelessWidget {
               if (holidays > 0)
                 Row(
                   children: [
-                    Icon(AppIcons.starFilled, size: 12, color: t.holiday),
+                    AppIcon(AppIcons.starFilled, size: 12, color: t.holiday),
                     const SizedBox(width: 3),
                     Text(
                       translateNumbers('$holidays'),

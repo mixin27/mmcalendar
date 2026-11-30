@@ -82,7 +82,9 @@ void main() {
     expect(_scene(tester).editingBlockId, isNull);
     expect(_scene(tester).selectedBlockId, id);
 
-    await tester.tap(find.byIcon(AppIcons.undo));
+    await tester.tap(
+      find.byWidgetPredicate((w) => w is AppIcon && w.icon == AppIcons.undo),
+    );
     await tester.pumpAndSettle();
     expect(_block(tester, id).content['text'], before);
   });

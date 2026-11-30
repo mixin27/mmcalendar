@@ -184,7 +184,13 @@ void main() {
     await tester.tap(find.text('Resume'));
     await tester.pumpAndSettle();
     for (var i = 0; i < 3; i++) {
-      await tester.tap(find.byIcon(AppIcons.chevronRight).first);
+      await tester.tap(
+        find
+            .byWidgetPredicate(
+              (w) => w is AppIcon && w.icon == AppIcons.chevronRight,
+            )
+            .first,
+      );
       await tester.pumpAndSettle();
     }
     await tester.tap(find.text('Export').first);

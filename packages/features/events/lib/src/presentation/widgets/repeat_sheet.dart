@@ -457,12 +457,12 @@ class _Stepper extends StatelessWidget {
     children: [
       IconButton(
         key: ValueKey('$keyPrefix-minus'),
-        icon: const Icon(AppIcons.removeCircle),
+        icon: const AppIcon(AppIcons.removeCircle),
         onPressed: onMinus,
       ),
       IconButton(
         key: ValueKey('$keyPrefix-plus'),
-        icon: const Icon(AppIcons.addCircle),
+        icon: const AppIcon(AppIcons.addCircle),
         onPressed: onPlus,
       ),
     ],

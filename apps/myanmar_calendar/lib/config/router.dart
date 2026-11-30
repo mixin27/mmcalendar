@@ -429,7 +429,7 @@ final GoRouter router = GoRouter(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              const Icon(AppIcons.error, size: 64, color: Colors.red),
+              const AppIcon(AppIcons.error, size: 64, color: Colors.red),
               const SizedBox(height: 16),
               Text(
                 l10n?.pageNotFound ?? 'Page not found',

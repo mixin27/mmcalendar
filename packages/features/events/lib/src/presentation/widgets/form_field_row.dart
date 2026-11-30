@@ -16,7 +16,7 @@ class FormFieldRow extends StatelessWidget {
 
   final TextEditingController controller;
   final String hint;
-  final IconData? icon;
+  final AppIconData? icon;
   final int maxLines;
   final bool autofocus;
   final ValueChanged<String>? onChanged;
@@ -38,7 +38,7 @@ class FormFieldRow extends StatelessWidget {
           if (icon != null) ...[
             Padding(
               padding: EdgeInsets.only(top: maxLines > 1 ? 12 : 0),
-              child: Icon(icon, size: 20, color: t.secondaryLabel),
+              child: AppIcon(icon, size: 20, color: t.secondaryLabel),
             ),
             const SizedBox(width: 12),
           ],

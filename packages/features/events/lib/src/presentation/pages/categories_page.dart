@@ -32,7 +32,7 @@ class CategoriesPage extends StatelessWidget {
           iconColor: Color(category.colorCode),
           title: category.name,
           trailing: category.isDefault
-              ? Icon(
+              ? AppIcon(
                   AppIcons.lock,
                   size: 18,
                   color: context.tokens.tertiaryLabel,
@@ -49,7 +49,7 @@ class CategoriesPage extends StatelessWidget {
           previousTitle: l10n?.events ?? 'Events',
           actions: [
             IconButton(
-              icon: const Icon(AppIcons.add),
+              icon: const AppIcon(AppIcons.add),
               tooltip: l10n?.eventsNewCategory ?? 'New Category',
               onPressed: () => _showCategorySheet(context, null),
             ),
@@ -207,7 +207,7 @@ class CategoriesPage extends StatelessWidget {
                               color: icon == entry.key ? color : t.surface,
                               borderRadius: BorderRadius.circular(10),
                             ),
-                            child: Icon(
+                            child: AppIcon(
                               entry.value,
                               color: icon == entry.key
                                   ? Colors.white
@@ -279,7 +279,7 @@ class CategoriesPage extends StatelessWidget {
     );
   }
 
-  List<MapEntry<String, IconData>> _getAvailableIcons() {
+  List<MapEntry<String, AppIconData>> _getAvailableIcons() {
     return const [
       MapEntry('person', AppIcons.person),
       MapEntry('work', AppIcons.work),

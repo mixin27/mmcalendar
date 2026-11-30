@@ -19,7 +19,7 @@ class WhatsNewItem {
   });
 
   final String id;
-  final IconData icon;
+  final AppIconData icon;
   final Color color;
   final WhatsNewText title;
   final WhatsNewText body;
@@ -258,7 +258,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'holidays',
-      icon: AppIcons.starFilled,
+      icon: AppIcons.star,
       color: Color(0xFFE5383B),
       title: _holidaysTitle,
       body: _holidaysBody,

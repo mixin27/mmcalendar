@@ -87,7 +87,7 @@ class AppButton extends StatelessWidget {
 
   final String label;
   final VoidCallback? onPressed;
-  final IconData? icon;
+  final AppIconData? icon;
   final AppButtonKind kind;
 
   /// Full width (forms, sheets) or content width.
@@ -140,7 +140,7 @@ class AppButton extends StatelessWidget {
         : FilledButton.icon(
             onPressed: onPressed,
             style: style,
-            icon: Icon(icon, size: compact ? 18 : 20),
+            icon: AppIcon(icon, size: compact ? 18 : 20),
             label: text,
           );
   }
@@ -159,7 +159,7 @@ class AppChip extends StatelessWidget {
   final String label;
   final bool selected;
   final ValueChanged<bool> onSelected;
-  final IconData? icon;
+  final AppIconData? icon;
 
   @override
   Widget build(BuildContext context) {
@@ -167,7 +167,7 @@ class AppChip extends StatelessWidget {
     if (!t.isClear) {
       return FilterChip(
         label: Text(label),
-        avatar: icon == null ? null : Icon(icon, size: 18),
+        avatar: icon == null ? null : AppIcon(icon, size: 18),
         selected: selected,
         onSelected: onSelected,
       );
@@ -188,7 +188,11 @@ class AppChip extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 if (icon != null) ...[
-                  Icon(icon, size: 16, color: selected ? t.onAccent : t.label),
+                  AppIcon(
+                    icon,
+                    size: 16,
+                    color: selected ? t.onAccent : t.label,
+                  ),
                   const SizedBox(width: 6),
                 ],
                 Text(
@@ -246,7 +250,7 @@ class AppSearchField extends StatelessWidget {
       onSubmitted: onSubmitted,
       autoFocus: autofocus,
       elevation: const WidgetStatePropertyAll(0),
-      leading: const Icon(AppIcons.search),
+      leading: const AppIcon(AppIcons.search),
     );
   }
 }

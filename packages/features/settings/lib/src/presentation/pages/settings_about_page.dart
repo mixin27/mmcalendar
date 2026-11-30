@@ -75,7 +75,7 @@ class _SettingsAboutPageState extends State<SettingsAboutPage> {
                   width: 72,
                   height: 72,
                   color: t.accent,
-                  child: Icon(AppIcons.calendarMonth, color: t.onAccent),
+                  child: AppIcon(AppIcons.calendarMonth, color: t.onAccent),
                 ),
               ),
             ),

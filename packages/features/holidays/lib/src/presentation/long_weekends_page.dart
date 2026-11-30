@@ -71,7 +71,7 @@ class _LongWeekendsPageState extends State<LongWeekendsPage> {
           IconButton(
             key: const ValueKey('long-weekends-share'),
             tooltip: l10n.share,
-            icon: Icon(
+            icon: AppIcon(
               context.isClearStyle ? AppIcons.share : AppIcons.share,
               color: t.accent,
             ),

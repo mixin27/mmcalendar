@@ -13,14 +13,14 @@ class SettingsListTile extends StatelessWidget {
 
   final String title;
   final String trailing;
-  final IconData icon;
+  final AppIconData icon;
   final VoidCallback? onTap;
   final Color? color;
 
   @override
   Widget build(BuildContext context) {
     return ListTile(
-      leading: Icon(
+      leading: AppIcon(
         icon,
         color:
             color ??
@@ -38,7 +38,7 @@ class SettingsListTile extends StatelessWidget {
               ).colorScheme.onSurface.withValues(alpha: 0.6),
             ),
           ),
-          Icon(
+          AppIcon(
             AppIcons.chevronRight,
             color: Theme.of(
               context,

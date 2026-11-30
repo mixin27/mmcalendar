@@ -313,7 +313,7 @@ Future<void> showAppActionSheet({
                   ),
                 for (final action in actions)
                   ListTile(
-                    leading: action.icon == null ? null : Icon(action.icon),
+                    leading: action.icon == null ? null : AppIcon(action.icon),
                     iconColor: action.destructive ? t.holiday : null,
                     textColor: action.destructive ? t.holiday : null,
                     title: Text(action.label),
@@ -336,7 +336,7 @@ class AppMenuAction {
   });
 
   final String label;
-  final IconData? icon;
+  final AppIconData? icon;
   final VoidCallback onSelected;
   final bool destructive;
 }
@@ -358,7 +358,7 @@ class AppMenuButton extends StatelessWidget {
   final String tooltip;
 
   /// Defaults to ⋯ in Clear and ⋮ in Material.
-  final IconData? icon;
+  final AppIconData? icon;
 
   static const double _clearWidth = 250;
 
@@ -400,7 +400,7 @@ class AppMenuButton extends StatelessWidget {
       ],
       builder: (context, controller, _) => IconButton(
         tooltip: tooltip,
-        icon: Icon(icon ?? (clear ? AppIcons.more : AppIcons.moreVertical)),
+        icon: AppIcon(icon ?? (clear ? AppIcons.more : AppIcons.moreVertical)),
         onPressed: () =>
             controller.isOpen ? controller.close() : controller.open(),
       ),
@@ -432,7 +432,7 @@ class AppMenuButton extends StatelessWidget {
                 style: TextStyle(fontSize: 16, color: color),
               ),
             ),
-            if (action.icon != null) Icon(action.icon, size: 20),
+            if (action.icon != null) AppIcon(action.icon, size: 20),
           ],
         ),
       ),
@@ -443,7 +443,7 @@ class AppMenuButton extends StatelessWidget {
     final color = action.destructive ? context.tokens.holiday : null;
     return MenuItemButton(
       onPressed: action.onSelected,
-      leadingIcon: action.icon == null ? null : Icon(action.icon),
+      leadingIcon: action.icon == null ? null : AppIcon(action.icon),
       style: color == null
           ? null
           : ButtonStyle(

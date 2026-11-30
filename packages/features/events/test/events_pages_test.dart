@@ -156,7 +156,12 @@ void main() {
           ),
           findsOneWidget,
         );
-        expect(find.byIcon(AppIcons.family), findsOneWidget);
+        expect(
+          find.byWidgetPredicate(
+            (w) => w is AppIcon && w.icon == AppIcons.family,
+          ),
+          findsOneWidget,
+        );
 
         // The More menu follows the app style, never a PopupMenuButton.
         expect(find.byType(PopupMenuButton<VoidCallback>), findsNothing);
@@ -168,7 +173,11 @@ void main() {
         // Clear puts the icon after the label (iOS pull-down); Material
         // leads with it.
         final label = tester.getCenter(find.text('Categories'));
-        final icon = tester.getCenter(find.byIcon(AppIcons.label));
+        final icon = tester.getCenter(
+          find.byWidgetPredicate(
+            (w) => w is AppIcon && w.icon == AppIcons.label,
+          ),
+        );
         expect(icon.dx > label.dx, style == AppStyle.clear);
       });
 

@@ -33,7 +33,7 @@ dependencies:
   workmanager: ^0.10.0
 
   material_ui: ^1.11.1
-  lucide_icons_flutter: ^4.0.5
+  hugeicons: ^4.4.0
 dev_dependencies:
   flutter_test:
     sdk: flutter

@@ -40,7 +40,7 @@ class _SettingsDisplayPreferencesPageState
           String title,
           String key,
           bool value,
-          IconData icon,
+          AppIconData icon,
           Color color, {
           String? subtitle,
         }) => AppRow.toggle(

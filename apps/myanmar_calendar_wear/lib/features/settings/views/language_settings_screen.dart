@@ -99,7 +99,7 @@ class _LanguageTile extends StatelessWidget {
             if (selected)
               Padding(
                 padding: const EdgeInsets.only(right: 8),
-                child: Icon(
+                child: WatchIcon(
                   WatchIcons.checkCircleFilled,
                   size: 16,
                   color: WatchColors.accent,

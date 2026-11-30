@@ -795,7 +795,7 @@ class _HandleDot extends StatelessWidget {
   const _HandleDot({required this.color, required this.size, this.icon});
   final Color color;
   final double size;
-  final IconData? icon;
+  final AppIconData? icon;
 
   @override
   Widget build(BuildContext context) => Container(
@@ -807,7 +807,7 @@ class _HandleDot extends StatelessWidget {
       border: Border.all(color: color, width: 2),
       boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 3)],
     ),
-    child: icon == null ? null : Icon(icon, size: size * .62, color: color),
+    child: icon == null ? null : AppIcon(icon, size: size * .62, color: color),
   );
 }
 
@@ -1177,7 +1177,7 @@ class _AssetImageBlockState extends State<_AssetImageBlock> {
         color: const Color(0xFFE1E8E4),
         borderRadius: BorderRadius.circular(8),
       ),
-      child: const Center(child: Icon(AppIcons.image)),
+      child: const Center(child: AppIcon(AppIcons.image)),
     );
   }
 }
@@ -1388,7 +1388,9 @@ class _TemplateDecoration extends StatelessWidget {
     'storyEvents' => const _StoryEvents(),
     _ =>
       CalendarStudioDecorations.build(block) ??
-          const Center(child: Icon(AppIcons.merit, color: Color(0xFFB98A25))),
+          const Center(
+            child: AppIcon(AppIcons.merit, color: Color(0xFFB98A25)),
+          ),
   };
 }
 
@@ -1748,12 +1750,12 @@ String _myanmarNumber(Object value) => value.toString().replaceAllMapped(
 
 class _ListBlock extends StatelessWidget {
   const _ListBlock({required this.icon, required this.label});
-  final IconData icon;
+  final AppIconData icon;
   final String label;
   @override
   Widget build(BuildContext context) => Row(
     children: [
-      Icon(icon, size: 16),
+      AppIcon(icon, size: 16),
       const SizedBox(width: 5),
       Expanded(child: Text(label, style: const TextStyle(fontSize: 11))),
     ],
@@ -2339,7 +2341,7 @@ class _SelectionActions extends StatelessWidget {
   );
 
   Widget _button(
-    IconData icon,
+    AppIconData icon,
     String tooltip,
     VoidCallback onPressed, {
     bool destructive = false,
@@ -2349,7 +2351,7 @@ class _SelectionActions extends StatelessWidget {
     iconSize: 18,
     color: destructive ? const Color(0xFFC0352B) : const Color(0xFF15201D),
     onPressed: onPressed,
-    icon: Icon(icon),
+    icon: AppIcon(icon),
   );
 }
 

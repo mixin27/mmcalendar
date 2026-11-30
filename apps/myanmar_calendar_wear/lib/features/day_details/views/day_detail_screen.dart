@@ -128,7 +128,7 @@ class _SectionTitle extends StatelessWidget {
   Widget build(BuildContext context) => Row(
     mainAxisAlignment: MainAxisAlignment.center,
     children: [
-      const Icon(WatchIcons.sparkles, size: 13, color: WatchColors.accent),
+      const WatchIcon(WatchIcons.sparkles, size: 13, color: WatchColors.accent),
       const SizedBox(width: 5),
       Text(
         text,
@@ -160,7 +160,7 @@ class _MarkChip extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Icon(
+          WatchIcon(
             good ? WatchIcons.checkCircle : WatchIcons.error,
             size: 13,
             color: color,

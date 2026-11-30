@@ -106,7 +106,11 @@ void main() {
     tester,
   ) async {
     await _openEditor(tester);
-    await tester.tap(find.byIcon(AppIcons.tune).first);
+    await tester.tap(
+      find
+          .byWidgetPredicate((w) => w is AppIcon && w.icon == AppIcons.tune)
+          .first,
+    );
     await tester.pumpAndSettle();
     expect(find.text('Project settings'), findsOneWidget);
     expect(find.text('Myanmar Time (UTC+6:30)'), findsNothing);
@@ -126,7 +130,9 @@ void main() {
     expect(page.canvas.backgroundColor, indigo.color('paper'));
 
     // One undo brings back the whole settings change.
-    await tester.tap(find.byIcon(AppIcons.undo));
+    await tester.tap(
+      find.byWidgetPredicate((w) => w is AppIcon && w.icon == AppIcons.undo),
+    );
     await tester.pumpAndSettle();
     expect(_scene(tester).page.canvas.width, 600);
     expect(

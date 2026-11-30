@@ -110,7 +110,10 @@ void main() {
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 500));
     expect(find.text('6'), findsOneWidget);
-    expect(find.byIcon(AppIcons.error), findsOneWidget);
+    expect(
+      find.byWidgetPredicate((w) => w is AppIcon && w.icon == AppIcons.error),
+      findsOneWidget,
+    );
     await tester.pump(const Duration(seconds: 6));
     await tester.pumpAndSettle();
     expect(find.text('Sync failed'), findsNothing);

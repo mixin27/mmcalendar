@@ -46,7 +46,7 @@ class ErrorView extends StatelessWidget {
                 color: colorScheme.errorContainer,
                 shape: BoxShape.circle,
               ),
-              child: Icon(
+              child: AppIcon(
                 AppIcons.error,
                 size: 64,
                 color: colorScheme.onErrorContainer,
@@ -68,7 +68,7 @@ class ErrorView extends StatelessWidget {
             const SizedBox(height: 24),
             FilledButton.icon(
               onPressed: onRetry,
-              icon: const Icon(AppIcons.refresh),
+              icon: const AppIcon(AppIcons.refresh),
               label: Text(l10n?.retry ?? 'Retry'),
             ),
           ],

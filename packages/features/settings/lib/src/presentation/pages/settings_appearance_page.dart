@@ -84,7 +84,7 @@ class _SettingsAppearancePageState extends State<SettingsAppearancePage> {
                 settings.themePreset == 'custom' &&
                     settings.customColors != null
                 ? _Swatch(color: settings.customColors!.seed)
-                : const Icon(AppIcons.eyedropper, size: 20),
+                : const AppIcon(AppIcons.eyedropper, size: 20),
             title: l10n?.settingsCustomColours ?? 'Custom colours…',
             selected: settings.themePreset == 'custom',
             chevron: true,
@@ -472,7 +472,7 @@ class _AppIconOptionCard extends StatelessWidget {
                           shape: BoxShape.circle,
                           color: theme.colorScheme.primary,
                         ),
-                        child: Icon(
+                        child: AppIcon(
                           AppIcons.check,
                           size: 14,
                           color: theme.colorScheme.onPrimary,
@@ -538,7 +538,7 @@ class _AppIconPreview extends StatelessWidget {
             borderRadius: BorderRadius.circular(borderRadius),
           ),
           child: assetPath == null
-              ? Icon(
+              ? AppIcon(
                   AppIcons.apps,
                   color: theme.colorScheme.onSurfaceVariant,
                   size: iconSize * 0.42,
@@ -551,7 +551,7 @@ class _AppIconPreview extends StatelessWidget {
                   ),
                   fit: BoxFit.cover,
                   filterQuality: FilterQuality.medium,
-                  errorBuilder: (_, _, _) => Icon(
+                  errorBuilder: (_, _, _) => AppIcon(
                     AppIcons.apps,
                     color: theme.colorScheme.onSurfaceVariant,
                     size: iconSize * 0.42,

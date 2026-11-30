@@ -298,7 +298,7 @@ abstract final class CalendarStudioTheme {
       actionIconTheme: clear
           ? ActionIconThemeData(
               backButtonIconBuilder: (_) =>
-                  const Icon(AppIcons.backChevron, size: 21),
+                  const AppIcon(AppIcons.backChevron, size: 21),
             )
           : null,
       appBarTheme: AppBarTheme(

@@ -98,7 +98,7 @@ class _EventsListPageState extends State<EventsListPage>
             title: l10n?.events ?? 'Events',
             actions: [
               IconButton(
-                icon: const Icon(AppIcons.search),
+                icon: const AppIcon(AppIcons.search),
                 tooltip: l10n?.eventsSearchEvents ?? 'Search events',
                 onPressed: () => _showSearch(context),
               ),
@@ -111,7 +111,7 @@ class _EventsListPageState extends State<EventsListPage>
               ),
               if (t.isClear)
                 IconButton(
-                  icon: const Icon(AppIcons.add),
+                  icon: const AppIcon(AppIcons.add),
                   tooltip: l10n?.newEvent ?? 'New Event',
                   onPressed: _create,
                 ),
@@ -123,7 +123,7 @@ class _EventsListPageState extends State<EventsListPage>
                     child: FloatingActionButton(
                       tooltip: l10n?.newEvent ?? 'New Event',
                       onPressed: _create,
-                      child: const Icon(AppIcons.add),
+                      child: const AppIcon(AppIcons.add),
                     ),
                   ),
             children: [
@@ -307,7 +307,7 @@ class _EventSearchDelegate extends SearchDelegate<Event?> {
     return [
       if (query.isNotEmpty)
         IconButton(
-          icon: const Icon(AppIcons.close),
+          icon: const AppIcon(AppIcons.close),
           onPressed: () {
             query = '';
             _lastDispatchedQuery = '';
@@ -320,7 +320,7 @@ class _EventSearchDelegate extends SearchDelegate<Event?> {
   @override
   Widget buildLeading(BuildContext context) {
     return IconButton(
-      icon: const Icon(AppIcons.back),
+      icon: const AppIcon(AppIcons.back),
       onPressed: () {
         onClosed();
         close(context, null);
@@ -406,7 +406,7 @@ class _EventSearchDelegate extends SearchDelegate<Event?> {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Icon(
+          AppIcon(
             AppIcons.search,
             size: 80,
             color: Theme.of(
@@ -436,7 +436,7 @@ class _EventSearchDelegate extends SearchDelegate<Event?> {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Icon(
+          AppIcon(
             AppIcons.searchOff,
             size: 80,
             color: Theme.of(
@@ -625,7 +625,7 @@ class _EmptyCard extends StatelessWidget {
     required this.onAction,
   });
 
-  final IconData icon;
+  final AppIconData icon;
   final String title;
   final String? subtitle;
   final String action;
@@ -639,7 +639,7 @@ class _EmptyCard extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(20, 28, 20, 20),
         child: Column(
           children: [
-            Icon(icon, size: 40, color: t.tertiaryLabel),
+            AppIcon(icon, size: 40, color: t.tertiaryLabel),
             const SizedBox(height: 10),
             Text(
               title,

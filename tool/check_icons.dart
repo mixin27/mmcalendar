@@ -1,6 +1,7 @@
-// Fails when a screen uses an icon library directly instead of `AppIcons`
+// Fails when a screen uses an icon library directly, or Flutter's `Icon`,
+// instead of `AppIcons` and `AppIcon`
 // (packages/shared/ui_kit/lib/src/design/app_icons.dart) or, on the watch,
-// `WatchIcons`. The icon set is chosen in those two files only.
+// `WatchIcons` and `WatchIcon`. The icon set is chosen in those two files.
 //
 // Run: dart run tool/check_icons.dart
 import 'dart:io';
@@ -10,7 +11,10 @@ const _allowed = {
   'apps/myanmar_calendar_wear/lib/app/watch_icons.dart',
 };
 
-final _direct = RegExp(r'(?<![A-Za-z_])(Icons|LucideIcons|CupertinoIcons)\.');
+// An icon library used directly, or Flutter's font-icon widget.
+final _direct = RegExp(
+  r'(?<![A-Za-z_])(Icons\.|LucideIcons\.|CupertinoIcons\.|HugeIcons\.|HugeIcon\(|Icon\()',
+);
 
 void main() {
   final problems = <String>[];
@@ -39,7 +43,9 @@ void main() {
         }
         final match = _direct.firstMatch(line);
         if (match != null) {
-          problems.add('$path:${i + 1}: ${match.group(1)}. → use AppIcons');
+          problems.add(
+            '$path:${i + 1}: ${match.group(1)} → use AppIcons and AppIcon',
+          );
         }
       }
     }

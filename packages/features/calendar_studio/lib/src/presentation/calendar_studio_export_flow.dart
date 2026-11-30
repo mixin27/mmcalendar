@@ -247,13 +247,13 @@ class StudioExportFlow extends StatelessWidget {
     Widget action(
       CalendarStudioExportDestination destination,
       String label,
-      IconData icon,
+      AppIconData icon,
     ) => Expanded(
       child: FilledButton.tonalIcon(
         onPressed: run.delivered.contains(destination)
             ? null
             : () => onDeliver(destination),
-        icon: Icon(icon, size: 18),
+        icon: AppIcon(icon, size: 18),
         label: Text(label),
       ),
     );
@@ -289,7 +289,7 @@ class StudioExportFlow extends StatelessWidget {
               '${run.preset.format.label} · $count page${count == 1 ? '' : 's'} · $size'
               '${artifact.note == null ? '' : '\n${artifact.note}'}',
             ),
-            trailing: const Icon(
+            trailing: const AppIcon(
               AppIcons.checkCircleFilled,
               color: Color(0xFF1E8A57),
             ),
@@ -328,7 +328,7 @@ class StudioExportFlow extends StatelessWidget {
     mainAxisSize: MainAxisSize.min,
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
-      Icon(
+      AppIcon(
         AppIcons.error,
         size: 48,
         color: CalendarStudioTokens.of(context).error,
@@ -540,7 +540,7 @@ class _PageStack extends StatelessWidget {
                   child: const CircleAvatar(
                     radius: 20,
                     backgroundColor: Color(0xFF1E8A57),
-                    child: Icon(AppIcons.check, color: Colors.white),
+                    child: AppIcon(AppIcons.check, color: Colors.white),
                   ),
                 ),
               ),

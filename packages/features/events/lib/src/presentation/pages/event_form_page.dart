@@ -289,7 +289,7 @@ class _EventFormPageState extends State<EventFormPage> {
               iconColor: t.holiday,
               title: notification.displayName,
               trailing: IconButton(
-                icon: const Icon(AppIcons.removeCircle),
+                icon: const AppIcon(AppIcons.removeCircle),
                 color: t.holiday,
                 tooltip: l10n?.eventsRemoveReminder ?? 'Remove reminder',
                 onPressed: () => bloc.add(RemoveNotification(index)),

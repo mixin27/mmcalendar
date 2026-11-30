@@ -488,7 +488,7 @@ class DayDetailsContent extends StatelessWidget {
     );
   }
 
-  static IconData _astroIcon(String key) => switch (key) {
+  static AppIconData _astroIcon(String key) => switch (key) {
     'Sabbath' => AppIcons.meditation,
     'Sabbath Eve' => AppIcons.moonStars,
     'Afternoon Pyathada' => AppIcons.sunrise,
@@ -782,7 +782,7 @@ class _AstroChip extends StatelessWidget {
   });
 
   final String label;
-  final IconData icon;
+  final AppIconData icon;
   final Color color;
 
   @override
@@ -798,7 +798,7 @@ class _AstroChip extends StatelessWidget {
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(icon, size: 16, color: color),
+            AppIcon(icon, size: 16, color: color),
             const SizedBox(width: 6),
             Flexible(
               child: Text(
@@ -828,7 +828,7 @@ class _AstroFact extends StatelessWidget {
   });
 
   final String phrase;
-  final IconData icon;
+  final AppIconData icon;
   final Color color;
 
   @override
@@ -843,7 +843,7 @@ class _AstroFact extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Icon(icon, size: 16, color: color),
+          AppIcon(icon, size: 16, color: color),
           const SizedBox(height: 4),
           Text(
             phrase,
@@ -889,7 +889,7 @@ class _CompleteToggle extends StatelessWidget {
               HapticFeedback.lightImpact();
               onChanged!(!done);
             },
-      child: Icon(
+      child: AppIcon(
         done ? AppIcons.checkCircleFilled : AppIcons.circle,
         color: done ? context.tokens.accent : color,
         size: 26,
@@ -908,10 +908,10 @@ class _EventMarks extends StatelessWidget {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        if (event.isRecurring) Icon(AppIcons.repeat, size: 16, color: color),
+        if (event.isRecurring) AppIcon(AppIcons.repeat, size: 16, color: color),
         if (event.hasNotifications) ...[
           const SizedBox(width: 4),
-          Icon(AppIcons.bell, size: 16, color: color),
+          AppIcon(AppIcons.bell, size: 16, color: color),
         ],
       ],
     );

@@ -119,7 +119,7 @@ class AppTheme {
       // iOS chevron for Back on every platform (AppBar pages).
       actionIconTheme: ActionIconThemeData(
         backButtonIconBuilder: (_) =>
-            const Icon(AppIcons.backChevron, size: 21),
+            const AppIcon(AppIcons.backChevron, size: 21),
       ),
       appBarTheme: AppBarTheme(
         centerTitle: true,

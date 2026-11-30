@@ -158,7 +158,7 @@ class _Chip extends StatelessWidget {
     required this.background,
   });
 
-  final IconData icon;
+  final WatchIconData icon;
   final String text;
   final Color color;
   final Color background;
@@ -174,7 +174,7 @@ class _Chip extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Icon(icon, size: 13, color: color),
+          WatchIcon(icon, size: 13, color: color),
           const SizedBox(width: 5),
           Flexible(
             child: Text(

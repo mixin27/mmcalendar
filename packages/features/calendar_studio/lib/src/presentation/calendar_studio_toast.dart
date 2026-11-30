@@ -91,7 +91,7 @@ class _StudioToastContentState extends State<_StudioToastContent>
     return Row(
       children: [
         if (widget.kind == StudioToastKind.error) ...[
-          Icon(AppIcons.error, size: 20, color: scheme.errorContainer),
+          AppIcon(AppIcons.error, size: 20, color: scheme.errorContainer),
           const SizedBox(width: 12),
         ],
         Expanded(

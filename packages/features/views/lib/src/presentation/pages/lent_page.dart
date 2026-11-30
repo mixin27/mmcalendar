@@ -40,13 +40,13 @@ class _LentPageState extends State<LentPage> {
         IconButton(
           key: const ValueKey('lent-previous-year'),
           tooltip: l10n.previousYear,
-          icon: const Icon(AppIcons.chevronLeft),
+          icon: const AppIcon(AppIcons.chevronLeft),
           onPressed: () => setState(() => _year--),
         ),
         IconButton(
           key: const ValueKey('lent-next-year'),
           tooltip: l10n.nextYear,
-          icon: const Icon(AppIcons.chevronRight),
+          icon: const AppIcon(AppIcons.chevronRight),
           onPressed: () => setState(() => _year++),
         ),
       ],
@@ -173,7 +173,7 @@ class _LentPageState extends State<LentPage> {
               title: when(sabbath),
               subtitle: myanmar(sabbath, '&M &P &f'),
               trailing: kept.contains(sabbath)
-                  ? Icon(
+                  ? AppIcon(
                       AppIcons.checkCircle,
                       key: ValueKey(
                         'lent-kept-${sabbath.month}-${sabbath.day}',

@@ -56,7 +56,7 @@ class PeoplePage extends StatelessWidget {
             IconButton(
               key: const ValueKey('people-add'),
               tooltip: l10n.peopleAdd,
-              icon: const Icon(AppIcons.personAdd),
+              icon: const AppIcon(AppIcons.personAdd),
               onPressed: add,
             ),
           ],
@@ -191,7 +191,7 @@ class PersonPage extends StatelessWidget {
             IconButton(
               key: const ValueKey('person-edit'),
               tooltip: l10n.edit,
-              icon: const Icon(AppIcons.edit),
+              icon: const AppIcon(AppIcons.edit),
               onPressed: () =>
                   GoRouter.of(context).push(_peoplePath('/$id/edit')),
             ),

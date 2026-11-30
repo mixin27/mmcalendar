@@ -99,7 +99,7 @@ class _SharedEventPageState extends State<SharedEventPage> {
             child: Column(
               key: const ValueKey('shared-event-invalid'),
               children: [
-                Icon(AppIcons.unlink, size: 44, color: t.tertiaryLabel),
+                AppIcon(AppIcons.unlink, size: 44, color: t.tertiaryLabel),
                 const SizedBox(height: 12),
                 Text(
                   l10n.sharedEventInvalid,

@@ -50,7 +50,7 @@ class EventRow extends StatelessWidget {
               color: done ? _completedGray : color,
               borderRadius: BorderRadius.circular(8),
             ),
-            child: Icon(
+            child: AppIcon(
               done ? AppIcons.check : categoryIcon(event.category.iconName),
               size: 18,
               color: Colors.white,
@@ -63,7 +63,7 @@ class EventRow extends StatelessWidget {
               color: done ? t.fill : color.withValues(alpha: .16),
               shape: BoxShape.circle,
             ),
-            child: Icon(
+            child: AppIcon(
               done ? AppIcons.check : categoryIcon(event.category.iconName),
               size: 22,
               color: done ? t.secondaryLabel : color,
@@ -128,7 +128,11 @@ class EventRow extends StatelessWidget {
               alignment: PlaceholderAlignment.middle,
               child: Padding(
                 padding: const EdgeInsets.only(right: 2),
-                child: Icon(AppIcons.bell, size: 13, color: t.secondaryLabel),
+                child: AppIcon(
+                  AppIcons.bell,
+                  size: 13,
+                  color: t.secondaryLabel,
+                ),
               ),
             ),
             TextSpan(text: _reminderText(l10n)),

@@ -100,7 +100,7 @@ class HolidayDetailPage extends StatelessWidget {
           IconButton(
             key: const ValueKey('holiday-share'),
             tooltip: MaterialLocalizations.of(context).shareButtonLabel,
-            icon: Icon(AppIcons.share, color: t.accent),
+            icon: AppIcon(AppIcons.share, color: t.accent),
             onPressed: () => share(
               title: title,
               content:

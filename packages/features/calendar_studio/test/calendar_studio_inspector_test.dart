@@ -87,7 +87,9 @@ void main() {
     FocusManager.instance.primaryFocus?.unfocus();
     await tester.pumpAndSettle();
 
-    await tester.tap(find.byIcon(AppIcons.undo));
+    await tester.tap(
+      find.byWidgetPredicate((w) => w is AppIcon && w.icon == AppIcons.undo),
+    );
     await tester.pumpAndSettle();
     expect(_selected(tester).content['text'], 'New text');
   });

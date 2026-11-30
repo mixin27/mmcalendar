@@ -26,7 +26,7 @@ class StudioAddItem {
   final String id;
   final String label;
   final String? subtitle;
-  final IconData? icon;
+  final AppIconData? icon;
   final CalendarStudioBlockType type;
   final StudioRect? bounds;
   final Map<String, Object?> content;
@@ -301,7 +301,7 @@ class _CalendarStudioAddPanelState extends State<CalendarStudioAddPanel>
                   IconButton(
                     tooltip: StudioStrings.close,
                     onPressed: close,
-                    icon: const Icon(AppIcons.close),
+                    icon: const AppIcon(AppIcons.close),
                   ),
               ],
             ),
@@ -390,7 +390,7 @@ class _CalendarStudioAddPanelState extends State<CalendarStudioAddPanel>
           labelText: StudioStrings.emojiField,
           suffixIcon: IconButton(
             onPressed: _addTypedEmoji,
-            icon: const Icon(AppIcons.addCircle),
+            icon: const AppIcon(AppIcons.addCircle),
           ),
         ),
         onSubmitted: (_) => _addTypedEmoji(),
@@ -465,8 +465,11 @@ class _CalendarStudioAddPanelState extends State<CalendarStudioAddPanel>
         const SizedBox(height: 8),
         grid(
           StudioAddCatalog.shapes(theme),
-          (item) =>
-              Icon(item.icon, size: 30, color: Color(theme.color('primary'))),
+          (item) => AppIcon(
+            item.icon,
+            size: 30,
+            color: Color(theme.color('primary')),
+          ),
         ),
         const SizedBox(height: 16),
         Text(
@@ -494,7 +497,7 @@ class _CalendarStudioAddPanelState extends State<CalendarStudioAddPanel>
                     style: item.style,
                   ),
                 ) ??
-                Icon(AppIcons.merit, color: tokens.gold),
+                AppIcon(AppIcons.merit, color: tokens.gold),
           ),
         ),
       ],
@@ -523,7 +526,7 @@ class _CalendarStudioAddPanelState extends State<CalendarStudioAddPanel>
                     ),
                     child: item.icon == null
                         ? Center(child: Text(item.label.characters.first))
-                        : Icon(item.icon),
+                        : AppIcon(item.icon),
                   ),
                   const SizedBox(width: 12),
                   Expanded(

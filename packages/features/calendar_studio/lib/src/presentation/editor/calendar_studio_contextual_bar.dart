@@ -287,7 +287,7 @@ class CalendarStudioContextualBar extends StatelessWidget {
     PopupMenuButton<CalendarStudioAlign>(
       key: const ValueKey('calendar-studio-bar-align'),
       tooltip: StudioStrings.align,
-      icon: const Icon(AppIcons.alignLeft),
+      icon: const AppIcon(AppIcons.alignLeft),
       onSelected: actions.align,
       itemBuilder: (context) => [
         for (final (edge, icon, label) in _alignments)
@@ -295,7 +295,7 @@ class CalendarStudioContextualBar extends StatelessWidget {
             value: edge,
             child: ListTile(
               dense: true,
-              leading: Icon(icon),
+              leading: AppIcon(icon),
               title: Text(label),
             ),
           ),
@@ -355,7 +355,7 @@ class CalendarStudioContextualBar extends StatelessWidget {
   Widget _moreMenu(CalendarStudioBlock block) => PopupMenuButton<String>(
     key: const ValueKey('calendar-studio-bar-more'),
     tooltip: StudioStrings.moreActions,
-    icon: const Icon(AppIcons.more),
+    icon: const AppIcon(AppIcons.more),
     onSelected: (value) => switch (value) {
       'lock' => actions.update(block.copyWith(locked: !block.locked)),
       'hide' => actions.update(block.copyWith(visible: !block.visible)),
@@ -383,16 +383,16 @@ class CalendarStudioContextualBar extends StatelessWidget {
 
   static PopupMenuItem<String> _menuItem(
     String value,
-    IconData icon,
+    AppIconData icon,
     String label,
   ) => PopupMenuItem(
     value: value,
-    child: ListTile(dense: true, leading: Icon(icon), title: Text(label)),
+    child: ListTile(dense: true, leading: AppIcon(icon), title: Text(label)),
   );
 
   static Widget _button(
     String id,
-    IconData icon,
+    AppIconData icon,
     String tooltip,
     VoidCallback? onPressed, {
     Color? color,
@@ -403,7 +403,7 @@ class CalendarStudioContextualBar extends StatelessWidget {
     color: color,
     isSelected: selected,
     onPressed: onPressed,
-    icon: Icon(icon),
+    icon: AppIcon(icon),
   );
 
   /// Font size steps: whole points below 24, then 2s, then 4s.

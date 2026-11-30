@@ -60,7 +60,9 @@ void main() {
     final top = order.first;
     final handle = find.descendant(
       of: find.byKey(ValueKey('calendar-studio-layer-row-$top')),
-      matching: find.byIcon(AppIcons.drag),
+      matching: find.byWidgetPredicate(
+        (w) => w is AppIcon && w.icon == AppIcons.drag,
+      ),
     );
     final gesture = await tester.startGesture(tester.getCenter(handle));
     await tester.pump(const Duration(milliseconds: 100));

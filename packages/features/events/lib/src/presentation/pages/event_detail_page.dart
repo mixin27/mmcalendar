@@ -177,7 +177,7 @@ class _EventDetailPageState extends State<EventDetailPage> {
               if (event != null) ...[
                 IconButton(
                   key: const ValueKey('event-share'),
-                  icon: const Icon(AppIcons.share),
+                  icon: const AppIcon(AppIcons.share),
                   tooltip: l10n?.share ?? 'Share',
                   onPressed: () => _share(event),
                 ),
@@ -188,7 +188,7 @@ class _EventDetailPageState extends State<EventDetailPage> {
                   )
                 else
                   IconButton(
-                    icon: const Icon(AppIcons.edit),
+                    icon: const AppIcon(AppIcons.edit),
                     tooltip: l10n?.edit ?? 'Edit',
                     onPressed: _edit,
                   ),
@@ -416,7 +416,7 @@ class _StateCard extends StatelessWidget {
     required this.onAction,
   });
 
-  final IconData icon;
+  final AppIconData icon;
   final String title;
   final String message;
   final String action;
@@ -430,7 +430,7 @@ class _StateCard extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(20, 28, 20, 20),
         child: Column(
           children: [
-            Icon(icon, size: 40, color: t.tertiaryLabel),
+            AppIcon(icon, size: 40, color: t.tertiaryLabel),
             const SizedBox(height: 10),
             Text(title, style: Theme.of(context).textTheme.titleMedium),
             Text(

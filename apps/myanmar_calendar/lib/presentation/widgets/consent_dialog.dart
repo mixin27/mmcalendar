@@ -9,7 +9,7 @@ void showConsentDialog(BuildContext context, SettingsBloc settingsBloc) {
     context: context,
     barrierDismissible: false,
     builder: (dialogContext) => AlertDialog(
-      icon: Icon(AppIcons.privacy, size: 32),
+      icon: AppIcon(AppIcons.privacy, size: 32),
       title: Text(l10n?.helpUsImprove ?? 'Help Us Improve'),
       content: Text(
         l10n?.consentDialogDescription ??

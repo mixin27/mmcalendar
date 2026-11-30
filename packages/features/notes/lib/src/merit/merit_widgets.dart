@@ -18,7 +18,7 @@ extension MeritKindText on MeritKind {
     MeritKind.other => l10n.meritKindOther,
   };
 
-  IconData get icon => switch (this) {
+  AppIconData get icon => switch (this) {
     MeritKind.donation => AppIcons.donation,
     MeritKind.precepts => AppIcons.merit,
     MeritKind.meditation => AppIcons.meditation,
@@ -65,7 +65,7 @@ class MeritGroup extends StatelessWidget {
                 subtitle: [?meritAmount(e, l10n), ?e.note].join(' · ').ifEmpty,
                 trailing: IconButton(
                   tooltip: l10n.delete,
-                  icon: Icon(
+                  icon: AppIcon(
                     AppIcons.close,
                     color: context.tokens.tertiaryLabel,
                     size: 20,

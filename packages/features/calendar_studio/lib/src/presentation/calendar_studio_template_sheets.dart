@@ -161,7 +161,7 @@ class _CalendarStudioSaveTemplateSheetState
                 IconButton(
                   tooltip: 'Close',
                   onPressed: () => Navigator.pop(context),
-                  icon: const Icon(AppIcons.close),
+                  icon: const AppIcon(AppIcons.close),
                 ),
               ],
             ),

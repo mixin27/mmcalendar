@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_ui_kit/shared_ui_kit.dart'
-    show AppIcons, showAppColorPicker;
+    show AppIcon, AppIcons, showAppColorPicker;
 
 import '../../models/calendar_studio_project_theme.dart';
 import '../../models/calendar_studio_types.dart';
@@ -615,7 +615,7 @@ class StudioTimeZoneNote extends StatelessWidget {
     children: [
       ListTile(
         contentPadding: EdgeInsets.zero,
-        leading: const Icon(AppIcons.clock),
+        leading: const AppIcon(AppIcons.clock),
         title: Text(label),
         subtitle: const Text(StudioStrings.timeZoneNote),
       ),
@@ -662,7 +662,7 @@ class _CalendarStudioProjectSettingsPageState
       leading: IconButton(
         tooltip: StudioStrings.close,
         onPressed: () => Navigator.pop(context),
-        icon: const Icon(AppIcons.close),
+        icon: const AppIcon(AppIcons.close),
       ),
       title: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -715,12 +715,12 @@ class _CalendarStudioProjectSettingsPageState
                   children: [
                     OutlinedButton.icon(
                       onPressed: widget.onSaveFile,
-                      icon: const Icon(AppIcons.save),
+                      icon: const AppIcon(AppIcons.save),
                       label: const Text(StudioStrings.saveProjectFile),
                     ),
                     OutlinedButton.icon(
                       onPressed: widget.onShareFile,
-                      icon: const Icon(AppIcons.share),
+                      icon: const AppIcon(AppIcons.share),
                       label: const Text(StudioStrings.share),
                     ),
                     if (widget.onSaveTemplate case final save?)
@@ -729,7 +729,7 @@ class _CalendarStudioProjectSettingsPageState
                           Navigator.pop(context);
                           save();
                         },
-                        icon: const Icon(AppIcons.bookmarkAdd),
+                        icon: const AppIcon(AppIcons.bookmarkAdd),
                         label: const Text(StudioStrings.saveAsTemplate),
                       ),
                   ],
@@ -814,7 +814,7 @@ class _CalendarStudioSetupSheetState extends State<CalendarStudioSetupSheet> {
               IconButton(
                 tooltip: StudioStrings.close,
                 onPressed: () => Navigator.pop(context),
-                icon: const Icon(AppIcons.close),
+                icon: const AppIcon(AppIcons.close),
               ),
             ],
           ),

@@ -101,7 +101,7 @@ class _AppToastContentState extends State<AppToastContent>
     return Row(
       children: [
         if (icon != null) ...[
-          Icon(
+          AppIcon(
             icon,
             size: 20,
             color: widget.kind == AppToastKind.error

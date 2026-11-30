@@ -351,7 +351,7 @@ class _GridChoice extends StatelessWidget {
                       ),
                     if (selected) const SizedBox(width: 4),
                     if (selected)
-                      Icon(AppIcons.checkCircle, size: 18, color: t.accent),
+                      AppIcon(AppIcons.checkCircle, size: 18, color: t.accent),
                   ],
                 ),
                 Text(

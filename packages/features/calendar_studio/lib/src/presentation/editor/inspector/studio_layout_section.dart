@@ -101,7 +101,7 @@ class StudioLayoutSection extends StatelessWidget {
                 Expanded(
                   child: OutlinedButton.icon(
                     onPressed: () => host.controller.moveSelectedLayer(1),
-                    icon: const Icon(AppIcons.bringFront),
+                    icon: const AppIcon(AppIcons.bringFront),
                     label: const Text(StudioStrings.forward),
                   ),
                 ),
@@ -109,7 +109,7 @@ class StudioLayoutSection extends StatelessWidget {
                 Expanded(
                   child: OutlinedButton.icon(
                     onPressed: () => host.controller.moveSelectedLayer(-1),
-                    icon: const Icon(AppIcons.sendBack),
+                    icon: const AppIcon(AppIcons.sendBack),
                     label: const Text(StudioStrings.back),
                   ),
                 ),
@@ -120,7 +120,7 @@ class StudioLayoutSection extends StatelessWidget {
               OutlinedButton.icon(
                 key: const ValueKey('studio-apply-layout-all'),
                 onPressed: () => apply(block, layout: true),
-                icon: const Icon(AppIcons.selectMany),
+                icon: const AppIcon(AppIcons.selectMany),
                 label: const Text(StudioStrings.applyLayoutAll),
               ),
             ],

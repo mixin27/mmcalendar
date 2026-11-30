@@ -37,7 +37,7 @@ class CopyableInfoRow extends StatelessWidget {
         child: Row(
           children: [
             Expanded(child: child),
-            Icon(
+            AppIcon(
               AppIcons.copy,
               size: 16,
               color: Theme.of(context).colorScheme.onSurfaceVariant,

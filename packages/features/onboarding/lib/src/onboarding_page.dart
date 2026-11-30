@@ -355,7 +355,7 @@ class _Step extends StatelessWidget {
   final int index;
   final String title;
   final String? body;
-  final IconData? icon;
+  final AppIconData? icon;
   final Color? iconColor;
   final List<Widget> children;
 
@@ -376,7 +376,7 @@ class _Step extends StatelessWidget {
                 color: iconColor,
                 borderRadius: BorderRadius.circular(20),
               ),
-              child: Icon(icon, size: 36, color: Colors.white),
+              child: AppIcon(icon, size: 36, color: Colors.white),
             ),
           ),
           const SizedBox(height: 14),
@@ -796,7 +796,7 @@ class _DoneStep extends StatelessWidget {
               color: t.success,
               borderRadius: BorderRadius.circular(20),
             ),
-            child: const Icon(AppIcons.check, size: 40, color: Colors.white),
+            child: const AppIcon(AppIcons.check, size: 40, color: Colors.white),
           ),
         ),
         const SizedBox(height: 16),
@@ -948,61 +948,62 @@ class _HolidayArt extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = context.tokens;
-    Widget card(Color bg, Color fg, IconData icon, double width) => Container(
-      width: width,
-      height: 58,
-      padding: const EdgeInsets.symmetric(horizontal: 12),
-      decoration: BoxDecoration(
-        color: t.surface,
-        borderRadius: BorderRadius.circular(14),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withValues(alpha: .10),
-            blurRadius: 20,
-            offset: const Offset(0, 8),
+    Widget card(Color bg, Color fg, AppIconData icon, double width) =>
+        Container(
+          width: width,
+          height: 58,
+          padding: const EdgeInsets.symmetric(horizontal: 12),
+          decoration: BoxDecoration(
+            color: t.surface,
+            borderRadius: BorderRadius.circular(14),
+            boxShadow: [
+              BoxShadow(
+                color: Colors.black.withValues(alpha: .10),
+                blurRadius: 20,
+                offset: const Offset(0, 8),
+              ),
+            ],
           ),
-        ],
-      ),
-      child: Row(
-        children: [
-          Container(
-            width: 36,
-            height: 36,
-            decoration: BoxDecoration(
-              color: bg,
-              borderRadius: BorderRadius.circular(10),
-            ),
-            child: Icon(icon, color: fg, size: 20),
-          ),
-          const SizedBox(width: 10),
-          Expanded(
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Container(
-                  height: 8,
-                  width: width * .45,
-                  decoration: BoxDecoration(
-                    color: t.label.withValues(alpha: .7),
-                    borderRadius: BorderRadius.circular(4),
-                  ),
+          child: Row(
+            children: [
+              Container(
+                width: 36,
+                height: 36,
+                decoration: BoxDecoration(
+                  color: bg,
+                  borderRadius: BorderRadius.circular(10),
                 ),
-                const SizedBox(height: 6),
-                Container(
-                  height: 6,
-                  width: width * .3,
-                  decoration: BoxDecoration(
-                    color: t.fill,
-                    borderRadius: BorderRadius.circular(3),
-                  ),
+                child: AppIcon(icon, color: fg, size: 20),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Container(
+                      height: 8,
+                      width: width * .45,
+                      decoration: BoxDecoration(
+                        color: t.label.withValues(alpha: .7),
+                        borderRadius: BorderRadius.circular(4),
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    Container(
+                      height: 6,
+                      width: width * .3,
+                      decoration: BoxDecoration(
+                        color: t.fill,
+                        borderRadius: BorderRadius.circular(3),
+                      ),
+                    ),
+                  ],
                 ),
-              ],
-            ),
+              ),
+            ],
           ),
-        ],
-      ),
-    );
+        );
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
@@ -1063,7 +1064,7 @@ class _YoursArt extends StatelessWidget {
                     ),
                   ],
                 ),
-                child: Icon(icon, size: 34, color: t.accent),
+                child: AppIcon(icon, size: 34, color: t.accent),
               ),
             ],
           ],

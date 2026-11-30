@@ -472,7 +472,7 @@ class _Upcoming {
   final String title;
   final String subtitle;
   final Widget? leading;
-  final IconData? icon;
+  final AppIconData? icon;
   final Color? iconColor;
   final CalendarEventItem? event;
   final HolidayOccurrence? holiday;

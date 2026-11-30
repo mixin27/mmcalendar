@@ -3,7 +3,7 @@ import '../design/app_icons.dart';
 
 class ExpandableSection extends StatefulWidget {
   final String title;
-  final IconData icon;
+  final AppIconData icon;
   final Color iconColor;
   final Widget child;
   final bool initiallyExpanded;
@@ -57,7 +57,11 @@ class _ExpandableSectionState extends State<ExpandableSection> {
                       color: widget.iconColor.withValues(alpha: 0.1),
                       borderRadius: BorderRadius.circular(8),
                     ),
-                    child: Icon(widget.icon, color: widget.iconColor, size: 20),
+                    child: AppIcon(
+                      widget.icon,
+                      color: widget.iconColor,
+                      size: 20,
+                    ),
                   ),
                   const SizedBox(width: 12),
                   Expanded(
@@ -69,7 +73,7 @@ class _ExpandableSectionState extends State<ExpandableSection> {
                     ),
                   ),
                   // const Spacer(),
-                  Icon(_isExpanded ? AppIcons.collapse : AppIcons.expand),
+                  AppIcon(_isExpanded ? AppIcons.collapse : AppIcons.expand),
                 ],
               ),
             ),

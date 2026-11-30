@@ -241,7 +241,7 @@ class _MonthPreviewState extends State<MonthPreview>
                 color: context.colorScheme.errorContainer,
                 shape: BoxShape.circle,
               ),
-              child: Icon(
+              child: AppIcon(
                 AppIcons.error,
                 size: 48,
                 color: context.colorScheme.error,
@@ -270,7 +270,7 @@ class _MonthPreviewState extends State<MonthPreview>
                   LoadCalendarMonth(widget.date),
                 );
               },
-              icon: const Icon(AppIcons.refresh),
+              icon: const AppIcon(AppIcons.refresh),
               label: Text(
                 AppLocalizations.of(context)?.tryAgain ?? 'Try Again',
               ),

@@ -137,7 +137,7 @@ class _SettingsCustomColorsPageState extends State<SettingsCustomColorsPage> {
                 trailing: AnimatedRotation(
                   turns: _advanced ? .25 : 0,
                   duration: const Duration(milliseconds: 180),
-                  child: Icon(
+                  child: AppIcon(
                     AppIcons.chevronRight,
                     color: context.tokens.tertiaryLabel,
                   ),
@@ -386,7 +386,7 @@ class _AccentSwatch extends StatelessWidget {
           child: DecoratedBox(
             decoration: BoxDecoration(color: color, shape: BoxShape.circle),
             child: selected
-                ? const Icon(AppIcons.check, size: 18, color: Colors.white)
+                ? const AppIcon(AppIcons.check, size: 18, color: Colors.white)
                 : null,
           ),
         ),

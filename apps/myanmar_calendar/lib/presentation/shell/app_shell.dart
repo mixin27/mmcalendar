@@ -46,8 +46,8 @@ class AppShell extends StatelessWidget {
         label: l10n?.converter ?? 'Converter',
       ),
       AppNavDestination(
-        icon: AppIcons.event,
-        selectedIcon: AppIcons.event,
+        icon: AppIcons.eventList,
+        selectedIcon: AppIcons.eventList,
         label: l10n?.events ?? 'Events',
       ),
       AppNavDestination(

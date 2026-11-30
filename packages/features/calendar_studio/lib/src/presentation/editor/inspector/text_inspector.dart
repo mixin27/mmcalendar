@@ -102,14 +102,14 @@ class StudioTextInspector extends StatelessWidget {
             TextButton.icon(
               key: const ValueKey('studio-edit-on-page'),
               onPressed: () => host.editOnPage(block),
-              icon: const Icon(AppIcons.editNote),
+              icon: const AppIcon(AppIcons.editNote),
               label: const Text(StudioStrings.typeOnThePage),
             ),
             if (host.suggestText case final suggest?)
               TextButton.icon(
                 key: const ValueKey('calendar-studio-suggest-text'),
                 onPressed: () => suggest(block),
-                icon: const Icon(AppIcons.sparkles),
+                icon: const AppIcon(AppIcons.sparkles),
                 label: const Text(StudioStrings.suggestText),
               ),
           ],

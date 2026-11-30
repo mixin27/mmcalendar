@@ -110,7 +110,7 @@ class ComingUpPage extends StatelessWidget {
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      const Icon(
+                      const WatchIcon(
                         WatchIcons.globe,
                         size: 15,
                         color: WatchColors.accent,
@@ -162,7 +162,7 @@ class _UpcomingTile extends StatelessWidget {
       ),
       child: Row(
         children: [
-          Icon(icon, size: 16, color: color),
+          WatchIcon(icon, size: 16, color: color),
           const SizedBox(width: 10),
           Expanded(
             child: Column(

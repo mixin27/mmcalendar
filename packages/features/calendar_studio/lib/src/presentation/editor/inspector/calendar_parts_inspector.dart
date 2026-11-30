@@ -38,7 +38,7 @@ Widget? _applyAll(CalendarStudioBlock block, StudioInspectorHost host) {
     child: OutlinedButton.icon(
       key: const ValueKey('studio-apply-style-all'),
       onPressed: () => apply(block),
-      icon: const Icon(AppIcons.selectMany),
+      icon: const AppIcon(AppIcons.selectMany),
       label: const Text(StudioStrings.applyToAllMonths),
     ),
   );
