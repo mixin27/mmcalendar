@@ -166,10 +166,7 @@ class _HolidaysViewState extends State<_HolidaysView> {
           IconButton(
             key: const ValueKey('holidays-reminders'),
             tooltip: l10n.holidayRemindersTitle,
-            icon: Icon(
-              Icons.notifications_outlined,
-              color: context.tokens.accent,
-            ),
+            icon: Icon(AppIcons.bell, color: context.tokens.accent),
             onPressed: () => showHolidayReminderSheet(context),
           ),
       ],
@@ -279,7 +276,7 @@ class _HolidaysViewState extends State<_HolidaysView> {
         children: [
           AppRow(
             key: const ValueKey('holidays-search-all-years'),
-            icon: Icons.search,
+            icon: AppIcons.search,
             iconColor: const Color(0xFF8E8E93),
             title: l10n.holidaysSearchAllYears,
             subtitle: l10n.holidaysYearsRange(
@@ -434,7 +431,7 @@ class _LongWeekendRow extends StatelessWidget {
       children: [
         AppRow(
           key: const ValueKey('holidays-long-weekends'),
-          icon: Icons.beach_access_outlined,
+          icon: AppIcons.holidayBreak,
           iconColor: const Color(0xFF16A3B0),
           title: l10n.longWeekendsTitle,
           subtitle: '$leave → ${l10n.longWeekendsDays(next.length)}',
@@ -465,7 +462,7 @@ class _YearSwitcher extends StatelessWidget {
           onPressed: year > HolidayYears.firstYear
               ? () => onChanged(year - 1)
               : null,
-          icon: Icon(Icons.chevron_left, color: t.accent),
+          icon: Icon(AppIcons.chevronLeft, color: t.accent),
         ),
         GestureDetector(
           onTap: () => onChanged(DateTime.now().year),
@@ -483,7 +480,7 @@ class _YearSwitcher extends StatelessWidget {
           onPressed: year < HolidayYears.lastYear
               ? () => onChanged(year + 1)
               : null,
-          icon: Icon(Icons.chevron_right, color: t.accent),
+          icon: Icon(AppIcons.chevronRight, color: t.accent),
         ),
       ],
     );

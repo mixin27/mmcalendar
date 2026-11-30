@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 import 'package:shared_core/shared_core.dart';
 import 'package:shared_localizations/shared_localizations.dart';
 
@@ -42,7 +43,7 @@ const whatsNewReleases = <WhatsNewRelease>[
   WhatsNewRelease('2.7.0', [
     WhatsNewItem(
       id: 'longWeekends',
-      icon: Icons.beach_access_outlined,
+      icon: AppIcons.holidayBreak,
       color: Color(0xFFF08A1C),
       title: _wnLongWeekendsTitle,
       body: _wnLongWeekendsBody,
@@ -52,7 +53,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'meritDiary',
-      icon: Icons.volunteer_activism_outlined,
+      icon: AppIcons.donation,
       color: Color(0xFFC9A227),
       title: _wnMeritTitle,
       body: _wnMeritBody,
@@ -61,7 +62,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'shareEvents',
-      icon: Icons.qr_code_2_rounded,
+      icon: AppIcons.qrCode,
       color: Color(0xFF4C5BD4),
       title: _wnShareEventsTitle,
       body: _wnShareEventsBody,
@@ -70,7 +71,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'widgetTicks',
-      icon: Icons.task_alt_rounded,
+      icon: AppIcons.taskDone,
       color: Color(0xFF16A3B0),
       title: _wnWidgetTicksTitle,
       body: _wnWidgetTicksBody,
@@ -79,7 +80,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'watch',
-      icon: Icons.watch_outlined,
+      icon: AppIcons.watch,
       color: Color(0xFF2B5598),
       title: _wnWatchTitle,
       body: _wnWatchBody,
@@ -88,7 +89,7 @@ const whatsNewReleases = <WhatsNewRelease>[
   WhatsNewRelease('2.6.0', [
     WhatsNewItem(
       id: 'dailySummary',
-      icon: Icons.wb_twilight_rounded,
+      icon: AppIcons.sunrise,
       color: Color(0xFFF08A1C),
       title: _wnDailyTitle,
       body: _wnDailyBody,
@@ -97,7 +98,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'myanmarRepeats',
-      icon: Icons.event_repeat_outlined,
+      icon: AppIcons.eventRepeat,
       color: Color(0xFF2F9E5B),
       title: _wnMyanmarRepeatTitle,
       body: _wnMyanmarRepeatBody,
@@ -106,7 +107,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'shareDay',
-      icon: Icons.ios_share_rounded,
+      icon: AppIcons.share,
       color: Color(0xFF4C5BD4),
       title: _wnShareDayTitle,
       body: _wnShareDayBody,
@@ -115,14 +116,14 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'typedDates',
-      icon: Icons.keyboard_outlined,
+      icon: AppIcons.keyboard,
       color: Color(0xFF8E6CEF),
       title: _wnTypedDatesTitle,
       body: _wnTypedDatesBody,
     ),
     WhatsNewItem(
       id: 'widgets260',
-      icon: Icons.widgets_outlined,
+      icon: AppIcons.widgets,
       color: Color(0xFF16A3B0),
       title: _wnWidgetsTitle,
       body: _wnWidgetsBody,
@@ -131,7 +132,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'icsImport',
-      icon: Icons.event_note_outlined,
+      icon: AppIcons.eventNote,
       color: Color(0xFFE0457B),
       title: _wnIcsImportTitle,
       body: _wnIcsImportBody,
@@ -141,7 +142,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'easyReading',
-      icon: Icons.format_size_rounded,
+      icon: AppIcons.textSize,
       color: Color(0xFF2B5598),
       title: _wnEasyReadingTitle,
       body: _wnEasyReadingBody,
@@ -152,7 +153,7 @@ const whatsNewReleases = <WhatsNewRelease>[
   WhatsNewRelease('2.5.0', [
     WhatsNewItem(
       id: 'dayNotes',
-      icon: Icons.sticky_note_2_outlined,
+      icon: AppIcons.note,
       color: Color(0xFFE0A21B),
       title: _wnNotesTitle,
       body: _wnNotesBody,
@@ -161,7 +162,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'search',
-      icon: Icons.search_rounded,
+      icon: AppIcons.search,
       color: Color(0xFF4C5BD4),
       title: _wnSearchTitle,
       body: _wnSearchBody,
@@ -170,7 +171,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'sabbathReminders',
-      icon: Icons.self_improvement_rounded,
+      icon: AppIcons.meditation,
       color: Color(0xFF8E6CEF),
       title: _wnSabbathTitle,
       body: _wnSabbathBody,
@@ -179,7 +180,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'goodDays',
-      icon: Icons.auto_awesome_rounded,
+      icon: AppIcons.sparkles,
       color: Color(0xFF2F9E5B),
       title: _wnGoodDaysTitle,
       body: _wnGoodDaysBody,
@@ -188,7 +189,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'birthTool',
-      icon: Icons.cake_outlined,
+      icon: AppIcons.cake,
       color: Color(0xFFE0457B),
       title: _wnBirthTitle,
       body: _wnBirthBody,
@@ -197,7 +198,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'backup',
-      icon: Icons.cloud_upload_outlined,
+      icon: AppIcons.cloudUpload,
       color: Color(0xFF16A3B0),
       title: _wnBackupTitle,
       body: _wnBackupBody,
@@ -209,7 +210,7 @@ const whatsNewReleases = <WhatsNewRelease>[
   WhatsNewRelease('2.4.0', [
     WhatsNewItem(
       id: 'holidayGuide',
-      icon: Icons.menu_book_outlined,
+      icon: AppIcons.book,
       color: Color(0xFFE5383B),
       title: _guideTitle,
       body: _guideBody,
@@ -218,7 +219,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'englishWesternDates',
-      icon: Icons.translate,
+      icon: AppIcons.translate,
       color: Color(0xFF2B5598),
       title: _englishDatesTitle,
       body: _englishDatesBody,
@@ -230,7 +231,7 @@ const whatsNewReleases = <WhatsNewRelease>[
   WhatsNewRelease('2.3.0', [
     WhatsNewItem(
       id: 'studio',
-      icon: Icons.edit_calendar_outlined,
+      icon: AppIcons.studio,
       color: Color(0xFFF08A1C),
       title: _studioTitle,
       body: _studioBody,
@@ -239,7 +240,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'gridThemes',
-      icon: Icons.palette_outlined,
+      icon: AppIcons.palette,
       color: Color(0xFF8E6CEF),
       title: _themesTitle,
       body: _themesBody,
@@ -248,7 +249,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'timetables',
-      icon: Icons.event_repeat_outlined,
+      icon: AppIcons.eventRepeat,
       color: Color(0xFF2F9E5B),
       title: _timetablesTitle,
       body: _timetablesBody,
@@ -257,7 +258,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'holidays',
-      icon: Icons.star_rounded,
+      icon: AppIcons.starFilled,
       color: Color(0xFFE5383B),
       title: _holidaysTitle,
       body: _holidaysBody,
@@ -266,7 +267,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'widgets',
-      icon: Icons.widgets_outlined,
+      icon: AppIcons.widgets,
       color: Color(0xFF16A3B0),
       title: _widgetsTitle,
       body: _widgetsBody,
@@ -275,7 +276,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'customColors',
-      icon: Icons.tune,
+      icon: AppIcons.tune,
       color: Color(0xFF4C5BD4),
       title: _colorsTitle,
       body: _colorsBody,
@@ -285,7 +286,7 @@ const whatsNewReleases = <WhatsNewRelease>[
     ),
     WhatsNewItem(
       id: 'newAppIcons',
-      icon: Icons.apps_rounded,
+      icon: AppIcons.apps,
       color: Color(0xFF2B5598),
       title: _newIconsTitle,
       body: _newIconsBody,
@@ -296,7 +297,7 @@ const whatsNewReleases = <WhatsNewRelease>[
   WhatsNewRelease('2.2.1', [
     WhatsNewItem(
       id: 'appIcons',
-      icon: Icons.apps_rounded,
+      icon: AppIcons.apps,
       color: Color(0xFFE0457B),
       title: _iconsTitle,
       body: _iconsBody,

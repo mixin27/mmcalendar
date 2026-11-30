@@ -280,7 +280,7 @@ class _RepeatSheetState extends State<RepeatSheet> {
               children: [
                 AppRow(
                   key: const ValueKey('repeat-choose-dates'),
-                  icon: Icons.date_range_outlined,
+                  icon: AppIcons.dateRange,
                   iconColor: t.accent,
                   title: l10n?.repeatChooseDates ?? 'Choose dates',
                   value: _dates.isEmpty
@@ -330,7 +330,7 @@ class _RepeatSheetState extends State<RepeatSheet> {
                   if (_ends == _Ends.onDate)
                     AppRow(
                       key: const ValueKey('repeat-end-date'),
-                      icon: Icons.event_busy_outlined,
+                      icon: AppIcons.eventOff,
                       iconColor: t.holiday,
                       title: l10n?.repeatEnds ?? 'Ends',
                       value:
@@ -367,7 +367,7 @@ class _RepeatSheetState extends State<RepeatSheet> {
               children: [
                 AppRow.toggle(
                   key: const ValueKey('repeat-time-per-day'),
-                  icon: Icons.schedule,
+                  icon: AppIcons.clock,
                   iconColor: t.accent,
                   title: l10n?.repeatTimePerDay ?? 'A time for each day',
                   value: _perDay,
@@ -457,12 +457,12 @@ class _Stepper extends StatelessWidget {
     children: [
       IconButton(
         key: ValueKey('$keyPrefix-minus'),
-        icon: const Icon(Icons.remove_circle_outline),
+        icon: const Icon(AppIcons.removeCircle),
         onPressed: onMinus,
       ),
       IconButton(
         key: ValueKey('$keyPrefix-plus'),
-        icon: const Icon(Icons.add_circle_outline),
+        icon: const Icon(AppIcons.addCircle),
         onPressed: onPlus,
       ),
     ],

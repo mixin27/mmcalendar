@@ -100,7 +100,7 @@ class HolidayDetailPage extends StatelessWidget {
           IconButton(
             key: const ValueKey('holiday-share'),
             tooltip: MaterialLocalizations.of(context).shareButtonLabel,
-            icon: Icon(Icons.ios_share, color: t.accent),
+            icon: Icon(AppIcons.share, color: t.accent),
             onPressed: () => share(
               title: title,
               content:
@@ -174,11 +174,10 @@ class HolidayDetailPage extends StatelessWidget {
                 AppRow(
                   key: ValueKey('holiday-guide-${part.name}'),
                   icon: switch (part) {
-                    HolidayGuidePart.happens => Icons.celebration_outlined,
-                    HolidayGuidePart.practical => Icons.info_outline,
-                    HolidayGuidePart.etiquette =>
-                      Icons.volunteer_activism_outlined,
-                    HolidayGuidePart.where => Icons.place_outlined,
+                    HolidayGuidePart.happens => AppIcons.celebration,
+                    HolidayGuidePart.practical => AppIcons.info,
+                    HolidayGuidePart.etiquette => AppIcons.donation,
+                    HolidayGuidePart.where => AppIcons.place,
                   },
                   title: part.label(l10n),
                   subtitle: text,

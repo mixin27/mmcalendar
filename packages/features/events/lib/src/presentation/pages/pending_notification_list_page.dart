@@ -1,4 +1,5 @@
 import 'package:integrations_database/integrations_database.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:get_it/get_it.dart';
@@ -45,7 +46,7 @@ class _PendingNotificationListPageState
               // Check for duplicates
               await checker.checkRecurringEvents();
             },
-            icon: const Icon(Icons.info_outline),
+            icon: const Icon(AppIcons.info),
           ),
           IconButton(
             onPressed: () async {
@@ -54,7 +55,7 @@ class _PendingNotificationListPageState
               // If duplicates found, clean them up
               await checker.cleanupDuplicateRecurringEvents();
             },
-            icon: const Icon(Icons.delete_outline),
+            icon: const Icon(AppIcons.delete),
           ),
         ],
       ),

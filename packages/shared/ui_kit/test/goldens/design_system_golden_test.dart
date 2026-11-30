@@ -36,14 +36,14 @@ Widget _screen(AppStyle style, Brightness brightness) {
                 children: [
                   AppRow.toggle(
                     title: 'Moon phases',
-                    icon: Icons.nightlight_round,
+                    icon: AppIcons.moon,
                     iconColor: t.moon,
                     value: true,
                     onChanged: (_) {},
                   ),
                   AppRow(
                     title: 'Language',
-                    icon: Icons.language,
+                    icon: AppIcons.globe,
                     value: 'Myanmar',
                     chevron: true,
                     onTap: () {},
@@ -81,18 +81,18 @@ Widget _screen(AppStyle style, Brightness brightness) {
               AppNavBar(
                 destinations: const [
                   AppNavDestination(
-                    icon: Icons.calendar_today_outlined,
-                    selectedIcon: Icons.calendar_today,
+                    icon: AppIcons.calendar,
+                    selectedIcon: AppIcons.calendar,
                     label: 'Today',
                   ),
                   AppNavDestination(
-                    icon: Icons.grid_view_outlined,
-                    selectedIcon: Icons.grid_view_rounded,
+                    icon: AppIcons.grid,
+                    selectedIcon: AppIcons.grid,
                     label: 'Views',
                   ),
                   AppNavDestination(
-                    icon: Icons.settings_outlined,
-                    selectedIcon: Icons.settings,
+                    icon: AppIcons.settings,
+                    selectedIcon: AppIcons.settings,
                     label: 'Settings',
                   ),
                 ],

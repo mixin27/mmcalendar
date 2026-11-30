@@ -1,5 +1,6 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:material_ui/material_ui.dart';
+import '../design/app_icons.dart';
 
 import '../design/app_style.dart';
 import '../design/app_tokens.dart';
@@ -118,7 +119,7 @@ class AppTheme {
       // iOS chevron for Back on every platform (AppBar pages).
       actionIconTheme: ActionIconThemeData(
         backButtonIconBuilder: (_) =>
-            const Icon(Icons.arrow_back_ios_new_rounded, size: 21),
+            const Icon(AppIcons.backChevron, size: 21),
       ),
       appBarTheme: AppBarTheme(
         centerTitle: true,

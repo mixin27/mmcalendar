@@ -119,7 +119,7 @@ class CalendarHeader extends StatelessWidget {
           if (onSearchTap != null)
             IconButton(
               key: const ValueKey('calendar-search'),
-              icon: const Icon(Icons.search_rounded),
+              icon: const Icon(AppIcons.search),
               onPressed: onSearchTap,
               color: colors.primary,
               visualDensity: VisualDensity.compact,
@@ -127,7 +127,7 @@ class CalendarHeader extends StatelessWidget {
             ),
           if (onStudioTap != null)
             IconButton(
-              icon: const Icon(Icons.edit_calendar_outlined),
+              icon: const Icon(AppIcons.studio),
               onPressed: onStudioTap,
               color: colors.primary,
               visualDensity: VisualDensity.compact,
@@ -261,7 +261,7 @@ class _Title extends StatelessWidget {
             ),
           ),
         ),
-        Icon(Icons.keyboard_arrow_down_rounded, size: 22, color: arrowColor),
+        Icon(AppIcons.expand, size: 22, color: arrowColor),
       ],
     ),
   );
@@ -305,8 +305,8 @@ class _MonthStepper extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          button(Icons.chevron_left_rounded, onPrevious, previousLabel),
-          button(Icons.chevron_right_rounded, onNext, nextLabel),
+          button(AppIcons.chevronLeft, onPrevious, previousLabel),
+          button(AppIcons.chevronRight, onNext, nextLabel),
         ],
       ),
     );

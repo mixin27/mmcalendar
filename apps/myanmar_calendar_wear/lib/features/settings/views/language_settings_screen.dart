@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import '../../../app/watch_icons.dart';
 import 'package:myanmar_calendar_dart/myanmar_calendar_dart.dart';
 import 'package:myanmar_calendar_wear/app/watch_colors.dart';
 import 'package:myanmar_calendar_wear/settings/watch_settings.dart';
@@ -99,7 +100,7 @@ class _LanguageTile extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.only(right: 8),
                 child: Icon(
-                  Icons.check_circle,
+                  WatchIcons.checkCircleFilled,
                   size: 16,
                   color: WatchColors.accent,
                 ),

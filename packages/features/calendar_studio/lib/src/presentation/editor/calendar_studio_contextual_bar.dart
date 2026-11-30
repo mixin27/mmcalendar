@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 
 import '../../models/calendar_studio_document.dart';
 import '../../models/calendar_studio_project_theme.dart';
@@ -96,7 +97,7 @@ class CalendarStudioContextualBar extends StatelessWidget {
       if (!editingText) ...[
         _button(
           'delete',
-          Icons.delete_outline,
+          AppIcons.delete,
           StudioStrings.delete,
           actions.delete,
           color: CalendarStudioTokens.of(context).error,
@@ -104,7 +105,7 @@ class CalendarStudioContextualBar extends StatelessWidget {
       ],
       _button(
         'inspector',
-        Icons.tune,
+        AppIcons.tune,
         StudioStrings.editItem,
         () => actions.openInspector(),
       ),
@@ -123,13 +124,13 @@ class CalendarStudioContextualBar extends StatelessWidget {
           if (!editingText)
             _button(
               'edit-text',
-              Icons.edit_note,
+              AppIcons.editNote,
               StudioStrings.editText,
               actions.editText,
             ),
           _button(
             'smaller',
-            Icons.text_decrease,
+            AppIcons.textSmaller,
             StudioStrings.smallerText,
             size <= 6 ? null : () => set('fontSize', _step(size, -1)),
           ),
@@ -146,7 +147,7 @@ class CalendarStudioContextualBar extends StatelessWidget {
           ),
           _button(
             'larger',
-            Icons.text_increase,
+            AppIcons.textLarger,
             StudioStrings.largerText,
             size >= 400 ? null : () => set('fontSize', _step(size, 1)),
           ),
@@ -161,9 +162,9 @@ class CalendarStudioContextualBar extends StatelessWidget {
           _button(
             'align',
             switch (align) {
-              'center' => Icons.format_align_center,
-              'right' => Icons.format_align_right,
-              _ => Icons.format_align_left,
+              'center' => AppIcons.textCenter,
+              'right' => AppIcons.textRight,
+              _ => AppIcons.textLeft,
             },
             StudioStrings.textAlignment,
             () => set('align', switch (align) {
@@ -179,9 +180,9 @@ class CalendarStudioContextualBar extends StatelessWidget {
           _button(
             'fit',
             switch (fit) {
-              'fit' => Icons.fit_screen_outlined,
-              'fill' => Icons.aspect_ratio,
-              _ => Icons.crop,
+              'fit' => AppIcons.fit,
+              'fill' => AppIcons.aspectRatio,
+              _ => AppIcons.crop,
             },
             StudioStrings.fitLabel(fit),
             () => set('imageFit', switch (fit) {
@@ -204,7 +205,7 @@ class CalendarStudioContextualBar extends StatelessWidget {
           ),
           _button(
             'outline',
-            outline ? Icons.check_box_outline_blank : Icons.square,
+            outline ? AppIcons.squareOutline : AppIcons.squareFilled,
             StudioStrings.outline,
             () => actions.update(
               block.copyWith(
@@ -243,20 +244,20 @@ class CalendarStudioContextualBar extends StatelessWidget {
         return [
           _button(
             'days',
-            Icons.event_note_outlined,
+            AppIcons.eventNote,
             StudioStrings.daysShown,
             () => actions.openInspector(tab: 0),
           ),
           _button(
             'grid-style',
-            Icons.palette_outlined,
+            AppIcons.palette,
             StudioStrings.gridStyle,
             () => actions.openInspector(tab: 1),
           ),
           if (actions.applyToAllPages case final apply?)
             _button(
               'apply-all',
-              Icons.library_add_check_outlined,
+              AppIcons.selectMany,
               StudioStrings.applyToAllMonths,
               apply,
             ),
@@ -267,7 +268,7 @@ class CalendarStudioContextualBar extends StatelessWidget {
           if (actions.applyToAllPages case final apply?)
             _button(
               'apply-all',
-              Icons.library_add_check_outlined,
+              AppIcons.selectMany,
               StudioStrings.applyToAllMonths,
               apply,
             ),
@@ -286,7 +287,7 @@ class CalendarStudioContextualBar extends StatelessWidget {
     PopupMenuButton<CalendarStudioAlign>(
       key: const ValueKey('calendar-studio-bar-align'),
       tooltip: StudioStrings.align,
-      icon: const Icon(Icons.align_horizontal_left),
+      icon: const Icon(AppIcons.alignLeft),
       onSelected: actions.align,
       itemBuilder: (context) => [
         for (final (edge, icon, label) in _alignments)
@@ -303,13 +304,13 @@ class CalendarStudioContextualBar extends StatelessWidget {
     if (selection.length >= 3) ...[
       _button(
         'distribute-x',
-        Icons.horizontal_distribute,
+        AppIcons.distributeH,
         StudioStrings.distributeHorizontally,
         () => actions.distribute(CalendarStudioDistribute.horizontal),
       ),
       _button(
         'distribute-y',
-        Icons.vertical_distribute,
+        AppIcons.distributeV,
         StudioStrings.distributeVertically,
         () => actions.distribute(CalendarStudioDistribute.vertical),
       ),
@@ -317,13 +318,13 @@ class CalendarStudioContextualBar extends StatelessWidget {
     const _Divider(),
     _button(
       'duplicate',
-      Icons.copy_outlined,
+      AppIcons.copy,
       StudioStrings.duplicate,
       actions.duplicate,
     ),
     _button(
       'delete',
-      Icons.delete_outline,
+      AppIcons.delete,
       StudioStrings.delete,
       actions.delete,
       color: CalendarStudioTokens.of(context).error,
@@ -331,30 +332,22 @@ class CalendarStudioContextualBar extends StatelessWidget {
   ];
 
   static const _alignments = [
-    (
-      CalendarStudioAlign.left,
-      Icons.align_horizontal_left,
-      StudioStrings.alignLeft,
-    ),
+    (CalendarStudioAlign.left, AppIcons.alignLeft, StudioStrings.alignLeft),
     (
       CalendarStudioAlign.centerX,
-      Icons.align_horizontal_center,
+      AppIcons.alignCenterH,
       StudioStrings.alignCenter,
     ),
-    (
-      CalendarStudioAlign.right,
-      Icons.align_horizontal_right,
-      StudioStrings.alignRight,
-    ),
-    (CalendarStudioAlign.top, Icons.align_vertical_top, StudioStrings.alignTop),
+    (CalendarStudioAlign.right, AppIcons.alignRight, StudioStrings.alignRight),
+    (CalendarStudioAlign.top, AppIcons.alignTop, StudioStrings.alignTop),
     (
       CalendarStudioAlign.centerY,
-      Icons.align_vertical_center,
+      AppIcons.alignCenterV,
       StudioStrings.alignMiddle,
     ),
     (
       CalendarStudioAlign.bottom,
-      Icons.align_vertical_bottom,
+      AppIcons.alignBottom,
       StudioStrings.alignBottom,
     ),
   ];
@@ -362,7 +355,7 @@ class CalendarStudioContextualBar extends StatelessWidget {
   Widget _moreMenu(CalendarStudioBlock block) => PopupMenuButton<String>(
     key: const ValueKey('calendar-studio-bar-more'),
     tooltip: StudioStrings.moreActions,
-    icon: const Icon(Icons.more_horiz),
+    icon: const Icon(AppIcons.more),
     onSelected: (value) => switch (value) {
       'lock' => actions.update(block.copyWith(locked: !block.locked)),
       'hide' => actions.update(block.copyWith(visible: !block.visible)),
@@ -372,21 +365,19 @@ class CalendarStudioContextualBar extends StatelessWidget {
       _ => null,
     },
     itemBuilder: (context) => [
-      _menuItem('duplicate', Icons.copy_outlined, StudioStrings.duplicate),
+      _menuItem('duplicate', AppIcons.copy, StudioStrings.duplicate),
       _menuItem(
         'lock',
-        block.locked ? Icons.lock_open_outlined : Icons.lock_outline,
+        block.locked ? AppIcons.unlock : AppIcons.lock,
         block.locked ? StudioStrings.unlock : StudioStrings.lock,
       ),
       _menuItem(
         'hide',
-        block.visible
-            ? Icons.visibility_off_outlined
-            : Icons.visibility_outlined,
+        block.visible ? AppIcons.hide : AppIcons.show,
         block.visible ? StudioStrings.hide : StudioStrings.show,
       ),
-      _menuItem('forward', Icons.flip_to_front, StudioStrings.bringForward),
-      _menuItem('backward', Icons.flip_to_back, StudioStrings.sendBackward),
+      _menuItem('forward', AppIcons.bringFront, StudioStrings.bringForward),
+      _menuItem('backward', AppIcons.sendBack, StudioStrings.sendBackward),
     ],
   );
 

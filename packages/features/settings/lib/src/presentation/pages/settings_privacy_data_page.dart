@@ -46,7 +46,7 @@ class _SettingsPrivacyDataPageState extends State<SettingsPrivacyDataPage> {
               subtitle:
                   l10n?.helpImproveBySharingAnalytics ??
                   'Help improve the app by sharing usage analytics',
-              icon: Icons.insights_outlined,
+              icon: AppIcons.insights,
               iconColor: SettingsIconColors.blue,
               value: settings.enableAnalytics,
               onChanged: (value) => context.read<SettingsBloc>().add(
@@ -58,7 +58,7 @@ class _SettingsPrivacyDataPageState extends State<SettingsPrivacyDataPage> {
               subtitle:
                   l10n?.sendCrashReportsToHelpFixIssues ??
                   'Send crash reports to help fix issues',
-              icon: Icons.bug_report_outlined,
+              icon: AppIcons.bug,
               iconColor: SettingsIconColors.red,
               value: settings.enableCrashlytics,
               onChanged: (value) => context.read<SettingsBloc>().add(
@@ -73,7 +73,7 @@ class _SettingsPrivacyDataPageState extends State<SettingsPrivacyDataPage> {
               key: const ValueKey('settings-backup'),
               title: l10n?.backupTitle ?? 'Backup and restore',
               subtitle: l10n?.backupSubtitle,
-              icon: Icons.cloud_upload_outlined,
+              icon: AppIcons.cloudUpload,
               iconColor: SettingsIconColors.green,
               chevron: true,
               onTap: () => GoRouter.of(context).push(

@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 
 import '../../../models/calendar_studio_document.dart';
 import '../../../models/calendar_studio_types.dart';
@@ -67,14 +68,14 @@ class CalendarStudioInspector extends StatelessWidget {
       };
 
   static IconData iconFor(CalendarStudioBlockType type) => switch (type) {
-    CalendarStudioBlockType.calendarGrid => Icons.calendar_month_outlined,
-    CalendarStudioBlockType.text => Icons.text_fields,
-    CalendarStudioBlockType.image => Icons.image_outlined,
-    CalendarStudioBlockType.logo => Icons.verified_outlined,
-    CalendarStudioBlockType.eventList => Icons.event_note_outlined,
-    CalendarStudioBlockType.holidayLegend => Icons.label_outline,
-    CalendarStudioBlockType.shape => Icons.category_outlined,
-    CalendarStudioBlockType.decoration => Icons.spa_outlined,
+    CalendarStudioBlockType.calendarGrid => AppIcons.calendarMonth,
+    CalendarStudioBlockType.text => AppIcons.text,
+    CalendarStudioBlockType.image => AppIcons.image,
+    CalendarStudioBlockType.logo => AppIcons.verified,
+    CalendarStudioBlockType.eventList => AppIcons.eventNote,
+    CalendarStudioBlockType.holidayLegend => AppIcons.label,
+    CalendarStudioBlockType.shape => AppIcons.category,
+    CalendarStudioBlockType.decoration => AppIcons.merit,
   };
 
   @override
@@ -123,7 +124,7 @@ class CalendarStudioInspector extends StatelessWidget {
               ),
               IconButton(
                 onPressed: onClose,
-                icon: const Icon(Icons.keyboard_arrow_down),
+                icon: const Icon(AppIcons.expand),
                 tooltip: StudioStrings.closeInspector,
               ),
             ],
@@ -140,15 +141,13 @@ class CalendarStudioInspector extends StatelessWidget {
               ),
               IconButton(
                 onPressed: controller.duplicateSelected,
-                icon: const Icon(Icons.copy_outlined),
+                icon: const Icon(AppIcons.copy),
                 tooltip: StudioStrings.duplicate,
               ),
               IconButton(
                 onPressed: () =>
                     host.update(block.copyWith(locked: !block.locked)),
-                icon: Icon(
-                  block.locked ? Icons.lock_outline : Icons.lock_open_outlined,
-                ),
+                icon: Icon(block.locked ? AppIcons.lock : AppIcons.unlock),
                 tooltip: block.locked
                     ? StudioStrings.unlock
                     : StudioStrings.lock,
@@ -156,11 +155,7 @@ class CalendarStudioInspector extends StatelessWidget {
               IconButton(
                 onPressed: () =>
                     host.update(block.copyWith(visible: !block.visible)),
-                icon: Icon(
-                  block.visible
-                      ? Icons.visibility_outlined
-                      : Icons.visibility_off_outlined,
-                ),
+                icon: Icon(block.visible ? AppIcons.show : AppIcons.hide),
                 tooltip: block.visible
                     ? StudioStrings.hide
                     : StudioStrings.show,
@@ -168,7 +163,7 @@ class CalendarStudioInspector extends StatelessWidget {
               IconButton(
                 onPressed: onDelete,
                 color: tokens.error,
-                icon: const Icon(Icons.delete_outline),
+                icon: const Icon(AppIcons.delete),
                 tooltip: StudioStrings.delete,
               ),
             ],

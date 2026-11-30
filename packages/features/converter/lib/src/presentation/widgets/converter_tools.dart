@@ -133,7 +133,7 @@ class _ResultActions extends StatelessWidget {
         Expanded(
           child: AppButton(
             label: l10n?.copy ?? 'Copy',
-            icon: Icons.copy_rounded,
+            icon: AppIcons.copy,
             kind: AppButtonKind.tinted,
             compact: true,
             onPressed: () {
@@ -149,7 +149,7 @@ class _ResultActions extends StatelessWidget {
         Expanded(
           child: AppButton(
             label: l10n?.share ?? 'Share',
-            icon: context.isClearStyle ? Icons.ios_share : Icons.share_outlined,
+            icon: context.isClearStyle ? AppIcons.share : AppIcons.share,
             kind: AppButtonKind.tinted,
             compact: true,
             onPressed: () => share(title: title, subject: title, content: text),

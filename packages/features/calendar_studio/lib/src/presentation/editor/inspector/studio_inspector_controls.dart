@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:shared_ui_kit/shared_ui_kit.dart' show showAppColorPicker;
+import 'package:shared_ui_kit/shared_ui_kit.dart'
+    show AppIcons, showAppColorPicker;
 
 import '../../../models/calendar_studio_project_theme.dart';
 import '../../../theme/calendar_studio_font_catalog.dart';
@@ -210,7 +211,7 @@ class _StudioStepperState extends State<StudioStepper> {
             onPressed: value <= widget.min
                 ? null
                 : () => _set(value - widget.step),
-            icon: const Icon(Icons.remove, size: 18),
+            icon: const Icon(AppIcons.remove, size: 18),
           ),
           SizedBox(
             width: 72,
@@ -241,7 +242,7 @@ class _StudioStepperState extends State<StudioStepper> {
             onPressed: value >= widget.max
                 ? null
                 : () => _set(value + widget.step),
-            icon: const Icon(Icons.add, size: 18),
+            icon: const Icon(AppIcons.add, size: 18),
           ),
         ],
       ),
@@ -396,7 +397,7 @@ class StudioColorField extends StatelessWidget {
                   );
                   if (picked != null) _pick(picked.toARGB32());
                 },
-                icon: const Icon(Icons.colorize_outlined, size: 20),
+                icon: const Icon(AppIcons.eyedropper, size: 20),
               ),
             ],
           ),
@@ -479,7 +480,7 @@ class StudioFontField extends StatelessWidget {
         decoration: InputDecoration(
           labelText: label,
           border: const OutlineInputBorder(),
-          suffixIcon: const Icon(Icons.expand_more),
+          suffixIcon: const Icon(AppIcons.expand),
           isDense: true,
         ),
         child: Text(

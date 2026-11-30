@@ -146,14 +146,14 @@ class EventShareView extends StatelessWidget {
             children: [
               AppRow(
                 key: const ValueKey('event-share-link'),
-                icon: Icons.ios_share_rounded,
+                icon: AppIcons.share,
                 iconColor: const Color(0xFF2F7CF6),
                 title: l10n.eventShareLink,
                 onTap: () => _shareLink(context),
               ),
               AppRow(
                 key: const ValueKey('event-share-copy'),
-                icon: Icons.link_rounded,
+                icon: AppIcons.link,
                 iconColor: const Color(0xFF8E8E93),
                 title: l10n.eventShareCopyLink,
                 onTap: () => _copyLink(context),
@@ -161,7 +161,7 @@ class EventShareView extends StatelessWidget {
               if (event.id != null)
                 AppRow(
                   key: const ValueKey('event-share-file'),
-                  icon: Icons.event_available_outlined,
+                  icon: AppIcons.eventDone,
                   iconColor: const Color(0xFFF08A1C),
                   title: l10n.eventShareFile,
                   onTap: () => _shareFile(context),

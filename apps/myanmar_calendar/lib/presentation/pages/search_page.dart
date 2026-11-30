@@ -156,7 +156,7 @@ class _SearchPageState extends State<SearchPage> {
             children: [
               AppRow(
                 key: const ValueKey('search-date'),
-                icon: Icons.today_rounded,
+                icon: AppIcons.today,
                 iconColor: t.accent,
                 title: _westernDay(format, date.date),
                 subtitle: _myanmarDay(format, date.date),
@@ -172,7 +172,7 @@ class _SearchPageState extends State<SearchPage> {
               for (final o in holidays)
                 AppRow(
                   key: ValueKey('search-holiday-${o.entry.id}'),
-                  icon: Icons.star_rounded,
+                  icon: AppIcons.starFilled,
                   iconColor: t.holiday,
                   title: o.entry.title(l10n),
                   subtitle: o.start.year == _today.year
@@ -193,7 +193,7 @@ class _SearchPageState extends State<SearchPage> {
               for (final e in events)
                 AppRow(
                   key: ValueKey('search-event-${e.id}'),
-                  icon: Icons.event_outlined,
+                  icon: AppIcons.event,
                   iconColor: Color(e.colorCode ?? e.category.colorCode),
                   title: e.title,
                   subtitle: _westernDay(format, e.eventDate),
@@ -215,7 +215,7 @@ class _SearchPageState extends State<SearchPage> {
                   key: ValueKey(
                     'search-note-${DayNotesRepository.keyOf(n.date)}',
                   ),
-                  icon: Icons.sticky_note_2_outlined,
+                  icon: AppIcons.note,
                   iconColor: dayNoteColor,
                   title: _westernDay(format, n.date),
                   subtitle: n.preview,

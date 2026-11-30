@@ -1,5 +1,6 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:material_ui/material_ui.dart';
+import '../app_icons.dart';
 
 import '../app_tokens.dart';
 
@@ -253,10 +254,10 @@ class AppRow extends StatelessWidget {
                 if (selected)
                   Padding(
                     padding: const EdgeInsets.only(left: 8),
-                    child: Icon(Icons.check_rounded, color: t.accent),
+                    child: Icon(AppIcons.check, color: t.accent),
                   ),
                 if (chevron && clear)
-                  Icon(Icons.chevron_right_rounded, color: t.tertiaryLabel),
+                  Icon(AppIcons.chevronRight, color: t.tertiaryLabel),
               ],
             ),
           ),

@@ -19,10 +19,10 @@ extension MeritKindText on MeritKind {
   };
 
   IconData get icon => switch (this) {
-    MeritKind.donation => Icons.volunteer_activism_outlined,
-    MeritKind.precepts => Icons.spa_outlined,
-    MeritKind.meditation => Icons.self_improvement_rounded,
-    MeritKind.other => Icons.favorite_border_rounded,
+    MeritKind.donation => AppIcons.donation,
+    MeritKind.precepts => AppIcons.merit,
+    MeritKind.meditation => AppIcons.meditation,
+    MeritKind.other => AppIcons.heart,
   };
 }
 
@@ -66,7 +66,7 @@ class MeritGroup extends StatelessWidget {
                 trailing: IconButton(
                   tooltip: l10n.delete,
                   icon: Icon(
-                    Icons.close_rounded,
+                    AppIcons.close,
                     color: context.tokens.tertiaryLabel,
                     size: 20,
                   ),
@@ -75,7 +75,7 @@ class MeritGroup extends StatelessWidget {
               ),
             AppRow(
               key: const ValueKey('merit-add'),
-              icon: entries.isEmpty ? Icons.spa_outlined : null,
+              icon: entries.isEmpty ? AppIcons.merit : null,
               iconColor: meritColor,
               title: l10n.meritAdd,
               tone: AppRowTone.accent,
@@ -246,7 +246,7 @@ class MeritDiaryPage extends StatelessWidget {
               children: [
                 AppRow(
                   key: const ValueKey('merit-streak'),
-                  icon: Icons.local_fire_department_outlined,
+                  icon: AppIcons.flame,
                   iconColor: meritColor,
                   title: l10n.meritStreak(streak),
                 ),

@@ -1,16 +1,19 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 
-/// The icon for a category's stored icon name.
+/// The icon for a category's stored icon name. The names are saved in the
+/// database and backups, so they stay Material's even though the icons
+/// aren't.
 IconData categoryIcon(String iconName) => switch (iconName) {
-  'person' => Icons.person,
-  'work' => Icons.work,
-  'auto_awesome' => Icons.auto_awesome,
-  'family_restroom' => Icons.family_restroom,
-  'favorite' => Icons.favorite,
-  'school' => Icons.school,
-  'sports' => Icons.sports,
-  'restaurant' => Icons.restaurant,
-  'flight' => Icons.flight,
-  'shopping_cart' => Icons.shopping_cart,
-  _ => Icons.event,
+  'person' => AppIcons.person,
+  'work' => AppIcons.work,
+  'auto_awesome' => AppIcons.sparkles,
+  'family_restroom' => AppIcons.family,
+  'favorite' => AppIcons.heart,
+  'school' => AppIcons.school,
+  'sports' => AppIcons.sports,
+  'restaurant' => AppIcons.food,
+  'flight' => AppIcons.flight,
+  'shopping_cart' => AppIcons.shopping,
+  _ => AppIcons.event,
 };

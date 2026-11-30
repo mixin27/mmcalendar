@@ -175,13 +175,13 @@ void main() {
           AppNavBar(
             destinations: const [
               AppNavDestination(
-                icon: Icons.today_outlined,
-                selectedIcon: Icons.today,
+                icon: AppIcons.today,
+                selectedIcon: AppIcons.today,
                 label: 'Today',
               ),
               AppNavDestination(
-                icon: Icons.settings_outlined,
-                selectedIcon: Icons.settings,
+                icon: AppIcons.settings,
+                selectedIcon: AppIcons.settings,
                 label: 'Settings',
               ),
             ],

@@ -1,5 +1,8 @@
 library;
 
+// Icons
+export 'src/design/app_icons.dart';
+
 // Extensions
 export 'src/extensions/context_extension.dart';
 export 'src/extensions/color_extension.dart';

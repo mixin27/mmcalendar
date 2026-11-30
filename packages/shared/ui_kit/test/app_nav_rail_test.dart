@@ -23,13 +23,13 @@ void main() {
                   AppNavRail(
                     destinations: const [
                       AppNavDestination(
-                        icon: Icons.home_outlined,
-                        selectedIcon: Icons.home,
+                        icon: AppIcons.home,
+                        selectedIcon: AppIcons.home,
                         label: 'Home',
                       ),
                       AppNavDestination(
-                        icon: Icons.settings_outlined,
-                        selectedIcon: Icons.settings,
+                        icon: AppIcons.settings,
+                        selectedIcon: AppIcons.settings,
                         label: 'Settings',
                       ),
                     ],

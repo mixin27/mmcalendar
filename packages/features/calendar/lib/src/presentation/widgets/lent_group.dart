@@ -72,7 +72,7 @@ class LentGroup extends StatelessWidget {
         ),
         if (sabbath != null)
           AppRow(
-            icon: Icons.brightness_3_outlined,
+            icon: AppIcons.moon,
             iconColor: tokens.sabbath,
             title: l10n.lentNextSabbath,
             subtitle: l10n.lentSabbathsLeft(
@@ -82,7 +82,7 @@ class LentGroup extends StatelessWidget {
           ),
         if (fullMoon != null)
           AppRow(
-            icon: Icons.circle,
+            icon: AppIcons.circleFilled,
             iconColor: tokens.moon,
             title: l10n.lentNextFullMoon,
             subtitle: lentFullMoonName(fullMoon, lent, format, l10n),

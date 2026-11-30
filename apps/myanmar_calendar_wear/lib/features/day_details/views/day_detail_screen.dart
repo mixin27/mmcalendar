@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import '../../../app/watch_icons.dart';
 import 'package:myanmar_calendar_wear/app/watch_colors.dart';
 import 'package:myanmar_calendar_wear/features/day_details/models/day_details.dart';
 import 'package:shared_core/shared_core.dart';
@@ -127,7 +128,7 @@ class _SectionTitle extends StatelessWidget {
   Widget build(BuildContext context) => Row(
     mainAxisAlignment: MainAxisAlignment.center,
     children: [
-      const Icon(Icons.auto_awesome, size: 13, color: WatchColors.accent),
+      const Icon(WatchIcons.sparkles, size: 13, color: WatchColors.accent),
       const SizedBox(width: 5),
       Text(
         text,
@@ -160,7 +161,7 @@ class _MarkChip extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           Icon(
-            good ? Icons.check_circle_rounded : Icons.error_outline_rounded,
+            good ? WatchIcons.checkCircle : WatchIcons.error,
             size: 13,
             color: color,
           ),

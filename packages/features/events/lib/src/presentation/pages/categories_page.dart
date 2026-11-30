@@ -33,7 +33,7 @@ class CategoriesPage extends StatelessWidget {
           title: category.name,
           trailing: category.isDefault
               ? Icon(
-                  Icons.lock_outline,
+                  AppIcons.lock,
                   size: 18,
                   color: context.tokens.tertiaryLabel,
                 )
@@ -49,7 +49,7 @@ class CategoriesPage extends StatelessWidget {
           previousTitle: l10n?.events ?? 'Events',
           actions: [
             IconButton(
-              icon: const Icon(Icons.add),
+              icon: const Icon(AppIcons.add),
               tooltip: l10n?.eventsNewCategory ?? 'New Category',
               onPressed: () => _showCategorySheet(context, null),
             ),
@@ -281,16 +281,16 @@ class CategoriesPage extends StatelessWidget {
 
   List<MapEntry<String, IconData>> _getAvailableIcons() {
     return const [
-      MapEntry('person', Icons.person),
-      MapEntry('work', Icons.work),
-      MapEntry('auto_awesome', Icons.auto_awesome),
-      MapEntry('family_restroom', Icons.family_restroom),
-      MapEntry('favorite', Icons.favorite),
-      MapEntry('school', Icons.school),
-      MapEntry('sports', Icons.sports),
-      MapEntry('restaurant', Icons.restaurant),
-      MapEntry('flight', Icons.flight),
-      MapEntry('shopping_cart', Icons.shopping_cart),
+      MapEntry('person', AppIcons.person),
+      MapEntry('work', AppIcons.work),
+      MapEntry('auto_awesome', AppIcons.sparkles),
+      MapEntry('family_restroom', AppIcons.family),
+      MapEntry('favorite', AppIcons.heart),
+      MapEntry('school', AppIcons.school),
+      MapEntry('sports', AppIcons.sports),
+      MapEntry('restaurant', AppIcons.food),
+      MapEntry('flight', AppIcons.flight),
+      MapEntry('shopping_cart', AppIcons.shopping),
     ];
   }
 

@@ -30,7 +30,7 @@ class DayNoteGroup extends StatelessWidget {
             note == null
                 ? AppRow(
                     key: const ValueKey('day-note'),
-                    icon: Icons.sticky_note_2_outlined,
+                    icon: AppIcons.note,
                     iconColor: dayNoteColor,
                     title: l10n.noteAdd,
                     tone: AppRowTone.accent,
@@ -38,7 +38,7 @@ class DayNoteGroup extends StatelessWidget {
                   )
                 : AppRow(
                     key: const ValueKey('day-note'),
-                    icon: Icons.sticky_note_2_outlined,
+                    icon: AppIcons.note,
                     iconColor: dayNoteColor,
                     title: l10n.noteTitle,
                     subtitle: note.preview,

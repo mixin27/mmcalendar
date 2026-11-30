@@ -130,7 +130,7 @@ class _WidgetSettingsPageState extends State<WidgetSettingsPage> {
         footer: l10n.widgetsLanguageNote(_languageName(language)),
         children: [
           AppRow.toggle(
-            icon: Icons.celebration_outlined,
+            icon: AppIcons.celebration,
             iconColor: const Color(0xFFE5383B),
             title: l10n.holidays,
             value: config.showHolidays,
@@ -138,14 +138,14 @@ class _WidgetSettingsPageState extends State<WidgetSettingsPage> {
                 _update(context, config.copyWith(showHolidays: v)),
           ),
           AppRow.toggle(
-            icon: Icons.brightness_3_outlined,
+            icon: AppIcons.moon,
             iconColor: const Color(0xFFF2A900),
             title: l10n.sabbath,
             value: config.showSabbath,
             onChanged: (v) => _update(context, config.copyWith(showSabbath: v)),
           ),
           AppRow.toggle(
-            icon: Icons.auto_awesome_outlined,
+            icon: AppIcons.sparkles,
             iconColor: const Color(0xFF8E6CEF),
             title: l10n.astrology,
             value: config.showAstrology,
@@ -153,7 +153,7 @@ class _WidgetSettingsPageState extends State<WidgetSettingsPage> {
                 _update(context, config.copyWith(showAstrology: v)),
           ),
           AppRow.toggle(
-            icon: Icons.event_outlined,
+            icon: AppIcons.event,
             iconColor: const Color(0xFF2F5BEA),
             title: l10n.events,
             value: config.showEvents,
@@ -164,7 +164,7 @@ class _WidgetSettingsPageState extends State<WidgetSettingsPage> {
           if (language != Language.english)
             AppRow(
               key: const ValueKey('widget-english-dates'),
-              icon: Icons.translate,
+              icon: AppIcons.translate,
               iconColor: const Color(0xFF2B5598),
               title: l10n.englishWesternDates,
               value: CalendarFormat(
@@ -203,7 +203,7 @@ class _WidgetSettingsPageState extends State<WidgetSettingsPage> {
           FutureBuilder<int>(
             future: _installed,
             builder: (context, count) => AppRow(
-              icon: Icons.widgets_outlined,
+              icon: AppIcons.widgets,
               iconColor: const Color(0xFF16A3B0),
               title: l10n.widgetsInstalledTitle,
               value: count.hasData ? l10n.widgetsInstalled(count.data!) : null,
@@ -211,7 +211,7 @@ class _WidgetSettingsPageState extends State<WidgetSettingsPage> {
           ),
           AppRow(
             key: const ValueKey('widgets-refresh'),
-            icon: Icons.refresh,
+            icon: AppIcons.refresh,
             iconColor: const Color(0xFF1F9D63),
             title: l10n.widgetsRefresh,
             tone: AppRowTone.accent,
@@ -234,7 +234,7 @@ class _WidgetSettingsPageState extends State<WidgetSettingsPage> {
                   for (final (receiver, title) in _kinds(l10n))
                     AppRow(
                       key: ValueKey('widget-pin-$receiver'),
-                      icon: Icons.add_circle_outline,
+                      icon: AppIcons.addCircle,
                       iconColor: context.tokens.accent,
                       title: title,
                       onTap: () => HomeWidget.requestPinWidget(

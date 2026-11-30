@@ -1,5 +1,6 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:material_ui/material_ui.dart';
+import '../app_icons.dart';
 
 import '../app_tokens.dart';
 
@@ -245,7 +246,7 @@ class AppSearchField extends StatelessWidget {
       onSubmitted: onSubmitted,
       autoFocus: autofocus,
       elevation: const WidgetStatePropertyAll(0),
-      leading: const Icon(Icons.search),
+      leading: const Icon(AppIcons.search),
     );
   }
 }

@@ -22,7 +22,7 @@ class PlaceholderPage extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Icon(
-              Icons.construction,
+              AppIcons.construction,
               size: 80,
               color: context.colorScheme.primary,
             ),

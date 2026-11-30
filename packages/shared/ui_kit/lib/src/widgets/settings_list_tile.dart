@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import '../design/app_icons.dart';
 
 class SettingsListTile extends StatelessWidget {
   const SettingsListTile({
@@ -38,7 +39,7 @@ class SettingsListTile extends StatelessWidget {
             ),
           ),
           Icon(
-            Icons.chevron_right,
+            AppIcons.chevronRight,
             color: Theme.of(
               context,
             ).colorScheme.onSurface.withValues(alpha: 0.4),

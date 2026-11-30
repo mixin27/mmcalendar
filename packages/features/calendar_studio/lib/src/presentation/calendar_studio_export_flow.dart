@@ -1,4 +1,5 @@
 import 'dart:math' as math;
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 
 import 'package:material_ui/material_ui.dart';
 
@@ -288,28 +289,27 @@ class StudioExportFlow extends StatelessWidget {
               '${run.preset.format.label} · $count page${count == 1 ? '' : 's'} · $size'
               '${artifact.note == null ? '' : '\n${artifact.note}'}',
             ),
-            trailing: const Icon(Icons.check_circle, color: Color(0xFF1E8A57)),
+            trailing: const Icon(
+              AppIcons.checkCircleFilled,
+              color: Color(0xFF1E8A57),
+            ),
           ),
         ),
         const SizedBox(height: 12),
         Row(
           spacing: 8,
           children: [
-            action(
-              CalendarStudioExportDestination.save,
-              'Save',
-              Icons.save_alt_outlined,
-            ),
+            action(CalendarStudioExportDestination.save, 'Save', AppIcons.save),
             action(
               CalendarStudioExportDestination.share,
               'Share',
-              Icons.share_outlined,
+              AppIcons.share,
             ),
             if (pdf)
               action(
                 CalendarStudioExportDestination.print,
                 'Print',
-                Icons.print_outlined,
+                AppIcons.print,
               ),
           ],
         ),
@@ -329,7 +329,7 @@ class StudioExportFlow extends StatelessWidget {
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
       Icon(
-        Icons.error_outline,
+        AppIcons.error,
         size: 48,
         color: CalendarStudioTokens.of(context).error,
       ),
@@ -540,7 +540,7 @@ class _PageStack extends StatelessWidget {
                   child: const CircleAvatar(
                     radius: 20,
                     backgroundColor: Color(0xFF1E8A57),
-                    child: Icon(Icons.check, color: Colors.white),
+                    child: Icon(AppIcons.check, color: Colors.white),
                   ),
                 ),
               ),

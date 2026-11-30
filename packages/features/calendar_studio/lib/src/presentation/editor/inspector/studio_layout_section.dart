@@ -1,4 +1,5 @@
 import 'dart:math' as math;
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 
 import 'package:material_ui/material_ui.dart';
 
@@ -100,7 +101,7 @@ class StudioLayoutSection extends StatelessWidget {
                 Expanded(
                   child: OutlinedButton.icon(
                     onPressed: () => host.controller.moveSelectedLayer(1),
-                    icon: const Icon(Icons.flip_to_front_outlined),
+                    icon: const Icon(AppIcons.bringFront),
                     label: const Text(StudioStrings.forward),
                   ),
                 ),
@@ -108,7 +109,7 @@ class StudioLayoutSection extends StatelessWidget {
                 Expanded(
                   child: OutlinedButton.icon(
                     onPressed: () => host.controller.moveSelectedLayer(-1),
-                    icon: const Icon(Icons.flip_to_back_outlined),
+                    icon: const Icon(AppIcons.sendBack),
                     label: const Text(StudioStrings.back),
                   ),
                 ),
@@ -119,7 +120,7 @@ class StudioLayoutSection extends StatelessWidget {
               OutlinedButton.icon(
                 key: const ValueKey('studio-apply-layout-all'),
                 onPressed: () => apply(block, layout: true),
-                icon: const Icon(Icons.library_add_check_outlined),
+                icon: const Icon(AppIcons.selectMany),
                 label: const Text(StudioStrings.applyLayoutAll),
               ),
             ],

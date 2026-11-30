@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 import 'package:shared_localizations/shared_localizations.dart';
 
 /// Loading View
@@ -46,7 +47,7 @@ class ErrorView extends StatelessWidget {
                 shape: BoxShape.circle,
               ),
               child: Icon(
-                Icons.error_outline,
+                AppIcons.error,
                 size: 64,
                 color: colorScheme.onErrorContainer,
               ),
@@ -67,7 +68,7 @@ class ErrorView extends StatelessWidget {
             const SizedBox(height: 24),
             FilledButton.icon(
               onPressed: onRetry,
-              icon: const Icon(Icons.refresh),
+              icon: const Icon(AppIcons.refresh),
               label: Text(l10n?.retry ?? 'Retry'),
             ),
           ],

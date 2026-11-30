@@ -40,13 +40,13 @@ class _LentPageState extends State<LentPage> {
         IconButton(
           key: const ValueKey('lent-previous-year'),
           tooltip: l10n.previousYear,
-          icon: const Icon(Icons.chevron_left_rounded),
+          icon: const Icon(AppIcons.chevronLeft),
           onPressed: () => setState(() => _year--),
         ),
         IconButton(
           key: const ValueKey('lent-next-year'),
           tooltip: l10n.nextYear,
-          icon: const Icon(Icons.chevron_right_rounded),
+          icon: const Icon(AppIcons.chevronRight),
           onPressed: () => setState(() => _year++),
         ),
       ],
@@ -160,7 +160,7 @@ class _LentPageState extends State<LentPage> {
           if (past.isNotEmpty)
             AppRow(
               key: const ValueKey('lent-kept'),
-              icon: Icons.spa_outlined,
+              icon: AppIcons.merit,
               iconColor: meritColor,
               title: l10n.lentKept(
                 format.number(keptCount),
@@ -174,7 +174,7 @@ class _LentPageState extends State<LentPage> {
               subtitle: myanmar(sabbath, '&M &P &f'),
               trailing: kept.contains(sabbath)
                   ? Icon(
-                      Icons.check_circle_rounded,
+                      AppIcons.checkCircle,
                       key: ValueKey(
                         'lent-kept-${sabbath.month}-${sabbath.day}',
                       ),
@@ -193,7 +193,7 @@ class _LentPageState extends State<LentPage> {
         children: [
           for (final moon in lent.fullMoons)
             AppRow(
-              icon: Icons.circle,
+              icon: AppIcons.circleFilled,
               iconColor: t.moon,
               title: myanmar(moon, '&M &P'),
               subtitle: moon == lent.start

@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import '../../app/watch_icons.dart';
 import 'package:myanmar_calendar_wear/app/watch_colors.dart';
 import 'package:myanmar_calendar_wear/features/day_details/models/day_details.dart';
 import 'package:myanmar_calendar_wear/features/day_details/views/day_detail_screen.dart';
@@ -42,21 +43,21 @@ class DayPage extends StatelessWidget {
     final chips = <Widget>[
       if (day.sabbathLabel.isNotEmpty)
         _Chip(
-          icon: Icons.brightness_3_rounded,
+          icon: WatchIcons.moon,
           text: day.sabbathLabel,
           color: WatchColors.sabbath,
           background: WatchColors.sabbathSoft,
         ),
       for (final name in holidays.take(2))
         _Chip(
-          icon: Icons.star_rounded,
+          icon: WatchIcons.starFilled,
           text: name,
           color: WatchColors.holiday,
           background: WatchColors.holidaySoft,
         ),
       if (day.sabbathLabel.isEmpty && holidays.isEmpty && nextSabbath != null)
         _Chip(
-          icon: Icons.brightness_3_rounded,
+          icon: WatchIcons.moon,
           text: nextSabbath!,
           color: WatchColors.secondary,
           background: WatchColors.surface,

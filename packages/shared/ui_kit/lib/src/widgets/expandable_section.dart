@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import '../design/app_icons.dart';
 
 class ExpandableSection extends StatefulWidget {
   final String title;
@@ -68,11 +69,7 @@ class _ExpandableSectionState extends State<ExpandableSection> {
                     ),
                   ),
                   // const Spacer(),
-                  Icon(
-                    _isExpanded
-                        ? Icons.keyboard_arrow_up
-                        : Icons.keyboard_arrow_down,
-                  ),
+                  Icon(_isExpanded ? AppIcons.collapse : AppIcons.expand),
                 ],
               ),
             ),

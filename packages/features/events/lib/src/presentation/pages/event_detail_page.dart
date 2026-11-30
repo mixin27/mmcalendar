@@ -177,7 +177,7 @@ class _EventDetailPageState extends State<EventDetailPage> {
               if (event != null) ...[
                 IconButton(
                   key: const ValueKey('event-share'),
-                  icon: const Icon(Icons.ios_share_rounded),
+                  icon: const Icon(AppIcons.share),
                   tooltip: l10n?.share ?? 'Share',
                   onPressed: () => _share(event),
                 ),
@@ -188,7 +188,7 @@ class _EventDetailPageState extends State<EventDetailPage> {
                   )
                 else
                   IconButton(
-                    icon: const Icon(Icons.edit_outlined),
+                    icon: const Icon(AppIcons.edit),
                     tooltip: l10n?.edit ?? 'Edit',
                     onPressed: _edit,
                   ),
@@ -203,7 +203,7 @@ class _EventDetailPageState extends State<EventDetailPage> {
               ],
               (EventsError(:final failure), _) => [
                 _StateCard(
-                  icon: Icons.error_outline,
+                  icon: AppIcons.error,
                   title:
                       l10n?.eventsCouldNotLoadEvent ??
                       'Couldn’t load this event',
@@ -215,7 +215,7 @@ class _EventDetailPageState extends State<EventDetailPage> {
               (_, final Event event) => _details(context, event),
               _ => [
                 _StateCard(
-                  icon: Icons.event_busy,
+                  icon: AppIcons.eventOff,
                   title: l10n?.eventsEventNotFound ?? 'Event not found',
                   message:
                       l10n?.eventsMayHaveBeenDeleted ??
@@ -318,28 +318,28 @@ class _EventDetailPageState extends State<EventDetailPage> {
             value: event.category.name,
           ),
           AppRow(
-            icon: Icons.flag_outlined,
+            icon: AppIcons.flag,
             iconColor: _getPriorityColor(event.priority),
             title: l10n?.priority ?? 'Priority',
             value: event.priority.displayName,
           ),
           if ((event.location ?? '').isNotEmpty)
             AppRow(
-              icon: Icons.location_on_outlined,
+              icon: AppIcons.place,
               iconColor: const Color(0xFF1F9D63),
               title: l10n?.location ?? 'Location',
               value: event.location,
             ),
           if (event.isRecurring)
             AppRow(
-              icon: Icons.repeat,
+              icon: AppIcons.repeat,
               iconColor: const Color(0xFF8E8E93),
               title: l10n?.repeat ?? 'Repeat',
               value: event.recurrenceRule!.type.displayName,
             ),
           if (event.hasNotifications)
             AppRow(
-              icon: Icons.notifications_none_rounded,
+              icon: AppIcons.bell,
               iconColor: t.holiday,
               title: l10n?.reminders ?? 'Reminders',
               subtitle: event.notifications
@@ -348,7 +348,7 @@ class _EventDetailPageState extends State<EventDetailPage> {
             ),
           if (event.tags.isNotEmpty)
             AppRow(
-              icon: Icons.sell_outlined,
+              icon: AppIcons.label,
               iconColor: const Color(0xFF8E6CEF),
               title: l10n?.tags ?? 'Tags',
               subtitle: event.tags.join(', '),

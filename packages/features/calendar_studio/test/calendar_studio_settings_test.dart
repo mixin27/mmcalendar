@@ -1,4 +1,5 @@
 import 'package:calendar_studio/calendar_studio.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -105,7 +106,7 @@ void main() {
     tester,
   ) async {
     await _openEditor(tester);
-    await tester.tap(find.byIcon(Icons.tune).first);
+    await tester.tap(find.byIcon(AppIcons.tune).first);
     await tester.pumpAndSettle();
     expect(find.text('Project settings'), findsOneWidget);
     expect(find.text('Myanmar Time (UTC+6:30)'), findsNothing);
@@ -125,7 +126,7 @@ void main() {
     expect(page.canvas.backgroundColor, indigo.color('paper'));
 
     // One undo brings back the whole settings change.
-    await tester.tap(find.byIcon(Icons.undo));
+    await tester.tap(find.byIcon(AppIcons.undo));
     await tester.pumpAndSettle();
     expect(_scene(tester).page.canvas.width, 600);
     expect(

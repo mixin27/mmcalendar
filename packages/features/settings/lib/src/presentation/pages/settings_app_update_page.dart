@@ -96,7 +96,7 @@ class _SettingsAppUpdatePageState extends State<SettingsAppUpdatePage> {
                     const SizedBox(height: 12),
                     AppButton(
                       label: l10n?.openStore ?? 'Open Store',
-                      icon: Icons.open_in_new,
+                      icon: AppIcons.openExternal,
                       compact: true,
                       expand: false,
                       onPressed: _isChecking

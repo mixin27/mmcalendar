@@ -1,5 +1,6 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:material_ui/material_ui.dart';
+import '../app_icons.dart';
 
 import '../app_tokens.dart';
 
@@ -399,7 +400,7 @@ class AppMenuButton extends StatelessWidget {
       ],
       builder: (context, controller, _) => IconButton(
         tooltip: tooltip,
-        icon: Icon(icon ?? (clear ? Icons.more_horiz : Icons.more_vert)),
+        icon: Icon(icon ?? (clear ? AppIcons.more : AppIcons.moreVertical)),
         onPressed: () =>
             controller.isOpen ? controller.close() : controller.open(),
       ),

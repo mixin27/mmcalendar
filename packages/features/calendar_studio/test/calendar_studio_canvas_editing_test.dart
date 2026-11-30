@@ -1,4 +1,5 @@
 import 'package:calendar_studio/calendar_studio.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 import 'package:flutter/gestures.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
@@ -81,7 +82,7 @@ void main() {
     expect(_scene(tester).editingBlockId, isNull);
     expect(_scene(tester).selectedBlockId, id);
 
-    await tester.tap(find.byIcon(Icons.undo));
+    await tester.tap(find.byIcon(AppIcons.undo));
     await tester.pumpAndSettle();
     expect(_block(tester, id).content['text'], before);
   });

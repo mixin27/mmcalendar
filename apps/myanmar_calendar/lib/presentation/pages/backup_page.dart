@@ -271,14 +271,14 @@ class _BackupPageState extends State<BackupPage> {
           children: [
             AppRow(
               key: const ValueKey('backup-now'),
-              icon: Icons.cloud_upload_outlined,
+              icon: AppIcons.cloudUpload,
               iconColor: const Color(0xFF2F9E5B),
               title: l10n.backupNow,
               onTap: _busy ? null : _backUp,
             ),
             AppRow(
               key: const ValueKey('backup-restore'),
-              icon: Icons.settings_backup_restore_rounded,
+              icon: AppIcons.backup,
               iconColor: const Color(0xFF4C5BD4),
               title: l10n.backupRestore,
               onTap: _busy ? null : _restore,
@@ -290,14 +290,14 @@ class _BackupPageState extends State<BackupPage> {
           children: [
             AppRow(
               key: const ValueKey('backup-ics'),
-              icon: Icons.event_available_outlined,
+              icon: AppIcons.eventDone,
               iconColor: const Color(0xFFF08A1C),
               title: l10n.backupIcs,
               onTap: _busy ? null : _exportIcs,
             ),
             AppRow(
               key: const ValueKey('backup-ics-import'),
-              icon: Icons.event_note_outlined,
+              icon: AppIcons.eventNote,
               iconColor: const Color(0xFF8E6CEF),
               title: l10n.icsImport,
               onTap: _busy ? null : _importIcs,

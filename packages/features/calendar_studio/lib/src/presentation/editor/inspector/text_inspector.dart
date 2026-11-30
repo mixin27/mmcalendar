@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 
 import '../../../models/calendar_studio_document.dart';
 import '../../../templates/calendar_studio_bindings.dart';
@@ -101,14 +102,14 @@ class StudioTextInspector extends StatelessWidget {
             TextButton.icon(
               key: const ValueKey('studio-edit-on-page'),
               onPressed: () => host.editOnPage(block),
-              icon: const Icon(Icons.edit_note),
+              icon: const Icon(AppIcons.editNote),
               label: const Text(StudioStrings.typeOnThePage),
             ),
             if (host.suggestText case final suggest?)
               TextButton.icon(
                 key: const ValueKey('calendar-studio-suggest-text'),
                 onPressed: () => suggest(block),
-                icon: const Icon(Icons.auto_awesome_outlined),
+                icon: const Icon(AppIcons.sparkles),
                 label: const Text(StudioStrings.suggestText),
               ),
           ],
@@ -260,9 +261,9 @@ class StudioTextInspector extends StatelessWidget {
                 StudioSegmented<String>(
                   key: const ValueKey('studio-text-align'),
                   segments: const [
-                    ('left', null, Icons.format_align_left),
-                    ('center', null, Icons.format_align_center),
-                    ('right', null, Icons.format_align_right),
+                    ('left', null, AppIcons.textLeft),
+                    ('center', null, AppIcons.textCenter),
+                    ('right', null, AppIcons.textRight),
                   ],
                   value: style['align'] as String? ?? 'left',
                   onChanged: (value) => host.setStyle(block, 'align', value),
@@ -270,8 +271,8 @@ class StudioTextInspector extends StatelessWidget {
                 const Spacer(),
                 StudioSegmented<String>(
                   segments: const [
-                    ('top', null, Icons.vertical_align_top),
-                    ('middle', null, Icons.vertical_align_center),
+                    ('top', null, AppIcons.alignToTop),
+                    ('middle', null, AppIcons.alignMiddle),
                   ],
                   value: style['vAlign'] == 'top' ? 'top' : 'middle',
                   onChanged: (value) => host.setStyle(

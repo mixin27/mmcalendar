@@ -151,12 +151,12 @@ class _DayDetailsPageState extends State<DayDetailsPage>
             title: context.calendarFormat.shortDate(_currentDate),
             actions: [
               IconButton(
-                icon: const Icon(Icons.chevron_left_rounded),
+                icon: const Icon(AppIcons.chevronLeft),
                 tooltip: l10n?.dayDetailsPreviousDay ?? 'Previous Day',
                 onPressed: () => _step(-1, 'previous_day'),
               ),
               IconButton(
-                icon: const Icon(Icons.calendar_month_outlined),
+                icon: const Icon(AppIcons.calendarMonth),
                 tooltip: l10n?.dayDetailsJumpToDate ?? 'Jump to Date',
                 onPressed: () {
                   _analyticsService.logButtonClick(
@@ -167,12 +167,12 @@ class _DayDetailsPageState extends State<DayDetailsPage>
                 },
               ),
               IconButton(
-                icon: const Icon(Icons.chevron_right_rounded),
+                icon: const Icon(AppIcons.chevronRight),
                 tooltip: l10n?.dayDetailsNextDay ?? 'Next Day',
                 onPressed: () => _step(1, 'next_day'),
               ),
               IconButton(
-                icon: Icon(t.isClear ? Icons.ios_share : Icons.share_outlined),
+                icon: Icon(t.isClear ? AppIcons.share : AppIcons.share),
                 tooltip: l10n?.share ?? 'Share',
                 // An image to share, with the text one tap away.
                 onPressed: () => showDayShareSheet(
@@ -203,7 +203,7 @@ class _DayDetailsPageState extends State<DayDetailsPage>
                         initialDate: _currentDate,
                       );
                     },
-                    child: const Icon(Icons.add),
+                    child: const Icon(AppIcons.add),
                   ),
             children: [
               FadeTransition(

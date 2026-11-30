@@ -51,9 +51,7 @@ class EventRow extends StatelessWidget {
               borderRadius: BorderRadius.circular(8),
             ),
             child: Icon(
-              done
-                  ? Icons.check_rounded
-                  : categoryIcon(event.category.iconName),
+              done ? AppIcons.check : categoryIcon(event.category.iconName),
               size: 18,
               color: Colors.white,
             ),
@@ -66,9 +64,7 @@ class EventRow extends StatelessWidget {
               shape: BoxShape.circle,
             ),
             child: Icon(
-              done
-                  ? Icons.check_rounded
-                  : categoryIcon(event.category.iconName),
+              done ? AppIcons.check : categoryIcon(event.category.iconName),
               size: 22,
               color: done ? t.secondaryLabel : color,
             ),
@@ -132,11 +128,7 @@ class EventRow extends StatelessWidget {
               alignment: PlaceholderAlignment.middle,
               child: Padding(
                 padding: const EdgeInsets.only(right: 2),
-                child: Icon(
-                  Icons.notifications_none_rounded,
-                  size: 13,
-                  color: t.secondaryLabel,
-                ),
+                child: Icon(AppIcons.bell, size: 13, color: t.secondaryLabel),
               ),
             ),
             TextSpan(text: _reminderText(l10n)),
@@ -262,9 +254,7 @@ Future<void> showEventActions(BuildContext context, Event event) async {
             AppGroup(
               children: [
                 AppRow(
-                  icon: event.isCompleted
-                      ? Icons.restart_alt
-                      : Icons.check_rounded,
+                  icon: event.isCompleted ? AppIcons.reset : AppIcons.check,
                   iconColor: const Color(0xFF1F9D63),
                   title: event.isCompleted
                       ? (l10n?.markAsPending ?? 'Mark as pending')
@@ -275,7 +265,7 @@ Future<void> showEventActions(BuildContext context, Event event) async {
                   },
                 ),
                 AppRow(
-                  icon: Icons.edit_outlined,
+                  icon: AppIcons.edit,
                   iconColor: const Color(0xFF2F5BEA),
                   title: l10n?.editEvent ?? 'Edit event',
                   onTap: () {
@@ -289,7 +279,7 @@ Future<void> showEventActions(BuildContext context, Event event) async {
             AppGroup(
               children: [
                 AppRow(
-                  icon: Icons.delete_outline,
+                  icon: AppIcons.delete,
                   iconColor: const Color(0xFFE5383B),
                   title: event.isRecurring
                       ? (l10n?.eventsDeleteThisOccurrence ??

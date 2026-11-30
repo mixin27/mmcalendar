@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 
 enum StudioToastKind { info, error }
 
@@ -90,7 +91,7 @@ class _StudioToastContentState extends State<_StudioToastContent>
     return Row(
       children: [
         if (widget.kind == StudioToastKind.error) ...[
-          Icon(Icons.error_outline, size: 20, color: scheme.errorContainer),
+          Icon(AppIcons.error, size: 20, color: scheme.errorContainer),
           const SizedBox(width: 12),
         ],
         Expanded(

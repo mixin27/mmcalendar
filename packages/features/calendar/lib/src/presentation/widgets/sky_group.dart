@@ -38,8 +38,8 @@ class SkyGroup extends StatelessWidget {
     // Moonrise and moonset in the order they happen; a missing one last.
     final moon =
         [
-          (l10n.moonrise, Icons.north_east_rounded, sky.moonrise, 'moonrise'),
-          (l10n.moonset, Icons.south_east_rounded, sky.moonset, 'moonset'),
+          (l10n.moonrise, AppIcons.arrowUpRight, sky.moonrise, 'moonrise'),
+          (l10n.moonset, AppIcons.arrowDownRight, sky.moonset, 'moonset'),
         ]..sort((a, b) {
           if (a.$3 == null || b.$3 == null) return a.$3 == null ? 1 : -1;
           return a.$3!.compareTo(b.$3!);
@@ -58,14 +58,14 @@ class SkyGroup extends StatelessWidget {
       children: [
         AppRow(
           key: const ValueKey('sky-sunrise'),
-          icon: Icons.wb_sunny_outlined,
+          icon: AppIcons.sun,
           iconColor: _sunColor,
           title: l10n.sunrise,
           value: time(sky.sunrise),
         ),
         AppRow(
           key: const ValueKey('sky-sunset'),
-          icon: Icons.wb_twilight_rounded,
+          icon: AppIcons.sunrise,
           iconColor: _sunColor,
           title: l10n.sunset,
           value: time(sky.sunset),
@@ -81,7 +81,7 @@ class SkyGroup extends StatelessWidget {
         if (dawn != null)
           AppRow(
             key: const ValueKey('sky-precepts'),
-            icon: Icons.brightness_3_outlined,
+            icon: AppIcons.moon,
             iconColor: tokens.sabbath,
             title: l10n.preceptsUntilDawn,
             subtitle: l10n.preceptsDawnOn(format.dayMonth(nextDay)),

@@ -284,7 +284,7 @@ class _DayShareSheetState extends State<_DayShareSheet> {
           AppButton(
             key: const ValueKey('share-image'),
             label: l10n?.shareDayImage ?? 'Share image',
-            icon: Icons.image_outlined,
+            icon: AppIcons.image,
             onPressed: _busy ? null : _shareImage,
           ),
           const SizedBox(height: 8),

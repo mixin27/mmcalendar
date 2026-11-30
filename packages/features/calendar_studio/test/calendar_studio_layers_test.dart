@@ -1,4 +1,5 @@
 import 'package:calendar_studio/calendar_studio.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 import 'package:calendar_studio/src/presentation/calendar_studio_strings.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -59,7 +60,7 @@ void main() {
     final top = order.first;
     final handle = find.descendant(
       of: find.byKey(ValueKey('calendar-studio-layer-row-$top')),
-      matching: find.byIcon(Icons.drag_indicator),
+      matching: find.byIcon(AppIcons.drag),
     );
     final gesture = await tester.startGesture(tester.getCenter(handle));
     await tester.pump(const Duration(milliseconds: 100));

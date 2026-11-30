@@ -287,7 +287,7 @@ class DayDetailsContent extends StatelessWidget {
               _language,
             );
             return AppRow(
-              icon: Icons.calendar_today_outlined,
+              icon: AppIcons.calendar,
               iconColor: const Color(0xFF2F5BEA),
               title: weekday,
             );
@@ -318,8 +318,8 @@ class DayDetailsContent extends StatelessWidget {
           AppRow(
             key: ValueKey('day-holiday-${o.entry.id}'),
             icon: o.entry.kind == HolidayKind.anniversary
-                ? Icons.celebration_outlined
-                : Icons.star_rounded,
+                ? AppIcons.celebration
+                : AppIcons.starFilled,
             iconColor: o.entry.kind == HolidayKind.anniversary
                 ? colors.anniversary
                 : colors.holiday,
@@ -422,19 +422,19 @@ class DayDetailsContent extends StatelessWidget {
         (
           'Mahabote',
           AstroPhrases.mahabote(completeDate.mahabote, _language),
-          Icons.grid_view_rounded,
+          AppIcons.grid,
         ),
       if (completeDate.nakhat.isNotEmpty)
         (
           'Nakhat',
           AstroPhrases.nakhat(completeDate.nakhat, _language),
-          Icons.star_outline_rounded,
+          AppIcons.star,
         ),
       if (completeDate.yearName.isNotEmpty)
         (
           'Year Name',
           AstroPhrases.yearName(completeDate.yearName, _language),
-          Icons.calendar_month_outlined,
+          AppIcons.calendarMonth,
         ),
     ];
     return AppGroup(
@@ -489,12 +489,12 @@ class DayDetailsContent extends StatelessWidget {
   }
 
   static IconData _astroIcon(String key) => switch (key) {
-    'Sabbath' => Icons.self_improvement_rounded,
-    'Sabbath Eve' => Icons.nights_stay_outlined,
-    'Afternoon Pyathada' => Icons.wb_twilight_rounded,
+    'Sabbath' => AppIcons.meditation,
+    'Sabbath Eve' => AppIcons.moonStars,
+    'Afternoon Pyathada' => AppIcons.sunrise,
     _ => switch (AstroPhrases.tone(key)) {
-      AstroTone.good => Icons.auto_awesome_rounded,
-      _ => Icons.error_outline_rounded,
+      AstroTone.good => AppIcons.sparkles,
+      _ => AppIcons.error,
     },
   };
 
@@ -503,7 +503,7 @@ class DayDetailsContent extends StatelessWidget {
     return AppGroup(
       children: [
         AppRow(
-          icon: Icons.auto_awesome,
+          icon: AppIcons.sparkles,
           iconColor: const Color(0xFF8E6CEF),
           title: l10n?.dayDetailsAiHoroscopePrompt ?? 'AI Horoscope Prompt',
           subtitle:
@@ -582,7 +582,7 @@ class DayDetailsContent extends StatelessWidget {
                 const SizedBox(height: 16),
                 AppButton(
                   label: l10n?.dayDetailsCopyPrompt ?? 'Copy Prompt',
-                  icon: Icons.copy_rounded,
+                  icon: AppIcons.copy,
                   onPressed: () {
                     Clipboard.setData(ClipboardData(text: prompt));
                     Navigator.of(sheetContext).pop();
@@ -596,7 +596,7 @@ class DayDetailsContent extends StatelessWidget {
                 const SizedBox(height: 8),
                 AppButton(
                   label: l10n?.share ?? 'Share',
-                  icon: Icons.ios_share,
+                  icon: AppIcons.share,
                   kind: AppButtonKind.tinted,
                   onPressed: () => share(
                     title: promptTitle,
@@ -890,7 +890,7 @@ class _CompleteToggle extends StatelessWidget {
               onChanged!(!done);
             },
       child: Icon(
-        done ? Icons.check_circle : Icons.radio_button_unchecked,
+        done ? AppIcons.checkCircleFilled : AppIcons.circle,
         color: done ? context.tokens.accent : color,
         size: 26,
       ),
@@ -908,10 +908,10 @@ class _EventMarks extends StatelessWidget {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        if (event.isRecurring) Icon(Icons.repeat, size: 16, color: color),
+        if (event.isRecurring) Icon(AppIcons.repeat, size: 16, color: color),
         if (event.hasNotifications) ...[
           const SizedBox(width: 4),
-          Icon(Icons.notifications_none_rounded, size: 16, color: color),
+          Icon(AppIcons.bell, size: 16, color: color),
         ],
       ],
     );

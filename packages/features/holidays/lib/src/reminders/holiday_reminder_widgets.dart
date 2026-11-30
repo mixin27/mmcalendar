@@ -52,7 +52,7 @@ class HolidayReminderGroup extends StatelessWidget {
           children: [
             AppRow(
               key: const ValueKey('holiday-remind-me'),
-              icon: Icons.notifications_outlined,
+              icon: AppIcons.bell,
               iconColor: t.moon,
               title: l10n.holidayRemindMe,
               subtitle: covered
@@ -96,7 +96,7 @@ class SabbathReminderGroup extends StatelessWidget {
         children: [
           AppRow(
             key: const ValueKey('sabbath-remind-me'),
-            icon: Icons.notifications_outlined,
+            icon: AppIcons.bell,
             iconColor: context.tokens.moon,
             title: l10n.sabbathRemindMe,
             subtitle: reminders.sabbath
@@ -174,7 +174,7 @@ Future<void> showHolidayReminderSheet(BuildContext context) async {
                 children: [
                   AppRow.toggle(
                     key: const ValueKey('holiday-reminder-all-public'),
-                    icon: Icons.star_rounded,
+                    icon: AppIcons.starFilled,
                     iconColor: sheetContext.tokens.holiday,
                     title: l10n.holidayRemindersAllPublic,
                     subtitle: l10n.holidayRemindersAllPublicSubtitle(
@@ -191,7 +191,7 @@ Future<void> showHolidayReminderSheet(BuildContext context) async {
                   ),
                   AppRow.toggle(
                     key: const ValueKey('holiday-reminder-sabbath'),
-                    icon: Icons.self_improvement_rounded,
+                    icon: AppIcons.meditation,
                     iconColor: sheetContext.tokens.moon,
                     title: l10n.holidayRemindersSabbath,
                     subtitle: l10n.holidayRemindersSabbathSubtitle,
@@ -211,7 +211,7 @@ Future<void> showHolidayReminderSheet(BuildContext context) async {
                 children: [
                   AppRow.toggle(
                     key: const ValueKey('holiday-reminder-daily'),
-                    icon: Icons.wb_twilight_rounded,
+                    icon: AppIcons.sunrise,
                     iconColor: sheetContext.tokens.accent,
                     title: l10n.dailySummary,
                     subtitle: l10n.dailySummarySubtitle,
