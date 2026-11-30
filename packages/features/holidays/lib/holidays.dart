@@ -14,3 +14,4 @@ export 'src/domain/long_weekends.dart';
 export 'src/reminders/holiday_reminder_widgets.dart';
 export 'src/reminders/holiday_reminders.dart';
 export 'src/services/holiday_service.dart';
+export 'src/feeds/holiday_feeds.dart';

@@ -104,7 +104,7 @@ abstract final class EventsIcs {
       out.add('END:VEVENT');
     }
     out.add('END:VCALENDAR');
-    return '${out.map(_fold).join('\r\n')}\r\n';
+    return Ics.document(out);
   }
 
   static const _byDay = ['MO', 'TU', 'WE', 'TH', 'FR', 'SA', 'SU'];
@@ -197,39 +197,8 @@ abstract final class EventsIcs {
   static DateTime _at(DateTime day, DateTime start) =>
       DateTime(day.year, day.month, day.day, start.hour, start.minute);
 
-  static String _two(int n) => n.toString().padLeft(2, '0');
-  static String _date(DateTime d) =>
-      '${d.year.toString().padLeft(4, '0')}${_two(d.month)}${_two(d.day)}';
-  static String _local(DateTime d) =>
-      '${_date(d)}T${_two(d.hour)}${_two(d.minute)}00';
-  static String _utc(DateTime d) {
-    final u = d.toUtc();
-    return '${_date(u)}T${_two(u.hour)}${_two(u.minute)}${_two(u.second)}Z';
-  }
-
-  /// A text property, escaped as RFC 5545 asks.
-  static String _text(String name, String value) =>
-      '$name:${value.replaceAll(r'\', r'\\').replaceAll(';', r'\;').replaceAll(',', r'\,').replaceAll(RegExp(r'\r?\n'), r'\n')}';
-
-  /// Lines longer than 75 bytes continue on the next line after a space.
-  static String _fold(String line) {
-    final bytes = utf8.encode(line);
-    if (bytes.length <= 75) return line;
-    final parts = <String>[];
-    var current = StringBuffer();
-    var size = 0;
-    for (final rune in line.runes) {
-      final char = String.fromCharCode(rune);
-      final n = utf8.encode(char).length;
-      if (size + n > (parts.isEmpty ? 75 : 74)) {
-        parts.add(current.toString());
-        current = StringBuffer();
-        size = 0;
-      }
-      current.write(char);
-      size += n;
-    }
-    parts.add(current.toString());
-    return parts.join('\r\n ');
-  }
+  static String _date(DateTime d) => Ics.date(d);
+  static String _local(DateTime d) => Ics.local(d);
+  static String _utc(DateTime d) => Ics.utc(d);
+  static String _text(String name, String value) => Ics.text(name, value);
 }

@@ -32,6 +32,7 @@ export 'src/utils/birth_details.dart';
 export 'src/utils/myanmar_date_picker.dart';
 export 'src/utils/translate_numbers.dart';
 export 'src/utils/calendar_format.dart';
+export 'src/utils/ics.dart';
 export 'src/utils/calendar_font_scope.dart';
 export 'src/utils/share.dart';
 

@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 import { siteUrl } from "@/lib/site";
 
-const pages = ["", "/templates", "/whats-new", "/support", "/privacy", "/delete-data"];
+const pages = ["", "/templates", "/subscribe", "/whats-new", "/support", "/privacy", "/delete-data"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return pages.flatMap((page) =>
