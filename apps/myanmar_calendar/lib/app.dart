@@ -504,10 +504,7 @@ class _WebStorageWarningState extends State<_WebStorageWarning> {
                   padding: const EdgeInsets.fromLTRB(16, 8, 4, 8),
                   child: Row(
                     children: [
-                      Icon(
-                        Icons.warning_amber_rounded,
-                        color: colors.onErrorContainer,
-                      ),
+                      AppIcon(AppIcons.warning, color: colors.onErrorContainer),
                       const SizedBox(width: 12),
                       Expanded(
                         child: Text(
@@ -519,7 +516,7 @@ class _WebStorageWarningState extends State<_WebStorageWarning> {
                       IconButton(
                         tooltip: l10n?.dismiss ?? 'Dismiss',
                         color: colors.onErrorContainer,
-                        icon: const Icon(Icons.close_rounded),
+                        icon: const AppIcon(AppIcons.close),
                         onPressed: () => setState(() => _dismissed = true),
                       ),
                     ],

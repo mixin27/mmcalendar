@@ -693,8 +693,8 @@ class _CalendarHomePageState extends State<CalendarHomePage>
                 color: context.colorScheme.errorContainer,
                 shape: BoxShape.circle,
               ),
-              child: Icon(
-                Icons.error_outline,
+              child: AppIcon(
+                AppIcons.error,
                 size: 48,
                 color: context.colorScheme.error,
               ),
@@ -722,7 +722,7 @@ class _CalendarHomePageState extends State<CalendarHomePage>
                   LoadCalendarMonth(DateTime.now()),
                 );
               },
-              icon: const Icon(Icons.refresh),
+              icon: const AppIcon(AppIcons.refresh),
               label: Text(
                 AppLocalizations.of(context)?.tryAgain ?? 'Try Again',
               ),
@@ -810,7 +810,6 @@ class _CalendarHomePageState extends State<CalendarHomePage>
               Align(
                 child: mm.MmButton(
                   label: l10n?.today ?? 'Today',
-                  icon: Icons.today_outlined,
                   variant: mm.MmButtonVariant.tonal,
                   onPressed: () {
                     final now = DateTime.now();

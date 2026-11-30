@@ -63,7 +63,7 @@ class _SettingsPageState extends State<SettingsPage> {
               AppGroup(
                 children: [
                   AppRow(
-                    icon: Icons.send_rounded,
+                    icon: AppIcons.send,
                     iconColor: SettingsIconColors.teal,
                     title: 'Telegram',
                     value: l10n?.telegramUserLabel(name) ?? 'TG: $name',
@@ -74,7 +74,7 @@ class _SettingsPageState extends State<SettingsPage> {
               label: l10n?.general ?? 'General',
               children: [
                 AppRow(
-                  icon: Icons.palette_outlined,
+                  icon: AppIcons.palette,
                   iconColor: SettingsIconColors.indigo,
                   title: l10n?.appearance ?? 'Appearance',
                   value: switch (settings?.themeMode ?? ThemeMode.system) {
@@ -86,7 +86,7 @@ class _SettingsPageState extends State<SettingsPage> {
                   onTap: () => _open(RoutePaths.themeSettings),
                 ),
                 AppRow(
-                  icon: Icons.language_outlined,
+                  icon: AppIcons.globe,
                   iconColor: SettingsIconColors.blue,
                   title: l10n?.language ?? 'Language',
                   value: appLanguageName,
@@ -99,7 +99,7 @@ class _SettingsPageState extends State<SettingsPage> {
               label: l10n?.calendar ?? 'Calendar',
               children: [
                 AppRow(
-                  icon: Icons.event_note_outlined,
+                  icon: AppIcons.eventNote,
                   iconColor: SettingsIconColors.red,
                   title:
                       l10n?.calendar_configuration ?? 'Calendar Configuration',
@@ -108,7 +108,7 @@ class _SettingsPageState extends State<SettingsPage> {
                   onTap: () => _open(RoutePaths.calendarConfig),
                 ),
                 AppRow(
-                  icon: Icons.edit_calendar_outlined,
+                  icon: AppIcons.studio,
                   iconColor: SettingsIconColors.purple,
                   title: l10n?.calendarStudio ?? 'Calendar Studio',
                   value:
@@ -120,7 +120,7 @@ class _SettingsPageState extends State<SettingsPage> {
                   valueListenable: SkyLocation.chosen,
                   builder: (context, city, _) => AppRow(
                     key: const ValueKey('settings-sky-location'),
-                    icon: Icons.wb_twilight_rounded,
+                    icon: AppIcons.sunrise,
                     iconColor: SettingsIconColors.orange,
                     title: l10n?.skyLocation ?? 'Location',
                     value:
@@ -131,7 +131,7 @@ class _SettingsPageState extends State<SettingsPage> {
                   ),
                 ),
                 AppRow(
-                  icon: Icons.tune_rounded,
+                  icon: AppIcons.tune,
                   iconColor: SettingsIconColors.green,
                   title: l10n?.display_preferences ?? 'Display Preferences',
                   chevron: true,
@@ -139,7 +139,7 @@ class _SettingsPageState extends State<SettingsPage> {
                 ),
                 if (showWidgets)
                   AppRow(
-                    icon: Icons.widgets_outlined,
+                    icon: AppIcons.widgets,
                     iconColor: SettingsIconColors.orange,
                     title: l10n?.widgetSettings ?? 'Widget Settings',
                     chevron: true,
@@ -151,21 +151,21 @@ class _SettingsPageState extends State<SettingsPage> {
               label: l10n?.others ?? 'Others',
               children: [
                 AppRow(
-                  icon: Icons.shield_outlined,
+                  icon: AppIcons.shield,
                   iconColor: SettingsIconColors.gray,
                   title: l10n?.privacyAndData ?? 'Privacy & Data',
                   chevron: true,
                   onTap: () => _open(RoutePaths.privacyAndData),
                 ),
                 AppRow(
-                  icon: Icons.system_update_alt_outlined,
+                  icon: AppIcons.update,
                   iconColor: SettingsIconColors.blue,
                   title: l10n?.appUpdates ?? 'App Updates',
                   chevron: true,
                   onTap: () => _open(RoutePaths.appUpdate),
                 ),
                 AppRow(
-                  icon: Icons.info_outline,
+                  icon: AppIcons.info,
                   iconColor: SettingsIconColors.gray,
                   title: l10n?.about ?? 'About',
                   chevron: true,

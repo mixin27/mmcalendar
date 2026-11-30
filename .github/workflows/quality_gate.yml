@@ -41,7 +41,8 @@ jobs:
           flutter pub get
           ./scripts/codegen_all.sh
 
-      # Checks which packages may depend on which (tool/check_dependency_boundaries.dart),
+      # Checks which packages may depend on which (tool/check_dependency_boundaries.dart)
+      # and that icons come from AppIcons (tool/check_icons.dart),
       # then runs the analyzer.
       - name: Dependency boundaries and analyzer
         env:

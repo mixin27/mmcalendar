@@ -8,12 +8,15 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_ui_kit/shared_ui_kit.dart'
     show
+        AppIcon,
+        AppIconData,
+        AppIcons,
         AppMenuAction,
         AppMenuButton,
         AppStyle,
         AppTokens,
-        showAppConfirm,
         showAppActionSheet,
+        showAppConfirm,
         showAppPrompt;
 
 import '../models/calendar_studio_document.dart';
@@ -273,8 +276,8 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(
-              Icons.cloud_off_rounded,
+            AppIcon(
+              AppIcons.cloudOff,
               size: 48,
               color: theme.colorScheme.error,
             ),
@@ -294,7 +297,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
             FilledButton.icon(
               key: const ValueKey('studio-retry-load'),
               onPressed: _retryLoad,
-              icon: const Icon(Icons.refresh_rounded),
+              icon: const AppIcon(AppIcons.refresh),
               label: const Text(StudioStrings.tryAgain),
             ),
           ],
@@ -600,7 +603,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
       [
         AppMenuAction(
           label: StudioStrings.duplicatePage,
-          icon: Icons.copy_outlined,
+          icon: AppIcons.copy,
           onSelected: () => run(() => _duplicatePage(index)),
         ),
       ],
@@ -608,13 +611,13 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
         if (index > 0)
           AppMenuAction(
             label: StudioStrings.moveEarlier,
-            icon: Icons.arrow_back,
+            icon: AppIcons.back,
             onSelected: () => run(() => controller.movePage(index, index - 1)),
           ),
         if (index < count - 1)
           AppMenuAction(
             label: StudioStrings.moveLater,
-            icon: Icons.arrow_forward,
+            icon: AppIcons.arrowRight,
             onSelected: () => run(() => controller.movePage(index, index + 1)),
           ),
       ],
@@ -622,7 +625,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
         [
           AppMenuAction(
             label: StudioStrings.deletePage,
-            icon: Icons.delete_outline,
+            icon: AppIcons.delete,
             destructive: true,
             onSelected: () => run(() => _deletePage(index)),
           ),
@@ -734,7 +737,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
         IconButton(
           tooltip: 'Import project',
           onPressed: _importProject,
-          icon: const Icon(Icons.file_open_outlined),
+          icon: const AppIcon(AppIcons.openFile),
         ),
       ],
     ),
@@ -742,7 +745,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
         ? null
         : FloatingActionButton.extended(
             onPressed: () => setState(() => view = _View.templates),
-            icon: const Icon(Icons.add),
+            icon: const AppIcon(AppIcons.add),
             label: const Text('New calendar'),
           ),
     body: AnimatedSwitcher(
@@ -862,9 +865,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
       IconButton(
         tooltip: _projectsAsList ? 'Grid view' : 'List view',
         onPressed: () => setState(() => _projectsAsList = !_projectsAsList),
-        icon: Icon(
-          _projectsAsList ? Icons.grid_view_outlined : Icons.view_list_outlined,
-        ),
+        icon: AppIcon(_projectsAsList ? AppIcons.grid : AppIcons.list),
       ),
     ],
   );
@@ -998,36 +999,36 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
       [
         AppMenuAction(
           label: 'Rename',
-          icon: Icons.edit_outlined,
+          icon: AppIcons.edit,
           onSelected: () => _projectAction('rename', project),
         ),
         AppMenuAction(
           label: 'Duplicate',
-          icon: Icons.copy_outlined,
+          icon: AppIcons.copy,
           onSelected: () => _projectAction('duplicate', project),
         ),
       ],
       [
         AppMenuAction(
           label: 'Export…',
-          icon: Icons.ios_share_outlined,
+          icon: AppIcons.share,
           onSelected: () => _projectAction('export', project),
         ),
         AppMenuAction(
           label: 'Save project file',
-          icon: Icons.download_outlined,
+          icon: AppIcons.download,
           onSelected: () => _projectAction('save-file', project),
         ),
         AppMenuAction(
           label: 'Share project file',
-          icon: Icons.share_outlined,
+          icon: AppIcons.share,
           onSelected: () => _projectAction('share-file', project),
         ),
       ],
       [
         AppMenuAction(
           label: 'Delete…',
-          icon: Icons.delete_outline,
+          icon: AppIcons.delete,
           destructive: true,
           onSelected: () => _projectAction('delete', project),
         ),
@@ -1170,13 +1171,13 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
               children: [
                 FilledButton.icon(
                   onPressed: () => _open(project),
-                  icon: const Icon(Icons.edit_outlined),
+                  icon: const AppIcon(AppIcons.edit),
                   label: const Text('Open editor'),
                 ),
                 FilledButton.tonalIcon(
                   onPressed: () =>
                       _showExport(context, project: project, fromEditor: false),
-                  icon: const Icon(Icons.download_outlined),
+                  icon: const AppIcon(AppIcons.download),
                   label: const Text('Export…'),
                 ),
                 OutlinedButton.icon(
@@ -1184,14 +1185,14 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                     project,
                     CalendarStudioExportDestination.share,
                   ),
-                  icon: const Icon(Icons.share_outlined),
+                  icon: const AppIcon(AppIcons.share),
                   label: const Text('Share file'),
                 ),
                 if (widget.configuration.templates != null)
                   OutlinedButton.icon(
                     key: const ValueKey('calendar-studio-save-template'),
                     onPressed: () => _saveAsTemplate(project),
-                    icon: const Icon(Icons.bookmark_add_outlined),
+                    icon: const AppIcon(AppIcons.bookmarkAdd),
                     label: const Text('Save as template'),
                   ),
               ],
@@ -1268,8 +1269,8 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                             message: blocked.contains(index)
                                 ? 'Needs fixing before export'
                                 : 'Has a preflight warning',
-                            child: Icon(
-                              Icons.circle,
+                            child: AppIcon(
+                              AppIcons.circleFilled,
                               size: 8,
                               color: blocked.contains(index)
                                   ? tokens.error
@@ -1488,19 +1489,19 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
           [
             AppMenuAction(
               label: 'Share',
-              icon: Icons.share_outlined,
+              icon: AppIcons.share,
               onSelected: () => _templateAction('share', template),
             ),
             AppMenuAction(
               label: 'Rename',
-              icon: Icons.edit_outlined,
+              icon: AppIcons.edit,
               onSelected: () => _templateAction('rename', template),
             ),
           ],
           [
             AppMenuAction(
               label: 'Delete…',
-              icon: Icons.delete_outline,
+              icon: AppIcons.delete,
               destructive: true,
               onSelected: () => _templateAction('delete', template),
             ),
@@ -1892,7 +1893,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
       onChanged: (value) => setState(() => _galleryQuery = value),
       decoration: const InputDecoration(
         hintText: 'Search presets or moods',
-        prefixIcon: Icon(Icons.search),
+        prefixIcon: AppIcon(AppIcons.search),
         isDense: true,
       ),
     );
@@ -2060,7 +2061,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
               IconButton(
                 tooltip: 'Import template',
                 onPressed: _importTemplate,
-                icon: const Icon(Icons.file_open_outlined),
+                icon: const AppIcon(AppIcons.openFile),
               ),
           ],
         ),
@@ -2236,12 +2237,12 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
             children: [
               OutlinedButton.icon(
                 onPressed: () => _templateAction('share', user),
-                icon: const Icon(Icons.share_outlined),
+                icon: const AppIcon(AppIcons.share),
                 label: const Text('Share'),
               ),
               OutlinedButton.icon(
                 onPressed: () => _templateAction('rename', user),
-                icon: const Icon(Icons.edit_outlined),
+                icon: const AppIcon(AppIcons.edit),
                 label: const Text('Rename'),
               ),
               OutlinedButton.icon(
@@ -2249,7 +2250,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                   if (!panel) Navigator.pop(context);
                   await _templateAction('delete', user);
                 },
-                icon: const Icon(Icons.delete_outline),
+                icon: const AppIcon(AppIcons.delete),
                 label: const Text('Delete'),
               ),
             ],
@@ -2414,9 +2415,9 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
       CalendarStudioSaveState.failed => CalendarStudioTokens.of(context).error,
     };
     final saveIcon = switch (saveState) {
-      CalendarStudioSaveState.saved => Icons.check,
-      CalendarStudioSaveState.saving => Icons.sync,
-      CalendarStudioSaveState.failed => Icons.warning_amber_rounded,
+      CalendarStudioSaveState.saved => AppIcons.check,
+      CalendarStudioSaveState.saving => AppIcons.sync,
+      CalendarStudioSaveState.failed => AppIcons.warning,
     };
     return LayoutBuilder(
       builder: (context, box) {
@@ -2493,7 +2494,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                         ),
                       ),
                       const SizedBox(width: 3),
-                      const Icon(Icons.tune, size: 14),
+                      const AppIcon(AppIcons.tune, size: 14),
                     ],
                   ),
                 ),
@@ -2503,7 +2504,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      Icon(saveIcon, size: 14, color: saveColor),
+                      AppIcon(saveIcon, size: 14, color: saveColor),
                       const SizedBox(width: 3),
                       Text(
                         saveLabel,
@@ -2518,12 +2519,12 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
               IconButton(
                 tooltip: 'Undo',
                 onPressed: controller.canUndo ? _undo : null,
-                icon: const Icon(Icons.undo),
+                icon: const AppIcon(AppIcons.undo),
               ),
               IconButton(
                 tooltip: 'Redo',
                 onPressed: controller.canRedo ? controller.redo : null,
-                icon: const Icon(Icons.redo),
+                icon: const AppIcon(AppIcons.redo),
               ),
               FilledButton(
                 onPressed: () => _openPreview(),
@@ -2544,7 +2545,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                   ),
                   child: Row(
                     children: [
-                      Icon(Icons.warning_amber_rounded, color: saveColor),
+                      AppIcon(AppIcons.warning, color: saveColor),
                       const SizedBox(width: 12),
                       const Expanded(
                         child: Column(
@@ -2693,7 +2694,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                     onPressed: controller.pageIndex > 0
                         ? () => _changePage(controller.pageIndex - 1)
                         : null,
-                    icon: const Icon(Icons.chevron_left),
+                    icon: const AppIcon(AppIcons.chevronLeft),
                   ),
                   InkWell(
                     onTap: () => _showPages(context),
@@ -2713,7 +2714,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                     onPressed: controller.pageIndex < project.pages.length - 1
                         ? () => _changePage(controller.pageIndex + 1)
                         : null,
-                    icon: const Icon(Icons.chevron_right),
+                    icon: const AppIcon(AppIcons.chevronRight),
                   ),
                 ],
               ),
@@ -2737,7 +2738,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                   onPressed: canvasZoom <= _minCanvasZoom
                       ? null
                       : () => _setCanvasZoom(canvasZoom / 1.2),
-                  icon: const Icon(Icons.remove),
+                  icon: const AppIcon(AppIcons.remove),
                 ),
                 InkWell(
                   borderRadius: BorderRadius.circular(12),
@@ -2756,13 +2757,13 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                   onPressed: canvasZoom >= _maxCanvasZoom
                       ? null
                       : () => _setCanvasZoom(canvasZoom * 1.2),
-                  icon: const Icon(Icons.add),
+                  icon: const AppIcon(AppIcons.add),
                 ),
                 IconButton(
                   tooltip: 'Fit canvas',
                   visualDensity: VisualDensity.compact,
                   onPressed: _fitCanvas,
-                  icon: const Icon(Icons.fit_screen_outlined),
+                  icon: const AppIcon(AppIcons.fit),
                 ),
               ],
             ),
@@ -3002,41 +3003,41 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
     final tools = [
       _StudioTool(
         key: const ValueKey('calendar-studio-tool-add'),
-        icon: Icons.add,
+        icon: AppIcons.add,
         label: 'Add',
         onTap: () => _showAdd(context),
         expand: !vertical,
       ),
       _StudioTool(
         key: const ValueKey('calendar-studio-tool-text'),
-        icon: Icons.text_fields,
+        icon: AppIcons.text,
         label: 'Text',
         onTap: () => controller.addBlock(CalendarStudioBlockType.text),
         expand: !vertical,
       ),
       _StudioTool(
         key: const ValueKey('calendar-studio-tool-image'),
-        icon: Icons.image_outlined,
+        icon: AppIcons.image,
         label: 'Image',
         onTap: () => _pickAsset(CalendarStudioBlockType.image),
         expand: !vertical,
       ),
       _StudioTool(
         key: const ValueKey('calendar-studio-tool-elements'),
-        icon: Icons.interests_outlined,
+        icon: AppIcons.category,
         label: 'Elements',
         onTap: () => _showElements(context),
         expand: !vertical,
       ),
       if (!vertical)
         _StudioTool(
-          icon: Icons.layers_outlined,
+          icon: AppIcons.layers,
           label: 'Layers',
           onTap: () => _showLayers(context),
         ),
       _StudioTool(
         key: const ValueKey('calendar-studio-tool-page'),
-        icon: Icons.view_carousel_outlined,
+        icon: AppIcons.carousel,
         label: 'Page',
         onTap: () => _showPageOptions(context),
         expand: !vertical,
@@ -3133,8 +3134,8 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                         child: Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
-                            const Icon(Icons.drag_indicator, size: 18),
-                            Icon(_icon(block.type), size: 20),
+                            const AppIcon(AppIcons.drag, size: 18),
+                            AppIcon(_icon(block.type), size: 20),
                           ],
                         ),
                       ),
@@ -3157,10 +3158,8 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                         onPressed: () => controller.updateBlock(
                           block.copyWith(visible: !block.visible),
                         ),
-                        icon: Icon(
-                          block.visible
-                              ? Icons.visibility_outlined
-                              : Icons.visibility_off_outlined,
+                        icon: AppIcon(
+                          block.visible ? AppIcons.show : AppIcons.hide,
                         ),
                         tooltip: block.visible ? 'Hide' : 'Show',
                       ),
@@ -3168,10 +3167,8 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                         onPressed: () => controller.updateBlock(
                           block.copyWith(locked: !block.locked),
                         ),
-                        icon: Icon(
-                          block.locked
-                              ? Icons.lock_outline
-                              : Icons.lock_open_outlined,
+                        icon: AppIcon(
+                          block.locked ? AppIcons.lock : AppIcons.unlock,
                         ),
                         tooltip: block.locked ? 'Unlock' : 'Lock',
                       ),
@@ -3197,7 +3194,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                         padding: const EdgeInsets.symmetric(horizontal: 8),
                       ),
                       onPressed: () => controller.moveSelectedLayer(1),
-                      icon: const Icon(Icons.arrow_upward, size: 18),
+                      icon: const AppIcon(AppIcons.arrowUp, size: 18),
                       label: const Text(
                         'Forward',
                         maxLines: 1,
@@ -3214,7 +3211,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                         padding: const EdgeInsets.symmetric(horizontal: 8),
                       ),
                       onPressed: () => controller.moveSelectedLayer(-1),
-                      icon: const Icon(Icons.arrow_downward, size: 18),
+                      icon: const AppIcon(AppIcons.arrowDown, size: 18),
                       label: const Text('Back', maxLines: 1, softWrap: false),
                     ),
                   ),
@@ -3228,7 +3225,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                           .firstOrNull;
                       if (block != null) _renameLayer(block);
                     },
-                    icon: const Icon(Icons.drive_file_rename_outline),
+                    icon: const AppIcon(AppIcons.rename),
                   ),
                 ],
               ),
@@ -3674,7 +3671,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                                     ).colorScheme.error,
                                   )
                                 : null,
-                            icon: Icon(action.icon, size: 18),
+                            icon: AppIcon(action.icon, size: 18),
                             label: Text(action.label),
                           ),
                       ],
@@ -3688,7 +3685,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                     Navigator.pop(sheetContext);
                     _showProjectSettings();
                   },
-                  icon: const Icon(Icons.tune),
+                  icon: const AppIcon(AppIcons.tune),
                   label: const Text(StudioStrings.projectSettingsLink),
                 ),
               ],
@@ -3850,9 +3847,9 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
               CalendarStudioImageSource.files => 'Files',
             },
             icon: switch (source) {
-              CalendarStudioImageSource.gallery => Icons.photo_library_outlined,
-              CalendarStudioImageSource.camera => Icons.photo_camera_outlined,
-              CalendarStudioImageSource.files => Icons.folder_outlined,
+              CalendarStudioImageSource.gallery => AppIcons.photos,
+              CalendarStudioImageSource.camera => AppIcons.camera,
+              CalendarStudioImageSource.files => AppIcons.folder,
             },
             onSelected: () => chosen = source,
           ),
@@ -4274,19 +4271,19 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
             spacing: 8,
             children: [
               FilterChip(
-                avatar: const Icon(Icons.crop_free, size: 17),
+                avatar: const AppIcon(AppIcons.fit, size: 17),
                 label: const Text('Safe area'),
                 selected: safeArea,
                 onSelected: (value) => setState(() => safeArea = value),
               ),
               FilterChip(
-                avatar: const Icon(Icons.straighten, size: 17),
+                avatar: const AppIcon(AppIcons.ruler, size: 17),
                 label: const Text('Bleed'),
                 selected: showBleed,
                 onSelected: (value) => setState(() => showBleed = value),
               ),
               FilterChip(
-                avatar: const Icon(Icons.grid_view, size: 17),
+                avatar: const AppIcon(AppIcons.grid, size: 17),
                 label: const Text('Grid'),
                 selected: showPreviewGrid,
                 onSelected: (value) => setState(() => showPreviewGrid = value),
@@ -4361,10 +4358,8 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                         ? CalendarStudioTokens.of(context).error
                         : CalendarStudioTokens.of(context).warning,
                     foregroundColor: Colors.white,
-                    child: Icon(
-                      errors > 0
-                          ? Icons.error_outline
-                          : Icons.warning_amber_rounded,
+                    child: AppIcon(
+                      errors > 0 ? AppIcons.error : AppIcons.warning,
                     ),
                   ),
                   const SizedBox(width: 12),
@@ -4386,7 +4381,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
                       ],
                     ),
                   ),
-                  const Icon(Icons.chevron_right),
+                  const AppIcon(AppIcons.chevronRight),
                 ],
               ),
             ),
@@ -4413,7 +4408,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
         actions: [
           IconButton(
             onPressed: () => _showPreflight(context, issues, errors),
-            icon: const Icon(Icons.info_outline),
+            icon: const AppIcon(AppIcons.info),
             tooltip: 'Preflight check',
           ),
         ],
@@ -4443,7 +4438,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
             Expanded(
               child: FilledButton.icon(
                 onPressed: () => _showExport(context),
-                icon: const Icon(Icons.download_outlined),
+                icon: const AppIcon(AppIcons.download),
                 label: const Text('Export…'),
               ),
             ),
@@ -4486,7 +4481,7 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
             if (dismissible)
               IconButton(
                 onPressed: () => Navigator.maybePop(context),
-                icon: const Icon(Icons.close),
+                icon: const AppIcon(AppIcons.close),
               ),
           ],
         ),
@@ -4495,10 +4490,10 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
         ),
         for (final issue in issues)
           ListTile(
-            leading: Icon(
+            leading: AppIcon(
               issue.severity == CalendarStudioIssueSeverity.error
-                  ? Icons.error_outline
-                  : Icons.warning_amber_outlined,
+                  ? AppIcons.error
+                  : AppIcons.warning,
             ),
             title: Text(issue.title),
             subtitle: Text(issue.detail),
@@ -4836,7 +4831,7 @@ class _ExportSheetState extends State<_ExportSheet> {
                   ),
                   IconButton(
                     onPressed: () => Navigator.pop(context),
-                    icon: const Icon(Icons.close),
+                    icon: const AppIcon(AppIcons.close),
                   ),
                 ],
               ),
@@ -4997,17 +4992,17 @@ class _ExportSheetState extends State<_ExportSheet> {
                 segments: const [
                   ButtonSegment(
                     value: CalendarStudioExportDestination.save,
-                    icon: Icon(Icons.save_alt_outlined),
+                    icon: AppIcon(AppIcons.save),
                     label: Text('Save'),
                   ),
                   ButtonSegment(
                     value: CalendarStudioExportDestination.share,
-                    icon: Icon(Icons.share_outlined),
+                    icon: AppIcon(AppIcons.share),
                     label: Text('Share'),
                   ),
                   ButtonSegment(
                     value: CalendarStudioExportDestination.print,
-                    icon: Icon(Icons.print_outlined),
+                    icon: AppIcon(AppIcons.print),
                     label: Text('Print'),
                   ),
                 ],
@@ -5039,7 +5034,7 @@ class _ExportSheetState extends State<_ExportSheet> {
                               : selection,
                         ),
                       ),
-                icon: const Icon(Icons.download_outlined),
+                icon: const AppIcon(AppIcons.download),
                 label: Text(
                   'Export ${preset.format.label} · '
                   '$pageCount page${pageCount == 1 ? '' : 's'}',
@@ -5074,7 +5069,7 @@ class _StudioTool extends StatelessWidget {
     required this.onTap,
     this.expand = true,
   });
-  final IconData icon;
+  final AppIconData icon;
   final String label;
   final VoidCallback onTap;
 
@@ -5091,7 +5086,7 @@ class _StudioTool extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(icon, size: 22, color: tokens.ink2),
+            AppIcon(icon, size: 22, color: tokens.ink2),
             const SizedBox(height: 2),
             Text(
               label,
@@ -5130,14 +5125,14 @@ class _EditorBoardPainter extends CustomPainter {
       oldDelegate.tokens != tokens;
 }
 
-IconData _icon(CalendarStudioBlockType type) => switch (type) {
-  CalendarStudioBlockType.text => Icons.text_fields,
+AppIconData _icon(CalendarStudioBlockType type) => switch (type) {
+  CalendarStudioBlockType.text => AppIcons.text,
   CalendarStudioBlockType.image ||
-  CalendarStudioBlockType.logo => Icons.image_outlined,
-  CalendarStudioBlockType.calendarGrid => Icons.calendar_month_outlined,
-  CalendarStudioBlockType.eventList => Icons.event_outlined,
-  CalendarStudioBlockType.holidayLegend => Icons.local_offer_outlined,
-  _ => Icons.interests_outlined,
+  CalendarStudioBlockType.logo => AppIcons.image,
+  CalendarStudioBlockType.calendarGrid => AppIcons.calendarMonth,
+  CalendarStudioBlockType.eventList => AppIcons.event,
+  CalendarStudioBlockType.holidayLegend => AppIcons.label,
+  _ => AppIcons.category,
 };
 
 String _monthName(int month) => const [
@@ -5241,7 +5236,7 @@ class _TextSuggestionSheetState extends State<_TextSuggestionSheet> {
                       ListTile(
                         minTileHeight: 48,
                         title: Text(item),
-                        trailing: const Icon(Icons.north_west, size: 18),
+                        trailing: const AppIcon(AppIcons.arrowUpLeft, size: 18),
                         onTap: () => Navigator.pop(context, item),
                       ),
                   ],

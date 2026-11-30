@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 import 'package:settings/settings.dart';
 import 'package:shared_localizations/shared_localizations.dart';
 
@@ -8,7 +9,7 @@ void showConsentDialog(BuildContext context, SettingsBloc settingsBloc) {
     context: context,
     barrierDismissible: false,
     builder: (dialogContext) => AlertDialog(
-      icon: Icon(Icons.privacy_tip_outlined, size: 32),
+      icon: AppIcon(AppIcons.privacy, size: 32),
       title: Text(l10n?.helpUsImprove ?? 'Help Us Improve'),
       content: Text(
         l10n?.consentDialogDescription ??

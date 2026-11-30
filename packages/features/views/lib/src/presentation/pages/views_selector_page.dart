@@ -45,7 +45,7 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
           label: l10n?.viewsCalendarGroup,
           children: [
             AppRow(
-              icon: Icons.calendar_view_month,
+              icon: AppIcons.monthView,
               iconColor: const Color(0xFF2F5BEA),
               title: l10n?.year_view ?? 'Year View',
               subtitle:
@@ -60,7 +60,7 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
               },
             ),
             AppRow(
-              icon: Icons.calendar_view_week,
+              icon: AppIcons.weekView,
               iconColor: const Color(0xFF16A3B0),
               title: l10n?.week_view ?? 'Week View',
               subtitle:
@@ -74,7 +74,7 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
             ),
             AppRow(
               key: const ValueKey('views-myanmar-month-row'),
-              icon: Icons.brightness_3_outlined,
+              icon: AppIcons.moon,
               iconColor: const Color(0xFFB7700B),
               title: l10n?.viewsMyanmarMonth ?? 'Myanmar Month',
               subtitle:
@@ -87,7 +87,7 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
             ),
             AppRow(
               key: const ValueKey('views-agenda-row'),
-              icon: Icons.view_agenda_outlined,
+              icon: AppIcons.agenda,
               iconColor: const Color(0xFF0E8C88),
               title: l10n?.viewsAgenda ?? 'Agenda',
               subtitle:
@@ -98,7 +98,7 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
                   context.go('${RoutePaths.views}/${RoutePaths.agendaView}'),
             ),
             AppRow(
-              icon: Icons.calendar_today,
+              icon: AppIcons.calendar,
               iconColor: const Color(0xFF8E6CEF),
               title: l10n?.day_view ?? 'Day View',
               subtitle:
@@ -108,7 +108,7 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
             ),
             AppRow(
               key: const ValueKey('views-lent'),
-              icon: Icons.brightness_3_outlined,
+              icon: AppIcons.moon,
               iconColor: context.tokens.sabbath,
               title: l10n?.lentTitle ?? 'Buddhist Lent',
               subtitle: l10n?.lentViewsSubtitle,
@@ -117,7 +117,7 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
             ),
             AppRow(
               key: const ValueKey('views-people'),
-              icon: Icons.cake_outlined,
+              icon: AppIcons.cake,
               iconColor: birthdayColor,
               title: l10n?.peopleTitle ?? 'People',
               subtitle: l10n?.peopleViewsSubtitle,
@@ -127,7 +127,7 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
             ),
             AppRow(
               key: const ValueKey('views-merit'),
-              icon: Icons.spa_outlined,
+              icon: AppIcons.merit,
               iconColor: const Color(0xFFD4881C),
               title: l10n?.meritDiaryTitle ?? 'Merit diary',
               subtitle: l10n?.meritViewsSubtitle,
@@ -137,7 +137,7 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
             ),
             AppRow(
               key: const ValueKey('views-notes'),
-              icon: Icons.sticky_note_2_outlined,
+              icon: AppIcons.note,
               iconColor: const Color(0xFFE0A21B),
               title: l10n?.notesTitle ?? 'Notes',
               subtitle: l10n?.notesViewsSubtitle,
@@ -153,7 +153,7 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
           children: [
             AppRow(
               key: const ValueKey('views-holidays'),
-              icon: Icons.star_rounded,
+              icon: AppIcons.starFilled,
               iconColor: const Color(0xFFE5383B),
               title: l10n?.holidays ?? 'Holidays',
               subtitle: l10n?.holidaysViewsSubtitle,
@@ -163,7 +163,7 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
             ),
             AppRow(
               key: const ValueKey('views-good-days'),
-              icon: Icons.auto_awesome_rounded,
+              icon: AppIcons.sparkles,
               iconColor: const Color(0xFF2F9E5B),
               title: l10n?.goodDaysTitle ?? 'Good days',
               subtitle: l10n?.goodDaysViewsSubtitle,

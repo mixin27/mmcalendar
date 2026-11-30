@@ -491,8 +491,8 @@ class FocusWeekPanel extends StatelessWidget {
                         ],
                       ),
                     ),
-                    Icon(
-                      Icons.chevron_right_rounded,
+                    AppIcon(
+                      AppIcons.chevronRight,
                       size: 20,
                       color: colors.tertiaryLabel,
                     ),
@@ -922,7 +922,11 @@ class HeroDayCard extends StatelessWidget {
                 const SizedBox(height: 8),
                 Row(
                   children: [
-                    Icon(Icons.star_rounded, size: 14, color: colors.holiday),
+                    AppIcon(
+                      AppIcons.starFilled,
+                      size: 14,
+                      color: colors.holiday,
+                    ),
                     const SizedBox(width: 6),
                     Expanded(
                       child: Text(

@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/foundation.dart' show defaultTargetPlatform, listEquals;
 
@@ -297,7 +298,7 @@ abstract final class CalendarStudioTheme {
       actionIconTheme: clear
           ? ActionIconThemeData(
               backButtonIconBuilder: (_) =>
-                  const Icon(Icons.arrow_back_ios_new_rounded, size: 21),
+                  const AppIcon(AppIcons.backChevron, size: 21),
             )
           : null,
       appBarTheme: AppBarTheme(

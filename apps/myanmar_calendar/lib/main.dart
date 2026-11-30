@@ -17,7 +17,8 @@ import 'package:integrations_firebase/integrations_firebase.dart';
 import 'package:settings/settings.dart' show SkyLocationStore;
 import 'package:shared_core/shared_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:shared_ui_kit/shared_ui_kit.dart' show AppTextStyles;
+import 'package:shared_ui_kit/shared_ui_kit.dart'
+    show AppIcon, AppIcons, AppTextStyles;
 import 'package:workmanager/workmanager.dart';
 import 'package:timezone/data/latest.dart' as tz;
 
@@ -364,7 +365,7 @@ class ErrorBoundary extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              const Icon(Icons.error_outline, size: 64, color: Colors.red),
+              const AppIcon(AppIcons.error, size: 64, color: Colors.red),
               const SizedBox(height: 16),
               const Text(
                 'Oops! Something went wrong',

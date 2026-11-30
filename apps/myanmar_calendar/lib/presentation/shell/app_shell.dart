@@ -31,28 +31,28 @@ class AppShell extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     return [
       AppNavDestination(
-        icon: Icons.calendar_today_outlined,
-        selectedIcon: Icons.calendar_today,
+        icon: AppIcons.calendar,
+        selectedIcon: AppIcons.calendar,
         label: l10n?.home ?? 'Home',
       ),
       AppNavDestination(
-        icon: Icons.grid_view_outlined,
-        selectedIcon: Icons.grid_view_rounded,
+        icon: AppIcons.grid,
+        selectedIcon: AppIcons.grid,
         label: l10n?.views ?? 'Views',
       ),
       AppNavDestination(
-        icon: Icons.swap_horiz_rounded,
-        selectedIcon: Icons.swap_horiz_rounded,
+        icon: AppIcons.swap,
+        selectedIcon: AppIcons.swap,
         label: l10n?.converter ?? 'Converter',
       ),
       AppNavDestination(
-        icon: Icons.event_outlined,
-        selectedIcon: Icons.event,
+        icon: AppIcons.eventList,
+        selectedIcon: AppIcons.eventList,
         label: l10n?.events ?? 'Events',
       ),
       AppNavDestination(
-        icon: Icons.settings_outlined,
-        selectedIcon: Icons.settings,
+        icon: AppIcons.settings,
+        selectedIcon: AppIcons.settings,
         label: l10n?.settings ?? 'Settings',
       ),
     ];

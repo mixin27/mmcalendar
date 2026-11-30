@@ -2,6 +2,7 @@ import 'dart:ui' show ImageFilter;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../app_icons.dart';
 import '../app_tokens.dart';
 
 @immutable
@@ -12,9 +13,13 @@ class AppNavDestination {
     required this.label,
   });
 
-  final IconData icon;
-  final IconData selectedIcon;
+  final AppIconData icon;
+  final AppIconData selectedIcon;
   final String label;
+
+  /// The selected tab's line width, bolder than Hugeicons' 1.5 so the
+  /// current tab stands out beyond its colour.
+  static const double selectedStroke = 2.1;
 }
 
 /// The bottom tab bar on phones.
@@ -44,8 +49,11 @@ class AppNavBar extends StatelessWidget {
         destinations: [
           for (final d in destinations)
             NavigationDestination(
-              icon: Icon(d.icon),
-              selectedIcon: Icon(d.selectedIcon),
+              icon: AppIcon(d.icon),
+              selectedIcon: AppIcon(
+                d.selectedIcon,
+                strokeWidth: AppNavDestination.selectedStroke,
+              ),
               label: d.label,
             ),
         ],
@@ -109,9 +117,10 @@ class _ClearTab extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(
+            AppIcon(
               selected ? destination.selectedIcon : destination.icon,
               size: 25,
+              strokeWidth: selected ? AppNavDestination.selectedStroke : null,
               color: color,
             ),
             const SizedBox(height: 2),
@@ -173,8 +182,11 @@ class AppNavRail extends StatelessWidget {
         destinations: [
           for (final d in destinations)
             NavigationRailDestination(
-              icon: Icon(d.icon),
-              selectedIcon: Icon(d.selectedIcon),
+              icon: AppIcon(d.icon),
+              selectedIcon: AppIcon(
+                d.selectedIcon,
+                strokeWidth: AppNavDestination.selectedStroke,
+              ),
               label: Text(d.label),
             ),
         ],
@@ -227,8 +239,9 @@ class _SidebarItem extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = context.tokens;
     final color = selected ? t.accent : t.label;
-    final icon = Icon(
+    final icon = AppIcon(
       selected ? destination.selectedIcon : destination.icon,
+      strokeWidth: selected ? AppNavDestination.selectedStroke : null,
       color: color,
       size: 22,
     );

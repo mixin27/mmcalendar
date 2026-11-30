@@ -119,7 +119,7 @@ class CalendarHeader extends StatelessWidget {
           if (onSearchTap != null)
             IconButton(
               key: const ValueKey('calendar-search'),
-              icon: const Icon(Icons.search_rounded),
+              icon: const AppIcon(AppIcons.search),
               onPressed: onSearchTap,
               color: colors.primary,
               visualDensity: VisualDensity.compact,
@@ -127,7 +127,7 @@ class CalendarHeader extends StatelessWidget {
             ),
           if (onStudioTap != null)
             IconButton(
-              icon: const Icon(Icons.edit_calendar_outlined),
+              icon: const AppIcon(AppIcons.studio),
               onPressed: onStudioTap,
               color: colors.primary,
               visualDensity: VisualDensity.compact,
@@ -261,7 +261,7 @@ class _Title extends StatelessWidget {
             ),
           ),
         ),
-        Icon(Icons.keyboard_arrow_down_rounded, size: 22, color: arrowColor),
+        AppIcon(AppIcons.expand, size: 22, color: arrowColor),
       ],
     ),
   );
@@ -285,18 +285,19 @@ class _MonthStepper extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = context.tokens;
     final colors = CalendarColors.of(context);
-    Widget button(IconData icon, VoidCallback onTap, String label) => Tooltip(
-      message: label,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(10),
-        child: SizedBox(
-          width: 36,
-          height: 34,
-          child: Icon(icon, size: 22, color: colors.accent),
-        ),
-      ),
-    );
+    Widget button(AppIconData icon, VoidCallback onTap, String label) =>
+        Tooltip(
+          message: label,
+          child: InkWell(
+            onTap: onTap,
+            borderRadius: BorderRadius.circular(10),
+            child: SizedBox(
+              width: 36,
+              height: 34,
+              child: AppIcon(icon, size: 22, color: colors.accent),
+            ),
+          ),
+        );
     return Container(
       decoration: BoxDecoration(
         color: t.isClear ? colors.fill : null,
@@ -305,8 +306,8 @@ class _MonthStepper extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          button(Icons.chevron_left_rounded, onPrevious, previousLabel),
-          button(Icons.chevron_right_rounded, onNext, nextLabel),
+          button(AppIcons.chevronLeft, onPrevious, previousLabel),
+          button(AppIcons.chevronRight, onNext, nextLabel),
         ],
       ),
     );

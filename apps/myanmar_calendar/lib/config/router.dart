@@ -1,4 +1,5 @@
 import 'package:calendar/calendar.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 import 'package:calendar_studio/calendar_studio.dart';
 import 'package:converter/converter.dart';
 import 'package:shared_core/shared_core.dart';
@@ -428,7 +429,7 @@ final GoRouter router = GoRouter(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              const Icon(Icons.error_outline, size: 64, color: Colors.red),
+              const AppIcon(AppIcons.error, size: 64, color: Colors.red),
               const SizedBox(height: 16),
               Text(
                 l10n?.pageNotFound ?? 'Page not found',

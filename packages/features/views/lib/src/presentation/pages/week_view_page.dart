@@ -85,17 +85,17 @@ class _WeekViewPageState extends State<WeekViewPage>
           previousTitle: l10n?.views ?? 'Views',
           actions: [
             IconButton(
-              icon: const Icon(Icons.chevron_left_rounded),
+              icon: const AppIcon(AppIcons.chevronLeft),
               tooltip: l10n?.viewsPreviousWeek ?? 'Previous Week',
               onPressed: () => go(const NavigateWeekPrevious()),
             ),
             IconButton(
-              icon: const Icon(Icons.today_outlined),
+              icon: const AppIcon(AppIcons.today),
               tooltip: l10n?.viewsThisWeek ?? 'This Week',
               onPressed: () => go(LoadWeekView(DateTime.now())),
             ),
             IconButton(
-              icon: const Icon(Icons.chevron_right_rounded),
+              icon: const AppIcon(AppIcons.chevronRight),
               tooltip: l10n?.viewsNextWeek ?? 'Next Week',
               onPressed: () => go(const NavigateWeekNext()),
             ),
@@ -222,8 +222,8 @@ class _WeekViewPageState extends State<WeekViewPage>
                 color: context.colorScheme.errorContainer,
                 shape: BoxShape.circle,
               ),
-              child: Icon(
-                Icons.error_outline,
+              child: AppIcon(
+                AppIcons.error,
                 size: 48,
                 color: context.colorScheme.error,
               ),
@@ -248,7 +248,7 @@ class _WeekViewPageState extends State<WeekViewPage>
               onPressed: () {
                 context.read<ViewsBloc>().add(LoadWeekView(DateTime.now()));
               },
-              icon: const Icon(Icons.refresh),
+              icon: const AppIcon(AppIcons.refresh),
               label: Text(l10n?.tryAgain ?? 'Try Again'),
             ),
           ],

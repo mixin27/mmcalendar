@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 import 'package:shared_localizations/shared_localizations.dart';
 import 'package:flutter/services.dart';
 
@@ -36,8 +37,8 @@ class CopyableInfoRow extends StatelessWidget {
         child: Row(
           children: [
             Expanded(child: child),
-            Icon(
-              Icons.copy,
+            AppIcon(
+              AppIcons.copy,
               size: 16,
               color: Theme.of(context).colorScheme.onSurfaceVariant,
             ),

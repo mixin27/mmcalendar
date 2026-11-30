@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 
 import '../../../models/calendar_studio_document.dart';
 import '../../../models/calendar_studio_types.dart';
@@ -37,7 +38,7 @@ Widget? _applyAll(CalendarStudioBlock block, StudioInspectorHost host) {
     child: OutlinedButton.icon(
       key: const ValueKey('studio-apply-style-all'),
       onPressed: () => apply(block),
-      icon: const Icon(Icons.library_add_check_outlined),
+      icon: const AppIcon(AppIcons.selectMany),
       label: const Text(StudioStrings.applyToAllMonths),
     ),
   );
@@ -359,9 +360,9 @@ class StudioLegendInspector extends StatelessWidget {
               label: StudioStrings.align,
               child: StudioSegmented<String>(
                 segments: const [
-                  ('left', null, Icons.format_align_left),
-                  ('center', null, Icons.format_align_center),
-                  ('right', null, Icons.format_align_right),
+                  ('left', null, AppIcons.textLeft),
+                  ('center', null, AppIcons.textCenter),
+                  ('right', null, AppIcons.textRight),
                 ],
                 value: block.style['align'] as String? ?? 'left',
                 onChanged: (v) => host.setStyle(block, 'align', v),

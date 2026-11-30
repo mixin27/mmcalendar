@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 
 import '../../models/calendar_studio_document.dart';
 import '../../models/calendar_studio_project_theme.dart';
@@ -25,7 +26,7 @@ class StudioAddItem {
   final String id;
   final String label;
   final String? subtitle;
-  final IconData? icon;
+  final AppIconData? icon;
   final CalendarStudioBlockType type;
   final StudioRect? bounds;
   final Map<String, Object?> content;
@@ -40,19 +41,19 @@ enum StudioAddTab { text, elements, images, calendar, recent }
 /// Every item, coloured from the project theme.
 abstract final class StudioAddCatalog {
   static const _shapes = [
-    ('rectangle', StudioStrings.rectangle, Icons.rectangle_outlined),
-    ('rounded', StudioStrings.rounded, Icons.crop_16_9_rounded),
-    ('circle', StudioStrings.circle, Icons.circle_outlined),
-    ('oval', StudioStrings.oval, Icons.circle_outlined),
-    ('triangle', StudioStrings.triangle, Icons.change_history),
-    ('diamond', StudioStrings.diamond, Icons.diamond_outlined),
-    ('pentagon', StudioStrings.pentagon, Icons.pentagon_outlined),
-    ('hexagon', StudioStrings.hexagon, Icons.hexagon_outlined),
-    ('octagon', StudioStrings.octagon, Icons.stop_outlined),
-    ('star', StudioStrings.star, Icons.star_outline),
-    ('heart', StudioStrings.heart, Icons.favorite_border),
-    ('arrow', StudioStrings.arrow, Icons.arrow_forward),
-    ('line', StudioStrings.line, Icons.horizontal_rule),
+    ('rectangle', StudioStrings.rectangle, AppIcons.rectangle),
+    ('rounded', StudioStrings.rounded, AppIcons.rectangle),
+    ('circle', StudioStrings.circle, AppIcons.circle),
+    ('oval', StudioStrings.oval, AppIcons.circle),
+    ('triangle', StudioStrings.triangle, AppIcons.triangle),
+    ('diamond', StudioStrings.diamond, AppIcons.diamond),
+    ('pentagon', StudioStrings.pentagon, AppIcons.pentagon),
+    ('hexagon', StudioStrings.hexagon, AppIcons.hexagon),
+    ('octagon', StudioStrings.octagon, AppIcons.octagon),
+    ('star', StudioStrings.star, AppIcons.star),
+    ('heart', StudioStrings.heart, AppIcons.heart),
+    ('arrow', StudioStrings.arrow, AppIcons.arrowRight),
+    ('line', StudioStrings.line, AppIcons.line),
   ];
 
   static const emojis = [
@@ -141,7 +142,7 @@ abstract final class StudioAddCatalog {
       id: 'image',
       label: StudioStrings.photoFromYourGallery,
       subtitle: StudioStrings.photoHint,
-      icon: Icons.image_outlined,
+      icon: AppIcons.image,
       type: CalendarStudioBlockType.image,
       pick: true,
     ),
@@ -149,7 +150,7 @@ abstract final class StudioAddCatalog {
       id: 'logo',
       label: StudioStrings.logo,
       subtitle: StudioStrings.yourBrandMark,
-      icon: Icons.verified_outlined,
+      icon: AppIcons.verified,
       type: CalendarStudioBlockType.logo,
       pick: true,
     ),
@@ -171,7 +172,7 @@ abstract final class StudioAddCatalog {
       id: 'mini-$label',
       label: StudioStrings.miniMonth(label),
       subtitle: StudioStrings.miniMonthHint(StudioStrings.months[month - 1]),
-      icon: Icons.calendar_view_month_outlined,
+      icon: AppIcons.monthView,
       type: CalendarStudioBlockType.calendarGrid,
       bounds: StudioRect(left: left, top: .06, width: .26, height: .18),
       content: {'mini': true, 'calendarStyle': 'standard', 'month': month},
@@ -182,7 +183,7 @@ abstract final class StudioAddCatalog {
         id: 'grid',
         label: StudioStrings.calendarGrid,
         subtitle: StudioStrings.calendarGridHint,
-        icon: Icons.calendar_month_outlined,
+        icon: AppIcons.calendarMonth,
         type: CalendarStudioBlockType.calendarGrid,
         bounds: const StudioRect(left: .06, top: .45, width: .88, height: .42),
         content: const {'calendarStyle': 'standard'},
@@ -194,7 +195,7 @@ abstract final class StudioAddCatalog {
         id: 'events',
         label: StudioStrings.eventList,
         subtitle: StudioStrings.eventListHint,
-        icon: Icons.event_note_outlined,
+        icon: AppIcons.eventNote,
         type: CalendarStudioBlockType.eventList,
         bounds: const StudioRect(left: .06, top: .72, width: .5, height: .2),
         content: const {'title': 'This month'},
@@ -210,7 +211,7 @@ abstract final class StudioAddCatalog {
         id: 'legend',
         label: StudioStrings.holidayLegend,
         subtitle: StudioStrings.legendHint,
-        icon: Icons.label_outline,
+        icon: AppIcons.label,
         type: CalendarStudioBlockType.holidayLegend,
         bounds: const StudioRect(left: .06, top: .92, width: .88, height: .04),
         content: const {'kind': 'themed'},
@@ -300,7 +301,7 @@ class _CalendarStudioAddPanelState extends State<CalendarStudioAddPanel>
                   IconButton(
                     tooltip: StudioStrings.close,
                     onPressed: close,
-                    icon: const Icon(Icons.close),
+                    icon: const AppIcon(AppIcons.close),
                   ),
               ],
             ),
@@ -389,7 +390,7 @@ class _CalendarStudioAddPanelState extends State<CalendarStudioAddPanel>
           labelText: StudioStrings.emojiField,
           suffixIcon: IconButton(
             onPressed: _addTypedEmoji,
-            icon: const Icon(Icons.add_circle_outline),
+            icon: const AppIcon(AppIcons.addCircle),
           ),
         ),
         onSubmitted: (_) => _addTypedEmoji(),
@@ -464,8 +465,11 @@ class _CalendarStudioAddPanelState extends State<CalendarStudioAddPanel>
         const SizedBox(height: 8),
         grid(
           StudioAddCatalog.shapes(theme),
-          (item) =>
-              Icon(item.icon, size: 30, color: Color(theme.color('primary'))),
+          (item) => AppIcon(
+            item.icon,
+            size: 30,
+            color: Color(theme.color('primary')),
+          ),
         ),
         const SizedBox(height: 16),
         Text(
@@ -493,7 +497,7 @@ class _CalendarStudioAddPanelState extends State<CalendarStudioAddPanel>
                     style: item.style,
                   ),
                 ) ??
-                Icon(Icons.spa_outlined, color: tokens.gold),
+                AppIcon(AppIcons.merit, color: tokens.gold),
           ),
         ),
       ],
@@ -522,7 +526,7 @@ class _CalendarStudioAddPanelState extends State<CalendarStudioAddPanel>
                     ),
                     child: item.icon == null
                         ? Center(child: Text(item.label.characters.first))
-                        : Icon(item.icon),
+                        : AppIcon(item.icon),
                   ),
                   const SizedBox(width: 12),
                   Expanded(

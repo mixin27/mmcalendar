@@ -257,7 +257,7 @@ class _SettingsCalendarGridPageState extends State<SettingsCalendarGridPage> {
         children: [
           AppRow.toggle(
             key: const ValueKey('grid-theme-motif'),
-            icon: Icons.auto_awesome_outlined,
+            icon: AppIcons.sparkles,
             iconColor: SettingsIconColors.indigo,
             title: l10n.settingsGridShowMotif,
             value: settings.showGridMotif,
@@ -351,11 +351,7 @@ class _GridChoice extends StatelessWidget {
                       ),
                     if (selected) const SizedBox(width: 4),
                     if (selected)
-                      Icon(
-                        Icons.check_circle_rounded,
-                        size: 18,
-                        color: t.accent,
-                      ),
+                      AppIcon(AppIcons.checkCircle, size: 18, color: t.accent),
                   ],
                 ),
                 Text(

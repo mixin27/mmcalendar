@@ -284,7 +284,7 @@ class WhatsNewArt extends StatelessWidget {
           Positioned(
             right: -18,
             bottom: -18,
-            child: Icon(
+            child: AppIcon(
               item.icon,
               size: height * .75,
               color: c.withValues(alpha: .10),
@@ -305,7 +305,7 @@ class WhatsNewArt extends StatelessWidget {
                   ),
                 ],
               ),
-              child: Icon(item.icon, size: 38, color: Colors.white),
+              child: AppIcon(item.icon, size: 38, color: Colors.white),
             ),
           ),
         ],

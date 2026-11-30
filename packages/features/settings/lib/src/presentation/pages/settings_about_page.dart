@@ -75,7 +75,7 @@ class _SettingsAboutPageState extends State<SettingsAboutPage> {
                   width: 72,
                   height: 72,
                   color: t.accent,
-                  child: Icon(Icons.calendar_month, color: t.onAccent),
+                  child: AppIcon(AppIcons.calendarMonth, color: t.onAccent),
                 ),
               ),
             ),
@@ -94,7 +94,7 @@ class _SettingsAboutPageState extends State<SettingsAboutPage> {
           children: [
             AppRow(
               key: const ValueKey('about-whats-new'),
-              icon: Icons.auto_awesome_outlined,
+              icon: AppIcons.sparkles,
               iconColor: SettingsIconColors.blue,
               title: l10n?.whatsNewTitle ?? "What's new",
               chevron: true,
@@ -102,7 +102,7 @@ class _SettingsAboutPageState extends State<SettingsAboutPage> {
             ),
             if (!(kIsWeb || kIsWasm))
               AppRow(
-                icon: Icons.system_update_alt_outlined,
+                icon: AppIcons.update,
                 iconColor: SettingsIconColors.blue,
                 title: l10n?.appUpdates ?? 'App Updates',
                 chevron: true,
@@ -111,14 +111,14 @@ class _SettingsAboutPageState extends State<SettingsAboutPage> {
                 ).go('${RoutePaths.settings}/${RoutePaths.appUpdate}'),
               ),
             AppRow(
-              icon: Icons.description_outlined,
+              icon: AppIcons.document,
               iconColor: SettingsIconColors.gray,
               title: l10n?.openSourceLicenses ?? 'Open Source Licenses',
               chevron: true,
               onTap: () => showLicensePage(context: context),
             ),
             AppRow(
-              icon: Icons.privacy_tip_outlined,
+              icon: AppIcons.privacy,
               iconColor: SettingsIconColors.gray,
               title: l10n?.privacyPolicy ?? 'Privacy policy',
               chevron: true,

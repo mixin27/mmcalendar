@@ -99,7 +99,7 @@ class _SharedEventPageState extends State<SharedEventPage> {
             child: Column(
               key: const ValueKey('shared-event-invalid'),
               children: [
-                Icon(Icons.link_off_rounded, size: 44, color: t.tertiaryLabel),
+                AppIcon(AppIcons.unlink, size: 44, color: t.tertiaryLabel),
                 const SizedBox(height: 12),
                 Text(
                   l10n.sharedEventInvalid,
@@ -176,7 +176,7 @@ class _SharedEventPageState extends State<SharedEventPage> {
             if (rule != null)
               AppRow(
                 key: const ValueKey('shared-event-repeat'),
-                icon: Icons.repeat,
+                icon: AppIcons.repeat,
                 iconColor: const Color(0xFF8E8E93),
                 title: l10n.repeat,
                 subtitle:
@@ -185,14 +185,14 @@ class _SharedEventPageState extends State<SharedEventPage> {
               ),
             if (event.location case final place?)
               AppRow(
-                icon: Icons.location_on_outlined,
+                icon: AppIcons.place,
                 iconColor: const Color(0xFF1F9D63),
                 title: l10n.location,
                 subtitle: place,
               ),
             if (event.categoryName case final category?)
               AppRow(
-                icon: Icons.sell_outlined,
+                icon: AppIcons.label,
                 iconColor: const Color(0xFF8E6CEF),
                 title: l10n.category,
                 value: category,
@@ -202,7 +202,7 @@ class _SharedEventPageState extends State<SharedEventPage> {
         AppButton(
           key: const ValueKey('shared-event-add'),
           label: l10n.sharedEventAdd,
-          icon: Icons.add_rounded,
+          icon: AppIcons.add,
           onPressed: _saving ? null : _add,
         ),
       ],

@@ -120,7 +120,7 @@ class _EventFormPageState extends State<EventFormPage> {
                           : (isNew
                                 ? (l10n?.eventsCreateEvent ?? 'Create Event')
                                 : (l10n?.eventsSaveChanges ?? 'Save Changes')),
-                      icon: Icons.check,
+                      icon: AppIcons.check,
                       onPressed: canSave ? _submitForm : null,
                     ),
                 ],
@@ -169,7 +169,7 @@ class _EventFormPageState extends State<EventFormPage> {
           if (onDates)
             AppRow(
               key: const ValueKey('event-form-dates'),
-              icon: Icons.event,
+              icon: AppIcons.event,
               iconColor: t.holiday,
               title: l10n?.date ?? 'Date',
               value: repeatSummary(context, state.recurrenceRule),
@@ -178,7 +178,7 @@ class _EventFormPageState extends State<EventFormPage> {
             )
           else ...[
             AppRow(
-              icon: Icons.event,
+              icon: AppIcons.event,
               iconColor: t.holiday,
               title: l10n?.date ?? 'Date',
               value:
@@ -189,7 +189,7 @@ class _EventFormPageState extends State<EventFormPage> {
             ),
             AppRow(
               key: const ValueKey('event-form-add-dates'),
-              icon: Icons.add,
+              icon: AppIcons.add,
               iconColor: t.accent,
               title: l10n?.eventsAddMoreDates ?? 'Add more dates',
               tone: AppRowTone.accent,
@@ -197,7 +197,7 @@ class _EventFormPageState extends State<EventFormPage> {
             ),
           ],
           AppRow.toggle(
-            icon: Icons.schedule,
+            icon: AppIcons.clock,
             iconColor: t.accent,
             title: l10n?.allDay ?? 'All day',
             value: state.isAllDay,
@@ -205,7 +205,7 @@ class _EventFormPageState extends State<EventFormPage> {
           ),
           if (!state.isAllDay)
             AppRow(
-              icon: Icons.access_time,
+              icon: AppIcons.clock,
               iconColor: t.accent,
               title: l10n?.time ?? 'Time',
               // With a time for each day, the repeat sheet holds the times.
@@ -235,7 +235,7 @@ class _EventFormPageState extends State<EventFormPage> {
                       for (final category in categories.categories)
                         AppChip(
                           label: category.name,
-                          icon: Icons.circle,
+                          icon: AppIcons.circleFilled,
                           selected: category.id == state.category.id,
                           onSelected: (_) =>
                               bloc.add(UpdateEventCategory(category)),
@@ -262,11 +262,11 @@ class _EventFormPageState extends State<EventFormPage> {
           FormFieldRow(
             controller: _locationController,
             hint: l10n?.location ?? 'Location',
-            icon: Icons.location_on_outlined,
+            icon: AppIcons.place,
             onChanged: (v) => bloc.add(UpdateEventLocation(v)),
           ),
           AppRow(
-            icon: Icons.repeat,
+            icon: AppIcons.repeat,
             iconColor: const Color(0xFF8E8E93),
             key: const ValueKey('event-form-repeat'),
             title: l10n?.repeat ?? 'Repeat',
@@ -285,11 +285,11 @@ class _EventFormPageState extends State<EventFormPage> {
         children: [
           for (final (index, notification) in state.notifications.indexed)
             AppRow(
-              icon: Icons.notifications_none_rounded,
+              icon: AppIcons.bell,
               iconColor: t.holiday,
               title: notification.displayName,
               trailing: IconButton(
-                icon: const Icon(Icons.remove_circle_outline),
+                icon: const AppIcon(AppIcons.removeCircle),
                 color: t.holiday,
                 tooltip: l10n?.eventsRemoveReminder ?? 'Remove reminder',
                 onPressed: () => bloc.add(RemoveNotification(index)),
@@ -308,7 +308,7 @@ class _EventFormPageState extends State<EventFormPage> {
           FormFieldRow(
             controller: _tagController,
             hint: l10n?.eventsAddTagHint ?? 'Add a tag and press return',
-            icon: Icons.sell_outlined,
+            icon: AppIcons.label,
             onSubmitted: (value) {
               if (value.trim().isEmpty) return;
               bloc.add(AddTag(value.trim()));

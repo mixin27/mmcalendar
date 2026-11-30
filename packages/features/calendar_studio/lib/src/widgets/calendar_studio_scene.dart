@@ -1,4 +1,5 @@
 import 'dart:ui' as ui;
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 import 'dart:math';
 
 import 'package:flutter/foundation.dart' show listEquals;
@@ -8,7 +9,6 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:myanmar_calendar_dart/myanmar_calendar_dart.dart'
     show TranslationService;
-import 'package:shared_moon/shared_moon.dart';
 
 import '../models/calendar_studio_document.dart';
 import '../models/calendar_studio_types.dart';
@@ -432,7 +432,7 @@ class CalendarStudioScene extends StatelessWidget {
                   child: _HandleDot(
                     color: color,
                     size: 22,
-                    icon: Icons.rotate_right,
+                    icon: AppIcons.rotate,
                   ),
                 ),
               ),
@@ -549,7 +549,7 @@ class CalendarStudioScene extends StatelessWidget {
               dataProvider: dataProvider,
               resolvedDays: _resolvedDaysFor(block),
             )
-          : const _ListBlock(icon: Icons.event_outlined, label: 'My events'),
+          : const _ListBlock(icon: AppIcons.event, label: 'My events'),
     CalendarStudioBlockType.holidayLegend =>
       block.content['kind'] == 'themed'
           ? StudioThemedLegend(
@@ -795,7 +795,7 @@ class _HandleDot extends StatelessWidget {
   const _HandleDot({required this.color, required this.size, this.icon});
   final Color color;
   final double size;
-  final IconData? icon;
+  final AppIconData? icon;
 
   @override
   Widget build(BuildContext context) => Container(
@@ -807,7 +807,7 @@ class _HandleDot extends StatelessWidget {
       border: Border.all(color: color, width: 2),
       boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 3)],
     ),
-    child: icon == null ? null : Icon(icon, size: size * .62, color: color),
+    child: icon == null ? null : AppIcon(icon, size: size * .62, color: color),
   );
 }
 
@@ -1177,7 +1177,7 @@ class _AssetImageBlockState extends State<_AssetImageBlock> {
         color: const Color(0xFFE1E8E4),
         borderRadius: BorderRadius.circular(8),
       ),
-      child: const Center(child: Icon(Icons.image_outlined)),
+      child: const Center(child: AppIcon(AppIcons.image)),
     );
   }
 }
@@ -1389,7 +1389,7 @@ class _TemplateDecoration extends StatelessWidget {
     _ =>
       CalendarStudioDecorations.build(block) ??
           const Center(
-            child: Icon(Icons.spa_outlined, color: Color(0xFFB98A25)),
+            child: AppIcon(AppIcons.merit, color: Color(0xFFB98A25)),
           ),
   };
 }
@@ -1750,12 +1750,12 @@ String _myanmarNumber(Object value) => value.toString().replaceAllMapped(
 
 class _ListBlock extends StatelessWidget {
   const _ListBlock({required this.icon, required this.label});
-  final IconData icon;
+  final AppIconData icon;
   final String label;
   @override
   Widget build(BuildContext context) => Row(
     children: [
-      Icon(icon, size: 16),
+      AppIcon(icon, size: 16),
       const SizedBox(width: 5),
       Expanded(child: Text(label, style: const TextStyle(fontSize: 11))),
     ],
@@ -2322,26 +2322,26 @@ class _SelectionActions extends StatelessWidget {
     child: Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        _button(Icons.copy_outlined, 'Duplicate', onDuplicate),
+        _button(AppIcons.copy, 'Duplicate', onDuplicate),
         _button(
-          locked ? Icons.lock_outline : Icons.lock_open_outlined,
+          locked ? AppIcons.lock : AppIcons.unlock,
           locked ? 'Unlock' : 'Lock',
           onToggleLock,
         ),
         _button(
-          visible ? Icons.visibility_outlined : Icons.visibility_off_outlined,
+          visible ? AppIcons.show : AppIcons.hide,
           visible ? 'Hide' : 'Show',
           onToggleVisibility,
         ),
-        if (onMove != null) _button(Icons.open_with_outlined, 'Move', onMove!),
+        if (onMove != null) _button(AppIcons.move, 'Move', onMove!),
         Container(width: 1, height: 20, color: const Color(0xFFD5DEDA)),
-        _button(Icons.delete_outline, 'Delete', onDelete, destructive: true),
+        _button(AppIcons.delete, 'Delete', onDelete, destructive: true),
       ],
     ),
   );
 
   Widget _button(
-    IconData icon,
+    AppIconData icon,
     String tooltip,
     VoidCallback onPressed, {
     bool destructive = false,
@@ -2351,7 +2351,7 @@ class _SelectionActions extends StatelessWidget {
     iconSize: 18,
     color: destructive ? const Color(0xFFC0352B) : const Color(0xFF15201D),
     onPressed: onPressed,
-    icon: Icon(icon),
+    icon: AppIcon(icon),
   );
 }
 

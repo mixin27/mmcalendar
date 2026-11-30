@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import '../../app/watch_icons.dart';
 import 'package:myanmar_calendar_wear/app/watch_colors.dart';
 import 'package:myanmar_calendar_wear/features/home/watch_strings.dart';
 import 'package:shared_localizations/shared_localizations.dart';
@@ -109,8 +110,8 @@ class ComingUpPage extends StatelessWidget {
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      const Icon(
-                        Icons.language_rounded,
+                      const WatchIcon(
+                        WatchIcons.globe,
                         size: 15,
                         color: WatchColors.accent,
                       ),
@@ -147,11 +148,11 @@ class _UpcomingTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final (icon, color) = switch (item.kind) {
-      'holiday' => (Icons.star_rounded, WatchColors.holiday),
-      'sabbath' => (Icons.brightness_3_rounded, WatchColors.sabbath),
-      'fullMoon' => (Icons.circle, WatchColors.moon),
-      'newMoon' => (Icons.circle_outlined, WatchColors.moon),
-      _ => (Icons.event_rounded, WatchColors.accent),
+      'holiday' => (WatchIcons.starFilled, WatchColors.holiday),
+      'sabbath' => (WatchIcons.moon, WatchColors.sabbath),
+      'fullMoon' => (WatchIcons.circleFilled, WatchColors.moon),
+      'newMoon' => (WatchIcons.circle, WatchColors.moon),
+      _ => (WatchIcons.event, WatchColors.accent),
     };
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
@@ -161,7 +162,7 @@ class _UpcomingTile extends StatelessWidget {
       ),
       child: Row(
         children: [
-          Icon(icon, size: 16, color: color),
+          WatchIcon(icon, size: 16, color: color),
           const SizedBox(width: 10),
           Expanded(
             child: Column(

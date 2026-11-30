@@ -56,7 +56,7 @@ class PeoplePage extends StatelessWidget {
             IconButton(
               key: const ValueKey('people-add'),
               tooltip: l10n.peopleAdd,
-              icon: const Icon(Icons.person_add_alt_1_outlined),
+              icon: const AppIcon(AppIcons.personAdd),
               onPressed: add,
             ),
           ],
@@ -67,7 +67,7 @@ class PeoplePage extends StatelessWidget {
                 children: [
                   AppRow(
                     key: const ValueKey('people-add-first'),
-                    icon: Icons.cake_outlined,
+                    icon: AppIcons.cake,
                     iconColor: birthdayColor,
                     title: l10n.peopleAdd,
                     tone: AppRowTone.accent,
@@ -191,7 +191,7 @@ class PersonPage extends StatelessWidget {
             IconButton(
               key: const ValueKey('person-edit'),
               tooltip: l10n.edit,
-              icon: const Icon(Icons.edit_outlined),
+              icon: const AppIcon(AppIcons.edit),
               onPressed: () =>
                   GoRouter.of(context).push(_peoplePath('/$id/edit')),
             ),
@@ -256,7 +256,7 @@ class PersonPage extends StatelessWidget {
                 for (final b in person.nextBirthdays(now))
                   AppRow(
                     key: ValueKey('person-next-${b.kind.name}'),
-                    icon: Icons.cake_outlined,
+                    icon: AppIcons.cake,
                     iconColor: birthdayColor,
                     title: b.kind == BirthdayKind.western
                         ? l10n.birthNextBirthday
@@ -502,7 +502,7 @@ class BirthdayGroup extends StatelessWidget {
             for (final b in birthdays)
               AppRow(
                 key: ValueKey('birthday-${b.person.id}-${b.kind.name}'),
-                icon: Icons.cake_outlined,
+                icon: AppIcons.cake,
                 iconColor: birthdayColor,
                 title: b.title(l10n),
                 subtitle: b.person.relation,

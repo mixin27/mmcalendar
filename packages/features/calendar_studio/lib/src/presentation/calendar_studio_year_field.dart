@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:shared_ui_kit/shared_ui_kit.dart' show showAppSheet;
+import 'package:shared_ui_kit/shared_ui_kit.dart'
+    show AppIcon, AppIcons, showAppSheet;
 
 /// Years Studio offers: the range the app's month picker uses and the
 /// calendar data covers with holidays.
@@ -41,7 +42,7 @@ class CalendarStudioYearField extends StatelessWidget {
     child: InputDecorator(
       decoration: InputDecoration(
         labelText: label,
-        suffixIcon: const Icon(Icons.arrow_drop_down),
+        suffixIcon: const AppIcon(AppIcons.dropDown),
       ),
       child: Text('$year'),
     ),
@@ -212,7 +213,7 @@ class CalendarStudioMonthField extends StatelessWidget {
     child: InputDecorator(
       decoration: InputDecoration(
         labelText: label,
-        suffixIcon: const Icon(Icons.arrow_drop_down),
+        suffixIcon: const AppIcon(AppIcons.dropDown),
       ),
       child: Text(
         names[month - 1],

@@ -139,13 +139,13 @@ class _CalendarConfigurationGroups {
         label: l10n?.time ?? 'Time',
         children: [
           AppRow(
-            icon: Icons.lock_outline,
+            icon: AppIcons.lock,
             iconColor: SettingsIconColors.gray,
             title: l10n?.calendarType ?? 'Calendar Type',
             value: _getCalendarTypeName(context, 0),
           ),
           AppRow.toggle(
-            icon: Icons.access_time,
+            icon: AppIcons.clock,
             iconColor: SettingsIconColors.blue,
             title: l10n?.settingsUseDeviceTimezone ?? 'Use Device Timezone',
             value: settings.useDeviceTimezone,
@@ -154,7 +154,7 @@ class _CalendarConfigurationGroups {
             ),
           ),
           AppRow(
-            icon: Icons.schedule,
+            icon: AppIcons.clock,
             iconColor: SettingsIconColors.indigo,
             title: l10n?.timezoneOffset ?? 'Timezone Offset',
             value: _formatUtcOffset(runtimeOffset),

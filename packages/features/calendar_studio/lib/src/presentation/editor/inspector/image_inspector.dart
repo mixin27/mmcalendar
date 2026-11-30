@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 
 import '../../../models/calendar_studio_document.dart';
 import '../../../theme/calendar_studio_theme.dart';
@@ -42,7 +43,7 @@ class StudioImageInspector extends StatelessWidget {
               color: tokens.primaryContainer,
               borderRadius: BorderRadius.circular(12),
             ),
-            child: const Icon(Icons.image_outlined),
+            child: const AppIcon(AppIcons.image),
           ),
           title: Text(
             block.content['assetName'] as String? ?? StudioStrings.image,
@@ -67,20 +68,20 @@ class StudioImageInspector extends StatelessWidget {
                   FilledButton.tonalIcon(
                     key: const ValueKey('calendar-studio-edit-image'),
                     onPressed: () => editImage(block),
-                    icon: const Icon(Icons.auto_fix_high_outlined),
+                    icon: const AppIcon(AppIcons.magic),
                     label: const Text(StudioStrings.editImage),
                   ),
                 if (removeBackground != null)
                   FilledButton.tonalIcon(
                     key: const ValueKey('calendar-studio-remove-background'),
                     onPressed: () => removeBackground(block),
-                    icon: const Icon(Icons.auto_awesome_outlined),
+                    icon: const AppIcon(AppIcons.sparkles),
                     label: const Text(StudioStrings.removeBackground),
                   ),
                 if (block.content['originalAssetId'] != null)
                   OutlinedButton.icon(
                     onPressed: () => host.revertImage(block),
-                    icon: const Icon(Icons.restore),
+                    icon: const AppIcon(AppIcons.restore),
                     label: const Text(StudioStrings.revertToOriginal),
                   ),
               ],

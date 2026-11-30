@@ -1,5 +1,6 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:material_ui/material_ui.dart';
+import '../app_icons.dart';
 
 import '../app_tokens.dart';
 
@@ -113,7 +114,7 @@ class AppRow extends StatelessWidget {
     Key? key,
     required String title,
     String? subtitle,
-    IconData? icon,
+    AppIconData? icon,
     Color? iconColor,
     required bool value,
     required ValueChanged<bool>? onChanged,
@@ -135,7 +136,7 @@ class AppRow extends StatelessWidget {
   final InlineSpan? subtitleSpan;
 
   /// Drawn in a coloured tile in Clear, plain in Material.
-  final IconData? icon;
+  final AppIconData? icon;
   final Color? iconColor;
 
   /// Replaces [icon] with any widget (a moon glyph, an avatar).
@@ -178,9 +179,9 @@ class AppRow extends StatelessWidget {
                 color: tileColor,
                 borderRadius: BorderRadius.circular(8),
               ),
-              child: Icon(icon, size: 18, color: Colors.white),
+              child: AppIcon(icon, size: 18, color: Colors.white),
             )
-          : Icon(icon, size: 24, color: t.secondaryLabel);
+          : AppIcon(icon, size: 24, color: t.secondaryLabel);
     }
 
     return Semantics(
@@ -253,10 +254,10 @@ class AppRow extends StatelessWidget {
                 if (selected)
                   Padding(
                     padding: const EdgeInsets.only(left: 8),
-                    child: Icon(Icons.check_rounded, color: t.accent),
+                    child: AppIcon(AppIcons.check, color: t.accent),
                   ),
                 if (chevron && clear)
-                  Icon(Icons.chevron_right_rounded, color: t.tertiaryLabel),
+                  AppIcon(AppIcons.chevronRight, color: t.tertiaryLabel),
               ],
             ),
           ),

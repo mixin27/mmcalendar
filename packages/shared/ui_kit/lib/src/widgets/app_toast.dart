@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import '../design/app_icons.dart';
 
 enum AppToastKind { info, success, error }
 
@@ -93,14 +94,14 @@ class _AppToastContentState extends State<AppToastContent>
     final onToast = scheme.onInverseSurface;
     final reduceMotion = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
     final icon = switch (widget.kind) {
-      AppToastKind.error => Icons.error_outline,
-      AppToastKind.success => Icons.check_circle_outline,
+      AppToastKind.error => AppIcons.error,
+      AppToastKind.success => AppIcons.checkCircle,
       AppToastKind.info => null,
     };
     return Row(
       children: [
         if (icon != null) ...[
-          Icon(
+          AppIcon(
             icon,
             size: 20,
             color: widget.kind == AppToastKind.error

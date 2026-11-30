@@ -1,4 +1,5 @@
 import 'dart:typed_data';
+import 'package:shared_ui_kit/shared_ui_kit.dart';
 
 import 'package:calendar_studio/calendar_studio.dart';
 import 'package:material_ui/material_ui.dart';
@@ -183,7 +184,13 @@ void main() {
     await tester.tap(find.text('Resume'));
     await tester.pumpAndSettle();
     for (var i = 0; i < 3; i++) {
-      await tester.tap(find.byIcon(Icons.chevron_right).first);
+      await tester.tap(
+        find
+            .byWidgetPredicate(
+              (w) => w is AppIcon && w.icon == AppIcons.chevronRight,
+            )
+            .first,
+      );
       await tester.pumpAndSettle();
     }
     await tester.tap(find.text('Export').first);

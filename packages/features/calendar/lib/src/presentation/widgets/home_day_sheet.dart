@@ -150,7 +150,7 @@ class _HomeDaySheetState extends State<HomeDaySheet> {
                 children: [
                   for (final event in widget.events)
                     AppRow(
-                      icon: Icons.event_outlined,
+                      icon: AppIcons.event,
                       iconColor: eventColor(event, colors),
                       title: event.title,
                       subtitle: _eventTime(context, event),
@@ -180,7 +180,7 @@ class _HomeDaySheetState extends State<HomeDaySheet> {
                   ),
                   AppRow(
                     key: const ValueKey('home-share-day'),
-                    icon: Icons.ios_share_rounded,
+                    icon: AppIcons.share,
                     iconColor: colors.accent,
                     title: l10n?.shareDayTitle ?? 'Share this day',
                     chevron: true,
@@ -212,7 +212,7 @@ class _HomeDaySheetState extends State<HomeDaySheet> {
               AppGroup(
                 children: [
                   AppRow(
-                    icon: Icons.edit_calendar_outlined,
+                    icon: AppIcons.studio,
                     iconColor: const Color(0xFF4C5BD4),
                     title:
                         l10n?.calendarMakeYourCalendar(
@@ -437,8 +437,8 @@ class _HolidayAbout extends StatelessWidget {
             AppRow(
               key: ValueKey('sheet-holiday-${o.entry.id}'),
               icon: o.entry.kind == HolidayKind.anniversary
-                  ? Icons.celebration_outlined
-                  : Icons.star_rounded,
+                  ? AppIcons.celebration
+                  : AppIcons.starFilled,
               iconColor: o.entry.kind == HolidayKind.anniversary
                   ? colors.anniversary
                   : colors.holiday,
@@ -472,7 +472,7 @@ class _Upcoming {
   final String title;
   final String subtitle;
   final Widget? leading;
-  final IconData? icon;
+  final AppIconData? icon;
   final Color? iconColor;
   final CalendarEventItem? event;
   final HolidayOccurrence? holiday;
@@ -536,7 +536,7 @@ class _UpcomingGroup extends StatelessWidget {
             date: date,
             title: event.title,
             subtitle: '${format.dayMonth(date)} · ${event.category.name}',
-            icon: Icons.event_outlined,
+            icon: AppIcons.event,
             iconColor: eventColor(event, colors),
             event: event,
           ),
@@ -559,7 +559,7 @@ class _UpcomingGroup extends StatelessWidget {
             subtitle:
                 '${format.holidayRange(o)} · '
                 '${o.entry.officeClosed ? l10n.holidaysPublicHoliday : o.entry.kind.label(l10n)}',
-            icon: Icons.star_rounded,
+            icon: AppIcons.starFilled,
             iconColor: colors.holiday,
             holiday: o,
           ),
