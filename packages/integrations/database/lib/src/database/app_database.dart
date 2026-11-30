@@ -299,6 +299,9 @@ final ValueNotifier<bool> webStorageIsTemporary = ValueNotifier(false);
 QueryExecutor _openConnection() {
   return driftDatabase(
     name: 'myanmar_calendar',
+    // The Workmanager task (automatic backups) opens it too; sharing makes
+    // it join the app's database isolate rather than open a second one.
+    native: const DriftNativeOptions(shareAcrossIsolates: true),
     web: DriftWebOptions(
       sqlite3Wasm: Uri.parse('sqlite3.wasm'),
       driftWorker: Uri.parse('drift_worker.js'),

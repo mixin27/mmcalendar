@@ -19,7 +19,9 @@ import 'package:shared_core/shared_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:telegram_web/telegram_web.dart';
 import 'package:views/views.dart';
+import 'package:workmanager/workmanager.dart';
 
+import '../services/auto_backup.dart';
 import 'legacy_cleanup.dart';
 import 'services/method_channel_app_icon_port.dart';
 
@@ -119,6 +121,25 @@ Future<void> initializeDependencies({bool firebaseInitialized = true}) async {
     requestPermission: () => getIt<NotificationService>().requestPermissions(),
   );
   getIt.registerSingleton<PeopleRepository>(people);
+  // Automatic backups to a folder the person picks (phones only).
+  if (!kIsWeb &&
+      (defaultTargetPlatform == TargetPlatform.android ||
+          defaultTargetPlatform == TargetPlatform.iOS)) {
+    getIt.registerSingleton<AutoBackup>(
+      AutoBackup(
+        preferences: sharedPreferences,
+        folder: MethodChannelBackupFolder(),
+        export: () => AutoBackup.exportApp(database),
+        // The daily task the widgets use; its dispatcher also backs up.
+        scheduleDaily: () => Workmanager().registerPeriodicTask(
+          homeWidgetPeriodicTaskId,
+          homeWidgetPeriodicTaskId,
+          frequency: const Duration(hours: 24),
+          existingWorkPolicy: ExistingPeriodicWorkPolicy.keep,
+        ),
+      ),
+    );
+  }
   holidayReminders.extraReminders = (now, l10n, language) async => [
     for (final r in PeopleRepository.planReminders(
       await people.all(),

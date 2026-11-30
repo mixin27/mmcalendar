@@ -31,6 +31,7 @@ workspace:
   - packages/integrations/database
   - packages/integrations/firebase
   - packages/integrations/app_update
+  - packages/integrations/backup_folder
   - packages/features/holidays
   - packages/features/whats_new
   - packages/features/onboarding
