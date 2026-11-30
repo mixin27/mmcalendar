@@ -1,0 +1,3 @@
+# Holiday feeds are iCalendar files: CRLF line ends, compared byte for byte
+# by holiday_feeds_test.dart. Never convert them.
+docs/holiday-feeds/*.ics -text
