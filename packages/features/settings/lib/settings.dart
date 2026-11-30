@@ -31,3 +31,5 @@ export 'src/presentation/pages/settings_about_page.dart';
 export 'src/presentation/pages/settings_privacy_data_page.dart';
 
 export 'src/di/settings_injection.dart' hide getIt;
+export 'src/web_install/web_install.dart';
+export 'src/web_install/web_install_ui.dart';

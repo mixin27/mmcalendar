@@ -231,9 +231,12 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
 
   Future<void> _load() async {
     try {
-      final (loaded, _) = await (
+      // The fonts too: they aren't loaded at app start (see
+      // CalendarStudioFontCatalog.ensureLoaded).
+      final (loaded, _, _) = await (
         widget.configuration.projects.list(),
         _loadTemplates(),
+        CalendarStudioFontCatalog.ensureLoaded(),
       ).wait;
       projects = loaded;
       _loadError = null;
@@ -243,7 +246,9 @@ class _CalendarStudioPageState extends State<_CalendarStudioBody> {
       // `.wait` wraps the projects' error; report the database's own.
       var cause = error;
       var causeStack = stack;
-      if (error case ParallelWaitError(errors: (final AsyncError failure, _))) {
+      if (error case ParallelWaitError(
+        errors: (final AsyncError failure, _, _),
+      )) {
         cause = failure.error;
         causeStack = failure.stackTrace;
       }

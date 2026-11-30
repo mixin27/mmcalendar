@@ -93,6 +93,8 @@ class _SettingsPageState extends State<SettingsPage> {
                   chevron: true,
                   onTap: () => _open(RoutePaths.languageSettings),
                 ),
+                // On the web while not installed.
+                if (kIsWeb) const InstallAppRow(),
               ],
             ),
             AppGroup(

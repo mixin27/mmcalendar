@@ -3415,4 +3415,25 @@ class AppLocalizationsMy extends AppLocalizations {
 
   @override
   String get autoBackupWeb => 'အလိုအလျောက် အရန်သိမ်းခြင်းသည် Android သို့မဟုတ် iOS အက်ပ်တွင်သာ ရပါသည်။ ဤနေရာတွင် ယခု အရန်သိမ်းရန် ဖြင့် ဖိုင်ကို ဒေါင်းလုဒ်ယူပါ။';
+
+  @override
+  String get installApp => 'အက်ပ်အဖြစ် ထည့်ရန်';
+
+  @override
+  String get installAppSubtitle => 'ပင်မစခရင်မှ ဖွင့်နိုင်ပြီး အင်တာနက်မရှိလည်း သုံးနိုင်သည်';
+
+  @override
+  String get installIosTitle => 'ပင်မစခရင်သို့ ထည့်ရန်';
+
+  @override
+  String get installIosStep1 => 'Safari ၏ toolbar ရှိ Share ခလုတ်ကို နှိပ်ပါ။';
+
+  @override
+  String get installIosStep2 => 'Add to Home Screen ကိုရွေးပြီး Add ကိုနှိပ်ပါ။';
+
+  @override
+  String get installBanner => 'မြန်မာပြက္ခဒိန်ကို ဤစက်တွင် ထည့်မလား။';
+
+  @override
+  String get installBannerAction => 'ထည့်ရန်';
 }

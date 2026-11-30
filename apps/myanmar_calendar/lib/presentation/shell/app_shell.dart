@@ -1,6 +1,9 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
+import 'package:settings/settings.dart' show offerWebInstallOnce;
 import 'package:shared_localizations/shared_localizations.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_ui_kit/shared_ui_kit.dart';
 import 'package:telegram_web/telegram_web.dart';
 
@@ -59,7 +62,10 @@ class AppShell extends StatelessWidget {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) =>
+      kIsWeb ? _WebInstallOffer(child: _layout(context)) : _layout(context);
+
+  Widget _layout(BuildContext context) {
     final width = MediaQuery.sizeOf(context).width;
     final destinations = _destinations(context);
 
@@ -133,4 +139,29 @@ class _RailHeader extends StatelessWidget {
       ),
     );
   }
+}
+
+/// On the web, once: a few seconds after the app opens, a toast offering
+/// to install it ([offerWebInstallOnce]). Not inside Telegram.
+class _WebInstallOffer extends StatefulWidget {
+  const _WebInstallOffer({required this.child});
+
+  final Widget child;
+
+  @override
+  State<_WebInstallOffer> createState() => _WebInstallOfferState();
+}
+
+class _WebInstallOfferState extends State<_WebInstallOffer> {
+  @override
+  void initState() {
+    super.initState();
+    if (getIt<TelegramService>().isTelegram) return;
+    Future<void>.delayed(const Duration(seconds: 8), () {
+      if (mounted) offerWebInstallOnce(context, getIt<SharedPreferences>());
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
 }

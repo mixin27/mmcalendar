@@ -6167,6 +6167,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Automatic backups need the Android or iOS app. Here, use Back up now to download a file.'**
   String get autoBackupWeb;
+
+  /// Settings row on the web app: install it as an app.
+  ///
+  /// In en, this message translates to:
+  /// **'Install app'**
+  String get installApp;
+
+  /// Under Install app.
+  ///
+  /// In en, this message translates to:
+  /// **'Opens from your home screen and works offline'**
+  String get installAppSubtitle;
+
+  /// Sheet title with the iPhone/iPad steps.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to Home Screen'**
+  String get installIosTitle;
+
+  /// First iOS install step.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the Share button in Safari\'s toolbar.'**
+  String get installIosStep1;
+
+  /// Second iOS install step.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose Add to Home Screen, then Add.'**
+  String get installIosStep2;
+
+  /// One-time toast offering to install the web app.
+  ///
+  /// In en, this message translates to:
+  /// **'Install Myanmar Calendar on this device?'**
+  String get installBanner;
+
+  /// Toast action that installs the web app.
+  ///
+  /// In en, this message translates to:
+  /// **'Install'**
+  String get installBannerAction;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

@@ -11,8 +11,8 @@ Ideas that weren't picked are in [ideas.md](ideas.md).
 | 3 | Sunrise, sunset and moonrise | M | Done (#102) |
 | 4 | People & birthdays | M | Done (#103) |
 | 5 | Holiday calendar feed | S–M | Done (#105) |
-| 6 | Auto backup | M | In review |
-| 7 | Installable web app (PWA) | S | To do |
+| 6 | Auto backup | M | Done (#106) |
+| 7 | Installable web app (PWA) | S | In review |
 
 ---
 
@@ -127,6 +127,12 @@ On web, settings, events and Studio projects are all stored in the drift (SQLite
 - **In-app prompt:** an "Install app" button (Settings › About, and a one-time banner on web) using `beforeinstallprompt`. On iOS Safari it shows "Share → Add to Home Screen" steps instead.
 - **Offline:** check that Flutter's service worker caches the app shell and works offline after a first visit. Ask the browser for persistent storage (`navigator.storage.persist()`) so the browser doesn't clear the database.
 - **The site:** the "Open the web app" CTA mentions installing.
+- **As built:**
+  - This Flutter version's `flutter_service_worker.js` is a stub that unregisters itself, so the app has its own worker, `web/app_sw.js`. Pages and the app's code are network first (a deploy shows on the next load), other files come from the cache and refresh in the background. On a first visit the page tells the worker which files it already loaded (CanvasKit, fonts), so the app opens offline after one visit.
+  - A custom `web/flutter_bootstrap.js` loads the app without Flutter's service worker settings.
+  - Studio's 14 font families are assets loaded with `FontLoader` when Studio opens, not in `FontManifest.json` (20 families down to 6 at startup).
+  - "Install app" is in Settings › General (web only), plus a one-time toast after 8 seconds (not inside Telegram). iOS Safari gets the Share → Add to Home Screen steps.
+  - Not checked: Lighthouse (not available here) and Chrome's install prompt (the browser pane doesn't fire `beforeinstallprompt`); both are for a real Chrome after deploy.
 
 ## Then: release 2.8.0
 CHANGELOG, What's new cards, store text, phone 280 and Wear 1000280, tag `v2.8.0`. The tag deploys the web app.

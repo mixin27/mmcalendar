@@ -21,14 +21,14 @@
     "appStore": "App Store",
     "playTop": "Get it on",
     "play": "Google Play",
-    "openWeb": "Open the web app"
+    "openWeb": "Open or install the web app"
   },
   "hero": {
     "badge": "New · Design your own calendar with Calendar Studio",
     "title": "Myanmar Calendar",
     "tagline": "The Myanmar calendar in your pocket",
     "body": "Myanmar and Western dates, the moon, Sabbath days, holidays and astrology in one place — and printable calendars you design yourself.",
-    "openWeb": "Open the web app in your browser →",
+    "openWeb": "Open the web app in your browser, or install it like an app →",
     "sampleDate": "26 October 2026",
     "sampleValue": "1388 Thadingyut Full Moon 15",
     "screenshotAlt": "The home calendar"

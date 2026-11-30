@@ -7,16 +7,20 @@ import 'package:flutter_test/flutter_test.dart';
 void main() {
   final pubspec = File('pubspec.yaml').readAsStringSync();
 
-  test('every catalog font is declared and its files and licence exist', () {
-    final assets = RegExp(
-      r'asset: (assets/fonts/\S+)',
-    ).allMatches(pubspec).map((match) => match[1]!).toList();
-    expect(assets, isNotEmpty);
-    for (final path in assets) {
-      expect(File(path).existsSync(), isTrue, reason: path);
-    }
+  test('every catalog font has files, listed as assets, and a licence', () {
+    final files = CalendarStudioFontCatalog.debugFiles;
+    // The fonts load when Studio opens, not from a pubspec `fonts:` list.
+    expect(pubspec, isNot(contains('\n  fonts:')));
     for (final font in CalendarStudioFontCatalog.fonts) {
-      expect(pubspec, contains('- family: ${font.family}\n'), reason: font.id);
+      if (font.family == 'Noto Sans Myanmar') continue;
+      expect(files[font.family], isNotEmpty, reason: font.id);
+    }
+    for (final paths in files.values) {
+      for (final path in paths) {
+        expect(File(path).existsSync(), isTrue, reason: path);
+        final dir = path.substring(0, path.lastIndexOf('/') + 1);
+        expect(pubspec, contains('- $dir\n'), reason: dir);
+      }
     }
     for (final dir in Directory(
       'assets/fonts',

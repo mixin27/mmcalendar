@@ -66,6 +66,81 @@ abstract final class CalendarStudioFontCatalog {
   /// Provided by the host app (bundled in apps/myanmar_calendar).
   static const sansMyanmar = 'Noto Sans Myanmar';
 
+  /// Each bundled family's files, loaded by [ensureLoaded] (not declared
+  /// as pubspec fonts, so the web app doesn't download them at startup).
+  static const _files = <String, List<String>>{
+    'Cormorant Garamond': [
+      'assets/fonts/cormorantgaramond/CormorantGaramond-Variable.ttf',
+      'assets/fonts/cormorantgaramond/CormorantGaramond-Italic-Variable.ttf',
+    ],
+    'Fraunces': [
+      'assets/fonts/fraunces/Fraunces-Variable.ttf',
+      'assets/fonts/fraunces/Fraunces-Italic-Variable.ttf',
+    ],
+    'Bricolage Grotesque': [
+      'assets/fonts/bricolagegrotesque/BricolageGrotesque-Variable.ttf',
+    ],
+    'Space Grotesk': ['assets/fonts/spacegrotesk/SpaceGrotesk-Variable.ttf'],
+    'Spectral': [
+      'assets/fonts/spectral/Spectral-Regular.ttf',
+      'assets/fonts/spectral/Spectral-Italic.ttf',
+      'assets/fonts/spectral/Spectral-Bold.ttf',
+    ],
+    'Libre Caslon Text': [
+      'assets/fonts/librecaslontext/LibreCaslonText-Variable.ttf',
+    ],
+    'Lora': ['assets/fonts/lora/Lora-Variable.ttf'],
+    'Sora': ['assets/fonts/sora/Sora-Variable.ttf'],
+    'Italiana': ['assets/fonts/italiana/Italiana-Regular.ttf'],
+    'Newsreader': [
+      'assets/fonts/newsreader/Newsreader-Variable.ttf',
+      'assets/fonts/newsreader/Newsreader-Italic-Variable.ttf',
+    ],
+    'Crimson Pro': ['assets/fonts/crimsonpro/CrimsonPro-Variable.ttf'],
+    'Petrona': ['assets/fonts/petrona/Petrona-Variable.ttf'],
+    'Bitter': ['assets/fonts/bitter/Bitter-Variable.ttf'],
+    'Noto Serif Myanmar': [
+      'assets/fonts/notoserifmyanmar/NotoSerifMyanmar-Regular.ttf',
+      'assets/fonts/notoserifmyanmar/NotoSerifMyanmar-SemiBold.ttf',
+      'assets/fonts/notoserifmyanmar/NotoSerifMyanmar-Bold.ttf',
+    ],
+  };
+
+  static Future<void>? _loading;
+
+  /// [_files], for the test that checks they exist.
+  @visibleForTesting
+  static Map<String, List<String>> get debugFiles => _files;
+
+  /// Registers the bundled fonts with the engine, once; Studio waits for
+  /// it before drawing. Each family is registered as
+  /// `packages/calendar_studio/<family>`, the name [resolve] gives.
+  static Future<void> ensureLoaded() =>
+      debugSkipLoading ? Future.value() : _loading ??= _load();
+
+  /// Widget tests don't load the fonts: the engine's fonts-changed frame
+  /// would outlive short tests, and goldens draw text as blocks anyway.
+  @visibleForTesting
+  static bool debugSkipLoading = false;
+
+  static Future<void> _load() async {
+    await Future.wait([
+      for (final MapEntry(key: family, value: files) in _files.entries)
+        () async {
+          final loader = FontLoader('packages/$package/$family');
+          for (final file in files) {
+            loader.addFont(rootBundle.load('packages/$package/$file'));
+          }
+          try {
+            await loader.load();
+          } on Object catch (e) {
+            // A missing face falls back to the default font.
+            debugPrint('Could not load $family: $e');
+          }
+        }(),
+    ]);
+  }
+
   static CalendarStudioFont? byFamily(String? family) {
     for (final font in fonts) {
       if (font.family == family) return font;
