@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:myanmar_calendar_dart/myanmar_calendar_dart.dart';
-import 'package:shared_core/shared_core.dart';
+import 'myanmar_recurrence.dart';
 
 /// The eight Burmese birth signs: one per weekday, with Wednesday split at
 /// noon into Mercury (before) and Rahu (after).

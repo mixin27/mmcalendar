@@ -3302,4 +3302,79 @@ class AppLocalizationsMy extends AppLocalizations {
   String dailySummarySun(String rise, String set) {
     return 'နေထွက် $rise · နေဝင် $set';
   }
+
+  @override
+  String get peopleTitle => 'လူများ';
+
+  @override
+  String get peopleViewsSubtitle => 'မွေးနေ့၊ အသက်နှင့် မွေးနံ';
+
+  @override
+  String get peopleEmpty => 'မိသားစုနှင့် မိတ်ဆွေများကို ထည့်ပြီး သူတို့၏ အင်္ဂလိပ်နှင့် မြန်မာ မွေးနေ့၊ အသက်နှင့် မွေးနံများကို မှတ်ထားပါ။';
+
+  @override
+  String get peopleAdd => 'လူ ထည့်ရန်';
+
+  @override
+  String get personNew => 'လူသစ်';
+
+  @override
+  String get personEdit => 'ပြင်ဆင်ရန်';
+
+  @override
+  String get personRelation => 'တော်စပ်ပုံ';
+
+  @override
+  String get personRelationHint => 'အမေ၊ သူငယ်ချင်း…';
+
+  @override
+  String get birthday => 'မွေးနေ့';
+
+  @override
+  String get personCelebratesWestern => 'အင်္ဂလိပ်';
+
+  @override
+  String get personCelebratesMyanmar => 'မြန်မာ';
+
+  @override
+  String get personCelebratesBoth => 'နှစ်မျိုးလုံး';
+
+  @override
+  String get personRemind => 'သတိပေးရန်';
+
+  @override
+  String get personRemindFooter => 'မွေးနေ့တိုင်း မနက် ၈ နာရီတွင် အသိပေးပါမည်။';
+
+  @override
+  String personTurns(String age) {
+    return '$age နှစ်ပြည့်';
+  }
+
+  @override
+  String personAge(String age) {
+    return 'အသက် $age နှစ်';
+  }
+
+  @override
+  String personTurnsToday(String age) {
+    return 'ယနေ့ $age နှစ်ပြည့်';
+  }
+
+  @override
+  String personDeleteQuestion(String name) {
+    return '$name ကို ဖျက်မလား။';
+  }
+
+  @override
+  String birthdayOf(String name) {
+    return '$name ၏ မွေးနေ့';
+  }
+
+  @override
+  String myanmarBirthdayOf(String name) {
+    return '$name ၏ မြန်မာ မွေးနေ့';
+  }
+
+  @override
+  String get birthdays => 'မွေးနေ့များ';
 }

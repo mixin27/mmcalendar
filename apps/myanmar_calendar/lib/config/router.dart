@@ -165,6 +165,30 @@ final GoRouter router = GoRouter(
                   builder: (context, state) => const MeritDiaryPage(),
                 ),
                 GoRoute(
+                  path: RoutePaths.people,
+                  builder: (context, state) => const PeoplePage(),
+                  routes: [
+                    GoRoute(
+                      path: 'new',
+                      builder: (context, state) => const PersonFormPage(),
+                    ),
+                    GoRoute(
+                      path: ':id',
+                      builder: (context, state) => PersonPage(
+                        id: int.parse(state.pathParameters['id']!),
+                      ),
+                      routes: [
+                        GoRoute(
+                          path: 'edit',
+                          builder: (context, state) => PersonFormPage(
+                            id: int.parse(state.pathParameters['id']!),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+                GoRoute(
                   path: RoutePaths.notes,
                   builder: (context, state) => const NotesPage(),
                 ),

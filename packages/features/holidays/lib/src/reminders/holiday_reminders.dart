@@ -98,9 +98,24 @@ class HolidayReminders extends ChangeNotifier {
   /// ones.
   static const _dailySlot = 2 * _sabbathSlot;
 
+  /// Ids of reminders other features plan ([extraReminders]) start here.
+  static const _extraSlot = 3 * _sabbathSlot;
+
+  /// The notification id for an [extraReminders] key (under ten million).
+  static int extraId(int key) => idBase + _extraSlot + key;
+
   final SharedPreferences _prefs;
   final Future<bool> Function() _requestPermission;
   final FlutterLocalNotificationsPlugin _plugin;
+
+  /// More reminders to schedule with these (birthdays), set by the app;
+  /// their payloads must start with [payloadPrefix].
+  Future<List<PlannedHolidayReminder>> Function(
+    DateTime now,
+    AppLocalizations l10n,
+    Language calendarLanguage,
+  )?
+  extraReminders;
 
   Language _calendarLanguage = Language.myanmar;
   Locale _appLocale = const Locale('en');
@@ -226,16 +241,21 @@ class HolidayReminders extends ChangeNotifier {
           await _plugin.cancel(id: p.id);
         }
       }
+      final at = now ?? DateTime.now();
+      final l10n = lookupAppLocalizations(_appLocale);
       final reminders = plan(
-        now: now ?? DateTime.now(),
+        now: at,
         followed: followed,
         allPublic: allPublic,
         sabbath: sabbath,
         dailyHour: daily ? dailyHour : null,
         time: time,
         calendarLanguage: _calendarLanguage,
-        l10n: lookupAppLocalizations(_appLocale),
+        l10n: l10n,
         city: SkyLocation.chosen.value,
+      );
+      reminders.addAll(
+        await extraReminders?.call(at, l10n, _calendarLanguage) ?? const [],
       );
       for (final r in reminders) {
         await _plugin.zonedSchedule(

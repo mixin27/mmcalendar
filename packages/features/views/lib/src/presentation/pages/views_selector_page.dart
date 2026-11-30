@@ -1,3 +1,4 @@
+import 'package:notes/notes.dart' show birthdayColor;
 import 'package:shared_core/shared_core.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -113,6 +114,16 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
               subtitle: l10n?.lentViewsSubtitle,
               chevron: true,
               onTap: () => context.go('${RoutePaths.views}/${RoutePaths.lent}'),
+            ),
+            AppRow(
+              key: const ValueKey('views-people'),
+              icon: Icons.cake_outlined,
+              iconColor: birthdayColor,
+              title: l10n?.peopleTitle ?? 'People',
+              subtitle: l10n?.peopleViewsSubtitle,
+              chevron: true,
+              onTap: () =>
+                  context.go('${RoutePaths.views}/${RoutePaths.people}'),
             ),
             AppRow(
               key: const ValueKey('views-merit'),

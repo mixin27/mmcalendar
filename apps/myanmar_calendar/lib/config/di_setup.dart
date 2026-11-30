@@ -107,13 +107,36 @@ Future<void> initializeDependencies({bool firebaseInitialized = true}) async {
   await initConverterDependencies();
   await initEventsDependencies();
   // Holiday reminders share the notification plugin Events initialised.
-  getIt.registerSingleton<HolidayReminders>(
-    HolidayReminders(
-      preferences: sharedPreferences,
-      requestPermission: () =>
-          getIt<NotificationService>().requestPermissions(),
-    ),
+  final holidayReminders = HolidayReminders(
+    preferences: sharedPreferences,
+    requestPermission: () => getIt<NotificationService>().requestPermissions(),
   );
+  getIt.registerSingleton<HolidayReminders>(holidayReminders);
+  // Birthday reminders are scheduled with them, and again whenever
+  // someone is added, changed or removed.
+  final people = PeopleRepository(
+    database.peopleDao,
+    requestPermission: () => getIt<NotificationService>().requestPermissions(),
+  );
+  getIt.registerSingleton<PeopleRepository>(people);
+  holidayReminders.extraReminders = (now, l10n, language) async => [
+    for (final r in PeopleRepository.planReminders(
+      await people.all(),
+      now: now,
+      l10n: l10n,
+      calendarLanguage: language,
+    ))
+      PlannedHolidayReminder(
+        id: HolidayReminders.extraId(r.key),
+        at: r.at,
+        title: r.title,
+        body: r.body,
+        payload: '${HolidayReminders.payloadPrefix}${r.payload}',
+      ),
+  ];
+  people.watchAll().skip(1).listen((_) {
+    unawaited(holidayReminders.reschedule());
+  });
   await initHomeWidgetsDependencies();
 
   debugPrint('✅ All dependencies initialized');

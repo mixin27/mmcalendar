@@ -8,8 +8,8 @@ Ideas that weren't picked are in [ideas.md](ideas.md).
 |---|---|---|---|
 | 1 | Web storage fixes | M | Done (#99) |
 | 2 | Buddhist Lent tracker | S | Done (#101) |
-| 3 | Sunrise, sunset and moonrise | M | In review |
-| 4 | People & birthdays | M | To do |
+| 3 | Sunrise, sunset and moonrise | M | Done (#102) |
+| 4 | People & birthdays | M | In review |
 | 5 | Holiday calendar feed | S–M | To do |
 | 6 | Auto backup | M | To do |
 | 7 | Installable web app (PWA) | S | To do |
@@ -78,6 +78,13 @@ On web, settings, events and Studio projects are all stored in the drift (SQLite
 - **Views › People:** a list with age, birth weekday sign and Mahabote (from the Birth tool's code), the next Western and Myanmar birthdays, and a countdown.
 - **Reminders:** each person can have a Western-birthday reminder, a Myanmar-birthday reminder, or both. These reuse Myanmar-date repeats (2.6.0) and the reminder scheduling.
 - **Calendar:** birthdays appear as markers on the grid and in day details.
+- **As built:**
+  - Birth time is "before or after noon", which is all the Wednesday sign needs.
+  - Each person keeps the Western birthday, the Myanmar one or both, and a "Remind me" switch.
+  - Reminders come at 8 AM on the day, for the next 60 days and at most 20 at once (iOS keeps 64 notifications in all). They're scheduled with the holiday reminders, and rescheduled whenever someone changes.
+  - Birthdays show on the home grid and in the day sheet as all-day items without an event id, and in day details under the date.
+  - Ages use the interface language's digits. On a Myanmar birthday the age counts Myanmar years.
+  - The Birth tool's sign and age code moved from `converter` to `shared_core` so both use it.
 
 ## 5. Holiday calendar feed (S–M)
 - **Generator:** a Dart tool, `packages/features/holidays/tool/build_ics.dart`, writes `.ics` files for this year and the next three. One feed holds public holidays only and the other holds all holidays plus Sabbath days, each in English and Myanmar. It uses `HolidayYears` and the existing `.ics` writer (event export, 2.5.0).

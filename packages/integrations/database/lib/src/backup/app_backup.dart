@@ -25,6 +25,7 @@ class BackupSummary {
     required this.notes,
     required this.customHolidays,
     this.merit = 0,
+    this.people = 0,
   });
 
   final int events;
@@ -35,17 +36,21 @@ class BackupSummary {
   /// Merit diary entries.
   final int merit;
 
+  /// People (Views › People).
+  final int people;
+
   bool get isEmpty =>
       events == 0 &&
       categories == 0 &&
       notes == 0 &&
       customHolidays == 0 &&
-      merit == 0;
+      merit == 0 &&
+      people == 0;
 
   @override
   String toString() =>
       'BackupSummary(events: $events, categories: $categories, '
-      'notes: $notes, customHolidays: $customHolidays, merit: $merit)';
+      'notes: $notes, customHolidays: $customHolidays, merit: $merit, people: $people)';
 }
 
 /// A parsed backup file.
@@ -73,12 +78,13 @@ class BackupFile {
     notes: _rows(AppBackup._notes).length,
     customHolidays: _rows(AppBackup._customHolidays).length,
     merit: _rows(AppBackup._merit).length,
+    people: _rows(AppBackup._people).length,
   );
 }
 
 /// Backs up and restores what people make in the app: events (with their
 /// reminders, repeat rules and edited or skipped occurrences), event
-/// categories, custom holidays, day notes and merit diary entries. Calendar
+/// categories, custom holidays, day notes, merit diary entries and people. Calendar
 /// Studio projects have their own export and aren't included.
 ///
 /// The file is JSON: `{format, version, createdAt, settings, tables}`, each
@@ -103,6 +109,7 @@ class AppBackup {
   static const _customHolidays = 'customHolidays';
   static const _notes = 'dayNotes';
   static const _merit = 'meritEntries';
+  static const _people = 'people';
 
   /// Everything, as the bytes of a backup file. [settings] are stored as
   /// they are and handed back by [BackupFile.settings].
@@ -127,6 +134,7 @@ class AppBackup {
         _customHolidays: rows(await _db.select(_db.customHolidays).get()),
         _notes: rows(await _db.select(_db.dayNotes).get()),
         _merit: rows(await _db.select(_db.meritEntries).get()),
+        _people: rows(await _db.select(_db.people).get()),
       },
     };
     return utf8.encode(jsonEncode(json));
@@ -175,6 +183,7 @@ class AppBackup {
     await _db.delete(_db.customHolidays).go();
     await _db.delete(_db.dayNotes).go();
     await _db.delete(_db.meritEntries).go();
+    await _db.delete(_db.people).go();
     await _db.batch((b) {
       b.insertAll(_db.eventCategories, [
         for (final r in file._rows(_categories)) EventCategory.fromJson(r),
@@ -200,6 +209,9 @@ class AppBackup {
       ]);
       b.insertAll(_db.meritEntries, [
         for (final r in file._rows(_merit)) MeritEntryRow.fromJson(r),
+      ]);
+      b.insertAll(_db.people, [
+        for (final r in file._rows(_people)) PersonRow.fromJson(r),
       ]);
     });
     return file.summary;
@@ -341,12 +353,29 @@ class AppBackup {
       addedMerit++;
     }
 
+    // People, matched by name and birth date.
+    String personKey(PersonRow p) =>
+        '${p.name.trim().toLowerCase()}|${p.birthDate}';
+    final existingPeople = {
+      for (final p in await _db.select(_db.people).get()) personKey(p),
+    };
+    var addedPeople = 0;
+    for (final r in file._rows(_people)) {
+      final p = PersonRow.fromJson(r);
+      if (!existingPeople.add(personKey(p))) continue;
+      await _db
+          .into(_db.people)
+          .insert(p.toCompanion(true).copyWith(id: const Value.absent()));
+      addedPeople++;
+    }
+
     return BackupSummary(
       events: addedEvents,
       categories: addedCategories,
       notes: addedNotes,
       customHolidays: addedHolidays,
       merit: addedMerit,
+      people: addedPeople,
     );
   }
 }
