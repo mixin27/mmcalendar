@@ -43,6 +43,8 @@ dependencies:
 
   # Utilities
   intl: ^0.20.0
+  # The year planner PDF.
+  pdf: ^3.11.3
   go_router: ^18.0.1
 
   material_ui: ^1.11.1

@@ -2278,5 +2278,13 @@
   "installIosStep1": "Safari ၏ toolbar ရှိ Share ခလုတ်ကို နှိပ်ပါ။",
   "installIosStep2": "Add to Home Screen ကိုရွေးပြီး Add ကိုနှိပ်ပါ။",
   "installBanner": "မြန်မာပြက္ခဒိန်ကို ဤစက်တွင် ထည့်မလား။",
-  "installBannerAction": "ထည့်ရန်"
+  "installBannerAction": "ထည့်ရန်",
+  "yearPlanner": "တစ်နှစ်စာ ပြက္ခဒိန်",
+  "yearPlannerHint": "လအားလုံး၊ ရုံးပိတ်ရက်များ၊ ဥပုသ်နေ့များ၊ လပြည့်နှင့် လကွယ်နေ့များကို စာမျက်နှာတစ်ခုတည်းတွင် ပြပါသည်။",
+  "yearPlannerPortrait": "ဒေါင်လိုက်",
+  "yearPlannerLandscape": "အလျားလိုက်",
+  "yearPlannerPrint": "ပုံနှိပ်ရန်",
+  "yearPlannerPublicHolidays": "ရုံးပိတ်ရက်များ",
+  "yearPlannerMyanmarYears": "မြန်မာနှစ် {years}",
+  "yearPlannerFailed": "တစ်နှစ်စာ ပြက္ခဒိန် မပြုလုပ်နိုင်ပါ။ ထပ်စမ်းကြည့်ပါ။"
 }

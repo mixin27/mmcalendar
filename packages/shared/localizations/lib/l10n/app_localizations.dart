@@ -3,7 +3,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:intl/intl.dart' as intl;
 
 import 'app_localizations_en.dart';
@@ -77,17 +77,14 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates = <LocalizationsDelegate<dynamic>>[
     delegate,
-    GlobalMaterialLocalizations.delegate,
-    GlobalCupertinoLocalizations.delegate,
-    GlobalWidgetsLocalizations.delegate,
+    ...GlobalMaterialLocalizations.delegates,
   ];
 
   /// A list of this localizations delegate's supported locales.
@@ -6293,6 +6290,54 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Install'**
   String get installBannerAction;
+
+  /// Views › Year action and sheet title: a one-page year calendar to print or save as PDF.
+  ///
+  /// In en, this message translates to:
+  /// **'Year planner'**
+  String get yearPlanner;
+
+  /// Year planner sheet: what the page shows.
+  ///
+  /// In en, this message translates to:
+  /// **'One page with every month, public holidays, Sabbath days and full and new moons.'**
+  String get yearPlannerHint;
+
+  /// Year planner: upright page.
+  ///
+  /// In en, this message translates to:
+  /// **'Portrait'**
+  String get yearPlannerPortrait;
+
+  /// Year planner: sideways page.
+  ///
+  /// In en, this message translates to:
+  /// **'Landscape'**
+  String get yearPlannerLandscape;
+
+  /// Year planner: opens the print dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Print'**
+  String get yearPlannerPrint;
+
+  /// Year planner page: heading of the holiday list.
+  ///
+  /// In en, this message translates to:
+  /// **'Public holidays'**
+  String get yearPlannerPublicHolidays;
+
+  /// Year planner page subtitle: the Myanmar years the Western year spans, e.g. 1388–1389.
+  ///
+  /// In en, this message translates to:
+  /// **'Myanmar years {years}'**
+  String yearPlannerMyanmarYears(String years);
+
+  /// Year planner: making the PDF failed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t make the year planner. Try again.'**
+  String get yearPlannerFailed;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
