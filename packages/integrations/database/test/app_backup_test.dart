@@ -38,7 +38,7 @@ Future<void> _seed(AppDatabase db) async {
           updatedAt: _t,
         ),
       );
-  await db
+  final dentist = await db
       .into(db.calendarEvents)
       .insert(
         CalendarEventsCompanion.insert(
@@ -95,7 +95,7 @@ Future<void> _seed(AppDatabase db) async {
       createdAt: _t,
     ),
   );
-  await db.peopleDao.add(
+  final mother = await db.peopleDao.add(
     PeopleCompanion.insert(
       name: 'Daw Mya',
       birthDate: '1960-03-16',
@@ -104,7 +104,29 @@ Future<void> _seed(AppDatabase db) async {
       createdAt: _t,
     ),
   );
+  await db.countdownPinsDao.add('holiday', 'thingyan', at: _t);
+  await db.countdownPinsDao.add('event', '$dentist', at: _t);
+  await db.countdownPinsDao.add('birthday', '$mother', at: _t);
 }
+
+/// The pins as `kind:title`, with event and person ids read back to names.
+Future<Set<String>> _pins(AppDatabase db) async {
+  final events = {
+    for (final e in await db.select(db.calendarEvents).get())
+      '${e.id}': e.title,
+  };
+  final people = {for (final p in await db.peopleDao.all()) '${p.id}': p.name};
+  return {
+    for (final p in await db.countdownPinsDao.all())
+      '${p.kind}:${switch (p.kind) {
+        'event' => events[p.ref],
+        'birthday' => people[p.ref],
+        _ => p.ref,
+      }}',
+  };
+}
+
+const _seededPins = {'holiday:thingyan', 'event:Dentist', 'birthday:Daw Mya'};
 
 void main() {
   late List<int> backup;
@@ -126,6 +148,7 @@ void main() {
     expect(file.summary.customHolidays, 1);
     expect(file.summary.merit, 1);
     expect(file.summary.people, 1);
+    expect(file.summary.pins, 3);
     expect(file.settings, {'holiday_reminders_sabbath': true});
     expect(file.createdAt, _t);
   });
@@ -162,6 +185,7 @@ void main() {
     expect(mother.name, 'Daw Mya');
     expect(mother.afternoon, isTrue);
     expect(mother.celebrates, 'both');
+    expect(await _pins(db), _seededPins);
   });
 
   test('merging keeps what is here and skips what is already here', () async {
@@ -205,6 +229,9 @@ void main() {
         .map((e) => e.title)
         .toList();
     expect(titles, unorderedEquals(['Gym', 'Standup', 'Dentist']));
+    // Pins point at the restored Dentist and Daw Mya, not at Gym's id.
+    expect(added.pins, 3);
+    expect(await _pins(db), _seededPins);
     expect((await db.select(db.eventCategories).get()), hasLength(1));
     expect((await db.dayNotesDao.all()).single.body, 'Newer note');
 
@@ -216,6 +243,58 @@ void main() {
     expect(await db.peopleDao.all(), hasLength(1));
     expect(await db.select(db.calendarEvents).get(), hasLength(3));
     expect(await db.select(db.eventReminders).get(), hasLength(1));
+    expect(await db.countdownPinsDao.all(), hasLength(3));
+  });
+
+  test('pins follow events and people that were already here', () async {
+    final db = await _open();
+    addTearDown(db.close);
+    // Gym takes id 1 and Dentist arrives as id 2 here, the same as in the
+    // backup, so shift it: a filler event first.
+    await db
+        .into(db.calendarEvents)
+        .insert(
+          CalendarEventsCompanion.insert(
+            title: 'Gym',
+            eventDate: DateTime(2026, 11, 3),
+            createdAt: _t,
+            updatedAt: _t,
+          ),
+        );
+    await db
+        .into(db.calendarEvents)
+        .insert(
+          CalendarEventsCompanion.insert(
+            title: 'Dentist',
+            eventDate: DateTime(2026, 11, 20),
+            createdAt: _t,
+            updatedAt: _t,
+          ),
+        );
+    await db.peopleDao.add(
+      PeopleCompanion.insert(
+        name: 'Daw Mya',
+        birthDate: '1960-03-16',
+        createdAt: _t,
+      ),
+    );
+    await AppBackup(db).restore(AppBackup.read(backup));
+    expect(await _pins(db), _seededPins);
+  });
+
+  test('pins of deleted events and people are pruned', () async {
+    final db = await _open();
+    addTearDown(db.close);
+    await AppBackup(db).restore(AppBackup.read(backup), replace: true);
+    final dentist = (await db.select(db.calendarEvents).get()).firstWhere(
+      (e) => e.title == 'Dentist',
+    );
+    await (db.delete(
+      db.calendarEvents,
+    )..where((e) => e.id.equals(dentist.id))).go();
+    await db.peopleDao.remove((await db.peopleDao.all()).single.id);
+    expect(await db.countdownPinsDao.pruneMissing(), 2);
+    expect(await _pins(db), {'holiday:thingyan'});
   });
 
   test('replacing wipes what is here first', () async {
@@ -236,6 +315,7 @@ void main() {
       (await db.select(db.calendarEvents).get()).map((e) => e.title),
       unorderedEquals(['Standup', 'Dentist']),
     );
+    expect(await _pins(db), _seededPins);
   });
 
   test('other files and newer backups are refused', () {

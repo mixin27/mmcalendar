@@ -36,10 +36,16 @@ class WidgetLocalDataSource {
   final Future<Map<DateTime, String>> Function(DateTime start, DateTime end)?
   loadNotes;
 
+  /// Countdown pins with their next dates; null in the background isolate,
+  /// where the last written pins are kept.
+  final Future<List<WidgetPin>> Function(DateTime today, Language language)?
+  loadPins;
+
   WidgetLocalDataSource(
     this.sharedPreferences, {
     this.loadEvents,
     this.loadNotes,
+    this.loadPins,
   });
 
   /// Builds and saves the widgets' data (see [WidgetPayloadBuilder]) and
@@ -51,15 +57,18 @@ class WidgetLocalDataSource {
     final today = _dateOnly(DateTime.now());
     final events = await _events(today);
     final notes = await _notes(today);
+    final language = Language.fromCode(effective.language);
+    final pins = await _pins(today, language);
     final payload = WidgetPayloadBuilder.build(
       today: today,
-      language: Language.fromCode(effective.language),
+      language: language,
       events: events,
       styles: WidgetPalettes.all(app: _appPalette()),
       prefs: effective.toPayload(),
       preferShanYear: resolvePreferShanYear(),
       englishWesternDates: resolveEnglishWesternDates(),
       notes: notes,
+      pins: pins,
       city: resolveSkyCity(),
     );
     await WidgetUpdateService.savePayload(payload);
@@ -74,6 +83,36 @@ class WidgetLocalDataSource {
       await sharedPreferences.setBool(_legacyClearedKey, true);
     }
     await WidgetUpdateService.reloadAll();
+  }
+
+  static const _pinsCacheKey = 'widget_pins_cache_v1';
+
+  /// Countdown pins, saved for the background refresh, which can't read
+  /// them; it uses the last ones (past ones drop out of the payload).
+  Future<List<WidgetPin>> _pins(DateTime today, Language language) async {
+    final load = loadPins;
+    if (load != null) {
+      try {
+        final pins = await load(today, language);
+        await sharedPreferences.setString(
+          _pinsCacheKey,
+          json.encode([for (final p in pins) p.toJson()]),
+        );
+        return pins;
+      } catch (e) {
+        debugPrint('Widget pins not loaded: $e');
+      }
+    }
+    final raw = sharedPreferences.getString(_pinsCacheKey);
+    if (raw == null) return const [];
+    try {
+      return [
+        for (final p in json.decode(raw) as List)
+          ?WidgetPin.fromJson(Map<String, Object?>.from(p as Map)),
+      ];
+    } catch (_) {
+      return const [];
+    }
   }
 
   /// The next two weeks of notes; none when they can't be read.

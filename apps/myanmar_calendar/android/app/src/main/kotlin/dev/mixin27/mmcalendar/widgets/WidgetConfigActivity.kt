@@ -33,12 +33,13 @@ class WidgetConfigActivity : Activity() {
         "deepField" to R.string.widget_style_deep_field,
     )
 
-    private val targets = listOf(
+    private val fixedTargets = listOf(
         WidgetSettings.STANDARD to R.string.widget_style_default,
         "fullMoon" to R.string.widget_countdown_full_moon,
         "newMoon" to R.string.widget_countdown_new_moon,
         "sabbath" to R.string.widget_countdown_sabbath,
         "thingyan" to R.string.widget_countdown_thingyan,
+        "pinned" to R.string.widget_countdown_pinned,
     )
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -61,7 +62,11 @@ class WidgetConfigActivity : Activity() {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(20), dp(8), dp(20), dp(12))
         }
-        val styleGroup = group(content, R.string.widget_config_style, styles, WidgetSettings.ownStyle(prefs, appWidgetId))
+        val styleOptions = styles.map { (key, label) -> key to getString(label) }
+        // The fixed targets, then each pin Home counts down to.
+        val targets = fixedTargets.map { (key, label) -> key to getString(label) } +
+            (WidgetPayload.load(prefs)?.pins.orEmpty()).map { "${WidgetSettings.PIN_PREFIX}${it.id}" to it.n }
+        val styleGroup = group(content, R.string.widget_config_style, styleOptions, WidgetSettings.ownStyle(prefs, appWidgetId))
         val targetGroup = if (isCountdown) {
             group(content, R.string.widget_config_countdown, targets, WidgetSettings.ownCountdown(prefs, appWidgetId))
         } else null
@@ -72,7 +77,7 @@ class WidgetConfigActivity : Activity() {
                 setOnClickListener {
                     WidgetSettings.save(
                         prefs, appWidgetId,
-                        styles[styleGroup.checkedRadioButtonId - 1].first,
+                        styleOptions[styleGroup.checkedRadioButtonId - 1].first,
                         targetGroup?.let { targets[it.checkedRadioButtonId - 1].first },
                     )
                     provider?.let { redraw(it) }
@@ -87,7 +92,7 @@ class WidgetConfigActivity : Activity() {
         setContentView(ScrollView(this).apply { addView(content) })
     }
 
-    private fun group(parent: LinearLayout, title: Int, options: List<Pair<String, Int>>, selected: String): RadioGroup {
+    private fun group(parent: LinearLayout, title: Int, options: List<Pair<String, String>>, selected: String): RadioGroup {
         parent.addView(TextView(this).apply {
             setText(title)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)
@@ -98,7 +103,7 @@ class WidgetConfigActivity : Activity() {
         options.forEachIndexed { index, (key, label) ->
             group.addView(RadioButton(this).apply {
                 id = index + 1
-                setText(label)
+                text = label
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
                 minHeight = dp(44)
             })

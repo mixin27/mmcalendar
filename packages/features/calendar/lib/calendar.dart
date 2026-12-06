@@ -30,5 +30,10 @@ export 'src/presentation/widgets/calendar_colors.dart';
 export 'src/presentation/widgets/calendar_grid_themes.dart';
 export 'src/presentation/widgets/month_preview.dart';
 
+// Countdowns
+export 'src/countdowns/countdowns.dart';
+export 'src/countdowns/countdown_pins_store.dart';
+export 'src/countdowns/countdown_widgets.dart';
+
 // DI
 export 'src/di/calendar_injection.dart' hide getIt;

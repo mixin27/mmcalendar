@@ -26,6 +26,7 @@ class BackupSummary {
     required this.customHolidays,
     this.merit = 0,
     this.people = 0,
+    this.pins = 0,
   });
 
   final int events;
@@ -39,18 +40,22 @@ class BackupSummary {
   /// People (Views › People).
   final int people;
 
+  /// Countdown pins (Home › Countdowns).
+  final int pins;
+
   bool get isEmpty =>
       events == 0 &&
       categories == 0 &&
       notes == 0 &&
       customHolidays == 0 &&
       merit == 0 &&
-      people == 0;
+      people == 0 &&
+      pins == 0;
 
   @override
   String toString() =>
       'BackupSummary(events: $events, categories: $categories, '
-      'notes: $notes, customHolidays: $customHolidays, merit: $merit, people: $people)';
+      'notes: $notes, customHolidays: $customHolidays, merit: $merit, people: $people, pins: $pins)';
 }
 
 /// A parsed backup file.
@@ -79,12 +84,14 @@ class BackupFile {
     customHolidays: _rows(AppBackup._customHolidays).length,
     merit: _rows(AppBackup._merit).length,
     people: _rows(AppBackup._people).length,
+    pins: _rows(AppBackup._pins).length,
   );
 }
 
 /// Backs up and restores what people make in the app: events (with their
 /// reminders, repeat rules and edited or skipped occurrences), event
-/// categories, custom holidays, day notes, merit diary entries and people. Calendar
+/// categories, custom holidays, day notes, merit diary entries, people and
+/// countdown pins. Calendar
 /// Studio projects have their own export and aren't included.
 ///
 /// The file is JSON: `{format, version, createdAt, settings, tables}`, each
@@ -110,6 +117,7 @@ class AppBackup {
   static const _notes = 'dayNotes';
   static const _merit = 'meritEntries';
   static const _people = 'people';
+  static const _pins = 'countdownPins';
 
   /// Everything, as the bytes of a backup file. [settings] are stored as
   /// they are and handed back by [BackupFile.settings].
@@ -135,6 +143,7 @@ class AppBackup {
         _notes: rows(await _db.select(_db.dayNotes).get()),
         _merit: rows(await _db.select(_db.meritEntries).get()),
         _people: rows(await _db.select(_db.people).get()),
+        _pins: rows(await _db.select(_db.countdownPins).get()),
       },
     };
     return utf8.encode(jsonEncode(json));
@@ -184,6 +193,7 @@ class AppBackup {
     await _db.delete(_db.dayNotes).go();
     await _db.delete(_db.meritEntries).go();
     await _db.delete(_db.people).go();
+    await _db.delete(_db.countdownPins).go();
     await _db.batch((b) {
       b.insertAll(_db.eventCategories, [
         for (final r in file._rows(_categories)) EventCategory.fromJson(r),
@@ -212,6 +222,9 @@ class AppBackup {
       ]);
       b.insertAll(_db.people, [
         for (final r in file._rows(_people)) PersonRow.fromJson(r),
+      ]);
+      b.insertAll(_db.countdownPins, [
+        for (final r in file._rows(_pins)) CountdownPinRow.fromJson(r),
       ]);
     });
     return file.summary;
@@ -244,12 +257,17 @@ class AppBackup {
         '${created.millisecondsSinceEpoch}';
     final existingEvents = {
       for (final e in await _db.select(_db.calendarEvents).get())
-        key(e.title, e.eventDate, e.createdAt),
+        key(e.title, e.eventDate, e.createdAt): e.id,
     };
     final eventIds = <int, int>{};
+    // Backup id → id here, for events too that were already here: pins
+    // follow them.
+    final allEventIds = <int, int>{};
     for (final r in file._rows(_events)) {
       final e = CalendarEvent.fromJson(r);
-      if (existingEvents.contains(key(e.title, e.eventDate, e.createdAt))) {
+      final here = existingEvents[key(e.title, e.eventDate, e.createdAt)];
+      if (here != null) {
+        allEventIds[e.id] = here;
         continue;
       }
       eventIds[e.id] = await _db
@@ -266,6 +284,7 @@ class AppBackup {
                   legacyEventId: const Value(null),
                 ),
           );
+      allEventIds[e.id] = eventIds[e.id]!;
       addedEvents++;
     }
     for (final r in file._rows(_reminders)) {
@@ -357,16 +376,50 @@ class AppBackup {
     String personKey(PersonRow p) =>
         '${p.name.trim().toLowerCase()}|${p.birthDate}';
     final existingPeople = {
-      for (final p in await _db.select(_db.people).get()) personKey(p),
+      for (final p in await _db.select(_db.people).get()) personKey(p): p.id,
     };
+    final personIds = <int, int>{};
     var addedPeople = 0;
     for (final r in file._rows(_people)) {
       final p = PersonRow.fromJson(r);
-      if (!existingPeople.add(personKey(p))) continue;
-      await _db
+      final here = existingPeople[personKey(p)];
+      if (here != null) {
+        personIds[p.id] = here;
+        continue;
+      }
+      final id = await _db
           .into(_db.people)
           .insert(p.toCompanion(true).copyWith(id: const Value.absent()));
+      existingPeople[personKey(p)] = id;
+      personIds[p.id] = id;
       addedPeople++;
+    }
+
+    // Countdown pins, with event and person ids moved to the ones here.
+    // Pins already here are kept.
+    var addedPins = 0;
+    final existingPins = {
+      for (final p in await _db.select(_db.countdownPins).get())
+        '${p.kind}|${p.ref}',
+    };
+    for (final r in file._rows(_pins)) {
+      final pin = CountdownPinRow.fromJson(r);
+      final ref = switch (pin.kind) {
+        'event' => allEventIds[int.tryParse(pin.ref)]?.toString(),
+        'birthday' => personIds[int.tryParse(pin.ref)]?.toString(),
+        _ => pin.ref,
+      };
+      if (ref == null || !existingPins.add('${pin.kind}|$ref')) continue;
+      await _db
+          .into(_db.countdownPins)
+          .insert(
+            CountdownPinsCompanion.insert(
+              kind: pin.kind,
+              ref: ref,
+              createdAt: pin.createdAt,
+            ),
+          );
+      addedPins++;
     }
 
     return BackupSummary(
@@ -376,6 +429,7 @@ class AppBackup {
       customHolidays: addedHolidays,
       merit: addedMerit,
       people: addedPeople,
+      pins: addedPins,
     );
   }
 }

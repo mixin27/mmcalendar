@@ -3632,4 +3632,28 @@ class AppLocalizationsMy extends AppLocalizations {
 
   @override
   String get preceptLuxuriousSeats => 'မြင့်မြတ်ခမ်းနားသော နေရာ အိပ်ရာတို့မှ ရှောင်ကြဉ်ပါမည်။';
+
+  @override
+  String get countdowns => 'ရေတွက်နေသည့်နေ့များ';
+
+  @override
+  String get countdownPin => 'ပင်မစာမျက်နှာတွင် ရက်ရေတွက်ရန်';
+
+  @override
+  String get countdownPinSubtitle => 'ကျန်ရက်ကို ပင်မစာမျက်နှာနှင့် Countdown ဝစ်ဂျက်တွင် ပြမည်';
+
+  @override
+  String get countdownsManage => 'ရေတွက်နေသည့်နေ့များ စီမံရန်';
+
+  @override
+  String get countdownsEmpty => 'ရေတွက်ရန် မရှိသေးပါ။ အားလပ်ရက်၊ ပွဲ သို့မဟုတ် လူတစ်ဦး၏ စာမျက်နှာတွင် “ပင်မစာမျက်နှာတွင် ရက်ရေတွက်ရန်” ကို ဖွင့်ပါ။';
+
+  @override
+  String get countdownPassed => 'ကျော်လွန်ပြီ';
+
+  @override
+  String get countdownRemove => 'ဖယ်ရှားရန်';
+
+  @override
+  String get widgetCountdownPinned => 'အနီးဆုံး ရေတွက်နေသည့်နေ့';
 }

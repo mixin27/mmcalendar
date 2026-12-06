@@ -14,6 +14,7 @@ import '../../di/calendar_injection.dart';
 import '../bloc/calendar_bloc.dart';
 import '../bloc/calendar_event.dart';
 import '../bloc/calendar_state.dart';
+import '../../countdowns/countdown_widgets.dart';
 import '../widgets/calendar_colors.dart';
 import '../widgets/calendar_grid_themes.dart';
 import '../widgets/calendar_header.dart';
@@ -640,10 +641,20 @@ class _CalendarHomePageState extends State<CalendarHomePage>
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 400),
             child: SingleChildScrollView(
-              child: DayDetailsContent(
-                date: state.selectedDate!.date,
-                completeDate: state.selectedDate!.completeDate,
-                showShanCalendar: config.showShanCalendar,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  DayDetailsContent(
+                    date: state.selectedDate!.date,
+                    completeDate: state.selectedDate!.completeDate,
+                    showShanCalendar: config.showShanCalendar,
+                  ),
+                  // Home's countdowns, under the selected day.
+                  CountdownsGroup(
+                    today: DateTime.now(),
+                    padding: const EdgeInsets.only(top: 16, bottom: 16),
+                  ),
+                ],
               ),
             ),
           ),

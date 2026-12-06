@@ -6578,6 +6578,54 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'I undertake to abstain from high and luxurious seats and beds.'**
   String get preceptLuxuriousSeats;
+
+  /// Group and page title for the user's pinned countdowns.
+  ///
+  /// In en, this message translates to:
+  /// **'Countdowns'**
+  String get countdowns;
+
+  /// Switch on a holiday, event or person's page that pins it to Home's Countdowns.
+  ///
+  /// In en, this message translates to:
+  /// **'Count down on Home'**
+  String get countdownPin;
+
+  /// Subtitle of the Count down on Home switch.
+  ///
+  /// In en, this message translates to:
+  /// **'Shows the days left on Home and in the Countdown widget'**
+  String get countdownPinSubtitle;
+
+  /// Row that opens the Countdowns page.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage countdowns'**
+  String get countdownsManage;
+
+  /// Shown on the Countdowns page with no pins.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to count down to yet. Turn on “Count down on Home” on a holiday, an event or someone\'s page.'**
+  String get countdownsEmpty;
+
+  /// A pinned one-off event that has already happened.
+  ///
+  /// In en, this message translates to:
+  /// **'Passed'**
+  String get countdownPassed;
+
+  /// Removes a pin from the Countdowns page.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove'**
+  String get countdownRemove;
+
+  /// Countdown widget target: the soonest of the user's pins.
+  ///
+  /// In en, this message translates to:
+  /// **'Soonest pinned countdown'**
+  String get widgetCountdownPinned;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

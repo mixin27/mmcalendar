@@ -3699,4 +3699,28 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get preceptLuxuriousSeats => 'I undertake to abstain from high and luxurious seats and beds.';
+
+  @override
+  String get countdowns => 'Countdowns';
+
+  @override
+  String get countdownPin => 'Count down on Home';
+
+  @override
+  String get countdownPinSubtitle => 'Shows the days left on Home and in the Countdown widget';
+
+  @override
+  String get countdownsManage => 'Manage countdowns';
+
+  @override
+  String get countdownsEmpty => 'Nothing to count down to yet. Turn on “Count down on Home” on a holiday, an event or someone\'s page.';
+
+  @override
+  String get countdownPassed => 'Passed';
+
+  @override
+  String get countdownRemove => 'Remove';
+
+  @override
+  String get widgetCountdownPinned => 'Soonest pinned countdown';
 }

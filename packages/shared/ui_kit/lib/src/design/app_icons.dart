@@ -68,6 +68,7 @@ abstract final class AppIcons {
   static const AppIconData collapse = HugeIcons.strokeRoundedArrowUp01;
   static const AppIconData construction = HugeIcons.strokeRoundedConstruction;
   static const AppIconData copy = HugeIcons.strokeRoundedCopy01;
+  static const AppIconData countdown = HugeIcons.strokeRoundedHourglass;
   static const AppIconData crop = HugeIcons.strokeRoundedCrop;
   static const AppIconData dateRange = HugeIcons.strokeRoundedCalendar04;
   static const AppIconData delete = HugeIcons.strokeRoundedDelete02;

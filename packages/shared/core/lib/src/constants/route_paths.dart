@@ -34,6 +34,10 @@ class RoutePaths {
   static const String holidayDetail = ':id';
   static const String longWeekends = 'long-weekends';
 
+  /// Countdowns: the pinned holidays, events and birthdays, inside Home.
+  static const String countdowns = 'countdowns';
+  static String countdownsPath() => '$home/$countdowns';
+
   /// A holiday inside Home (from the day sheet or day details).
   static const String homeHoliday = 'holiday/:id';
 

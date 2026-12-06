@@ -4896,5 +4896,37 @@
   "preceptLuxuriousSeats": "I undertake to abstain from high and luxurious seats and beds.",
   "@preceptLuxuriousSeats": {
     "description": "Meaning of the eighth of the Eight Precepts."
+  },
+  "countdowns": "Countdowns",
+  "@countdowns": {
+    "description": "Group and page title for the user's pinned countdowns."
+  },
+  "countdownPin": "Count down on Home",
+  "@countdownPin": {
+    "description": "Switch on a holiday, event or person's page that pins it to Home's Countdowns."
+  },
+  "countdownPinSubtitle": "Shows the days left on Home and in the Countdown widget",
+  "@countdownPinSubtitle": {
+    "description": "Subtitle of the Count down on Home switch."
+  },
+  "countdownsManage": "Manage countdowns",
+  "@countdownsManage": {
+    "description": "Row that opens the Countdowns page."
+  },
+  "countdownsEmpty": "Nothing to count down to yet. Turn on “Count down on Home” on a holiday, an event or someone's page.",
+  "@countdownsEmpty": {
+    "description": "Shown on the Countdowns page with no pins."
+  },
+  "countdownPassed": "Passed",
+  "@countdownPassed": {
+    "description": "A pinned one-off event that has already happened."
+  },
+  "countdownRemove": "Remove",
+  "@countdownRemove": {
+    "description": "Removes a pin from the Countdowns page."
+  },
+  "widgetCountdownPinned": "Soonest pinned countdown",
+  "@widgetCountdownPinned": {
+    "description": "Countdown widget target: the soonest of the user's pins."
   }
 }

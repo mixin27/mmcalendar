@@ -40,4 +40,5 @@
     <string name="widget_countdown_new_moon">Next new moon</string>
     <string name="widget_countdown_sabbath">Next Sabbath</string>
     <string name="widget_countdown_thingyan">Thingyan</string>
+    <string name="widget_countdown_pinned">Soonest pinned countdown</string>
 </resources>

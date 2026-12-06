@@ -190,6 +190,7 @@ class _WidgetSettingsPageState extends State<WidgetSettingsPage> {
                 CountdownTarget.newMoon => l10n.widgetCountdownNewMoon,
                 CountdownTarget.sabbath => l10n.widgetCountdownSabbath,
                 CountdownTarget.thingyan => l10n.widgetCountdownThingyan,
+                CountdownTarget.pinned => l10n.widgetCountdownPinned,
               },
               selected: config.countdownTarget == target,
               onTap: () =>

@@ -40,4 +40,5 @@
     <string name="widget_countdown_new_moon">နောက်လကွယ်</string>
     <string name="widget_countdown_sabbath">နောက်ဥပုသ်</string>
     <string name="widget_countdown_thingyan">သင်္ကြန်</string>
+    <string name="widget_countdown_pinned">အနီးဆုံး ရေတွက်နေသည့်နေ့</string>
 </resources>

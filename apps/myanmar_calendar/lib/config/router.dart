@@ -92,6 +92,10 @@ final GoRouter router = GoRouter(
                   builder: (context, state) => const SearchPage(),
                 ),
                 GoRoute(
+                  path: RoutePaths.countdowns,
+                  builder: (context, state) => const CountdownsPage(),
+                ),
+                GoRoute(
                   path: RoutePaths.homeHoliday,
                   builder: (context, state) => HolidayDetailPage(
                     id: Uri.decodeComponent(state.pathParameters['id']!),
