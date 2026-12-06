@@ -180,9 +180,16 @@ object TileLayout {
                     (if (next.kind == "holiday") RED else ORANGE)
                 else -> null
             }
+        // One more line when the payload has it: the Lent day, else
+        // sunrise. It takes the space a second line of the next item would;
+        // a round screen has no room for more.
+        val extras = listOfNotNull(day.lt?.let { it to GOLD } ?: day.sunrise?.let { it to GREY })
         if (line != null) {
-            column.addContent(spacer(8f)).addContent(text(line.first, 12f, line.second, maxLines = 2))
+            column.addContent(spacer(if (extras.isEmpty()) 8f else 6f))
+                .addContent(text(line.first, 12f, line.second, maxLines = if (extras.isEmpty()) 2 else 1))
         }
+        if (extras.isNotEmpty()) column.addContent(spacer(3f))
+        for ((value, color) in extras) column.addContent(text(value, 11f, color))
         return column.build()
     }
 

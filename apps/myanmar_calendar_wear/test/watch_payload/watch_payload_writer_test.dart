@@ -2,7 +2,9 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:myanmar_calendar_dart/myanmar_calendar_dart.dart';
+import 'package:myanmar_calendar_wear/settings/watch_settings.dart';
 import 'package:myanmar_calendar_wear/watch_payload/watch_payload_writer.dart';
+import 'package:shared_core/shared_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_widget_payload/shared_widget_payload.dart';
 
@@ -73,6 +75,74 @@ void main() {
     await WatchPayloadWriter(preferences).write(Language.myanmar, now: now);
     final bytes = utf8.encode(preferences.getString('watch_payload')!).length;
     expect(bytes, lessThan(64 * 1024));
+  });
+
+  group('phone data', () {
+    Future<Map<String, Object?>> write(Map<String, Object> values) async {
+      SharedPreferences.setMockInitialValues(values);
+      final preferences = await SharedPreferences.getInstance();
+      return WatchPayloadWriter(preferences).write(Language.english, now: now);
+    }
+
+    Map day(Map<String, Object?> payload, String key) =>
+        (payload['days']! as List).cast<Map>().firstWhere((d) => d['d'] == key);
+
+    final phone = jsonEncode({
+      'v': 1,
+      'city': 'mandalay',
+      'bd': [
+        {'d': '2025-10-08', 'n': 'Ko Aung', 'a': 41, 'm': true},
+      ],
+    });
+
+    test('merges the birthdays and city the phone sent', () async {
+      final payload = await write({WatchSettings.phoneSyncKey: phone});
+      expect(day(payload, '2025-10-08')['bd'], [
+        {'n': "Ko Aung's Myanmar birthday", 'a': 'Turns 41'},
+      ]);
+      expect(
+        day(payload, '2025-10-06')['sun'],
+        (WidgetPayloadBuilder.buildSlim(
+                  today: now,
+                  language: Language.english,
+                  city: SkyCities.byId('mandalay'),
+                )['days']!
+                as List)
+            .cast<Map>()
+            .first['sun'],
+      );
+    });
+
+    test("the watch's own city wins over the phone's", () async {
+      final payload = await write({
+        WatchSettings.phoneSyncKey: phone,
+        WatchSettings.cityKey: 'yangon',
+      });
+      final yangon =
+          (WidgetPayloadBuilder.buildSlim(
+                    today: now,
+                    language: Language.english,
+                    city: SkyCities.yangon,
+                  )['days']!
+                  as List)
+              .cast<Map>()
+              .first['sun'];
+      expect(day(payload, '2025-10-06')['sun'], yangon);
+    });
+
+    test('no phone data: no sunrise, no birthdays', () async {
+      final payload = await write({});
+      expect(day(payload, '2025-10-06').containsKey('sun'), isFalse);
+      expect(
+        (payload['days']! as List).cast<Map>().any((d) => d['bd'] != null),
+        isFalse,
+      );
+    });
+
+    test('broken phone data is ignored', () async {
+      final payload = await write({WatchSettings.phoneSyncKey: 'not json'});
+      expect(day(payload, '2025-10-06').containsKey('sun'), isFalse);
+    });
   });
 
   test('reads nothing before the first write', () {

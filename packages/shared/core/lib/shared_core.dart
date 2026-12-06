@@ -42,6 +42,7 @@ export 'src/di/injection.dart' hide getIt;
 export 'src/ports/analytics_port.dart';
 export 'src/ports/app_icon_port.dart';
 export 'src/ports/app_update_port.dart';
+export 'src/ports/birthdays_port.dart';
 export 'src/ports/calendar_display_config_port.dart';
 export 'src/ports/countdown_pins_port.dart';
 export 'src/ports/crashlytics_port.dart';

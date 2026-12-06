@@ -86,6 +86,21 @@ void main() {
   });
 
   group('birthdays', () {
+    test('the widgets and watches get them through the port', () async {
+      await _people.add(
+        name: 'Ma Hla',
+        birth: DateTime(1996, 11, 20),
+        celebrates: Celebrates.western,
+      );
+      final BirthdaysPort port = _people;
+      final marks = await port
+          .watchBirthdayMarks(DateTime(2026, 11, 1), DateTime(2026, 12, 31))
+          .first;
+      expect(marks, [
+        BirthdayMark(date: DateTime(2026, 11, 20), name: 'Ma Hla', turns: 30),
+      ]);
+    });
+
     test('Western birthdays in a range, not the day of birth', () {
       final p = _p(1, DateTime(1990, 3, 16), celebrates: Celebrates.western);
       final days = PeopleRepository.birthdaysBetween(

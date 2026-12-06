@@ -10,8 +10,8 @@ import '../payload/widget_palettes.dart';
 import 'widget_actions.dart';
 
 /// Keeps the widgets current while the app runs: rewrites their data when
-/// the app's colours, the next two weeks of events or of notes, or the
-/// countdown pins change, and
+/// the app's colours, the next two weeks of events or of notes, the
+/// countdown pins or birthdays change, and
 /// applies events ticked done on the widgets ([applyWidgetTicks]) at start
 /// and whenever the app comes back.
 class WidgetSync {
@@ -20,9 +20,11 @@ class WidgetSync {
     EventMarkersPort? events,
     DayNotesPort? notes,
     Stream<Object?> Function(DateTime today)? watchPins,
+    Stream<Object?> Function(DateTime today)? watchBirthdays,
   }) : _eventsPort = events,
        _notesPort = notes,
-       _watchPins = watchPins;
+       _watchPins = watchPins,
+       _watchBirthdays = watchBirthdays;
 
   final WidgetLocalDataSource _dataSource;
   final EventMarkersPort? _eventsPort;
@@ -31,6 +33,11 @@ class WidgetSync {
   /// Countdown pins with their next dates; a change rewrites the widgets.
   final Stream<Object?> Function(DateTime today)? _watchPins;
   StreamSubscription<Object?>? _pins;
+
+  /// Birthdays over the payload's days; a change rewrites the widgets and
+  /// what a Wear OS watch gets.
+  final Stream<Object?> Function(DateTime today)? _watchBirthdays;
+  StreamSubscription<Object?>? _birthdays;
   StreamSubscription<Object?>? _events;
   StreamSubscription<Object?>? _notes;
   Timer? _debounce;
@@ -56,6 +63,12 @@ class WidgetSync {
     final pins = _watchPins;
     if (pins != null && _pins == null) {
       _pins = pins(start).distinct().skip(1).listen((_) => schedule());
+    }
+    final birthdays = _watchBirthdays;
+    if (birthdays != null && _birthdays == null) {
+      _birthdays = birthdays(
+        start,
+      ).distinct().skip(1).listen((_) => schedule());
     }
     final port = _eventsPort;
     if (port == null || _events != null) return;
@@ -119,5 +132,6 @@ class WidgetSync {
     _events?.cancel();
     _notes?.cancel();
     _pins?.cancel();
+    _birthdays?.cancel();
   }
 }

@@ -131,6 +131,8 @@ Future<void> initializeDependencies({bool firebaseInitialized = true}) async {
     requestPermission: () => getIt<NotificationService>().requestPermissions(),
   );
   getIt.registerSingleton<PeopleRepository>(people);
+  // The widgets and watches show birthdays through the port.
+  getIt.registerSingleton<BirthdaysPort>(people);
   // Automatic backups to a folder the person picks (phones only).
   if (!kIsWeb &&
       (defaultTargetPlatform == TargetPlatform.android ||

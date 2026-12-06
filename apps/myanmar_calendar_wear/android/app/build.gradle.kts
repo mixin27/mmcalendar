@@ -87,6 +87,16 @@ dependencies {
     // Complications: moon and day, Myanmar date, moon illumination.
     implementation("androidx.wear.watchface:watchface-complications-data-source-ktx:1.2.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+
+    // Birthdays and the city from the phone app (PhoneSync), and the
+    // one-off rebuild it asks Workmanager's worker for.
+    implementation("com.google.android.gms:play-services-wearable:19.0.0")
+    implementation("androidx.work:work-runtime-ktx:2.11.2")
+
+    // JVM tests for the payload and phone-data JSON; Android's own org.json
+    // is a stub off the device.
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("org.json:json:20240303")
 }
 
 kotlin {

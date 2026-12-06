@@ -47,6 +47,53 @@ class WidgetPin {
   }
 }
 
+/// A birthday as the widgets and watches show it. [toJson] is also what
+/// the phone sends a Wear OS watch (`d`, `n`, `a`, `m`), so the watch can
+/// title it in its own language.
+class WidgetBirthday {
+  const WidgetBirthday({
+    required this.date,
+    required this.name,
+    required this.turns,
+    this.myanmar = false,
+  });
+
+  factory WidgetBirthday.fromMark(BirthdayMark mark) => WidgetBirthday(
+    date: mark.date,
+    name: mark.name,
+    turns: mark.turns,
+    myanmar: mark.myanmar,
+  );
+
+  final DateTime date;
+  final String name;
+
+  /// The age reached that day.
+  final int turns;
+
+  /// A Myanmar-date birthday.
+  final bool myanmar;
+
+  Map<String, Object?> toJson() => {
+    'd': WidgetPayloadBuilder._key(date),
+    'n': name,
+    'a': turns,
+    if (myanmar) 'm': true,
+  };
+
+  static WidgetBirthday? fromJson(Map<String, Object?> json) {
+    final date = DateTime.tryParse(json['d'] as String? ?? '');
+    final name = json['n'] as String?;
+    if (date == null || name == null) return null;
+    return WidgetBirthday(
+      date: DateTime(date.year, date.month, date.day),
+      name: name,
+      turns: (json['a'] as num?)?.toInt() ?? 0,
+      myanmar: json['m'] == true,
+    );
+  }
+}
+
 /// One event as the widgets show it.
 class WidgetAgendaEvent {
   const WidgetAgendaEvent({
@@ -104,7 +151,10 @@ class WidgetAgendaEvent {
 ///   0), `my` Myanmar date, `lu` short lunar label, `ln` lunar day, `ph`
 ///   moon phase (0 waxing, 1 full, 2 waning, 3 new), `il` illumination, `wx`
 ///   waxing, `hol` holidays, `sab` (1 Sabbath, 2 Sabbath eve), `good` /
-///   `avoid` astrological days (`info` is always empty).
+///   `avoid` astrological days (`info` is always empty), and only when
+///   they apply: `lt` the Buddhist Lent line, `sun` sunrise and sunset in
+///   the picked city, `bd` birthdays (`n` "Ma Hla's birthday", `a`
+///   "Turns 30").
 /// - `months`: `yyyy-MM` → `title`, `sub` (Myanmar months and year), and 42
 ///   Sunday-first `cells` (`d`, `in`, `ln`, `ph`, `hol`, `sab`). There is no
 ///   "today" flag: widgets compare with their own date.
@@ -143,6 +193,7 @@ abstract final class WidgetPayloadBuilder {
     Map<DateTime, String> notes = const {},
     List<WidgetPin> pins = const [],
     SkyCity? city,
+    List<WidgetBirthday> birthdays = const [],
   }) {
     final start = DateTime(today.year, today.month, today.day);
     final format = CalendarFormat(
@@ -159,6 +210,7 @@ abstract final class WidgetPayloadBuilder {
         generatedAt: generatedAt,
         days: days,
         city: city,
+        birthdays: birthdays,
       ),
       'months': {
         for (var offset = -1; offset <= 5; offset++)
@@ -212,6 +264,7 @@ abstract final class WidgetPayloadBuilder {
     DateTime? generatedAt,
     int days = slimDays,
     SkyCity? city,
+    List<WidgetBirthday> birthdays = const [],
   }) {
     final start = DateTime(today.year, today.month, today.day);
     final format = CalendarFormat(
@@ -219,6 +272,10 @@ abstract final class WidgetPayloadBuilder {
       englishWesternDates: englishWesternDates,
     );
     String t(String key) => TranslationService.translateTo(key, language);
+    final byDay = <String, List<WidgetBirthday>>{};
+    for (final b in birthdays) {
+      (byDay[_key(b.date)] ??= []).add(b);
+    }
 
     return {
       'v': version,
@@ -237,6 +294,7 @@ abstract final class WidgetPayloadBuilder {
             format,
             t,
             city,
+            byDay,
           ),
       ],
       'upcoming': _upcoming(start, language, t),
@@ -249,6 +307,7 @@ abstract final class WidgetPayloadBuilder {
     CalendarFormat format,
     String Function(String) t,
     SkyCity? city,
+    Map<String, List<WidgetBirthday>> birthdays,
   ) {
     final mdt = MyanmarCalendar.fromWestern(date.year, date.month, date.day);
     final moon = MoonPhaseState.evening(date);
@@ -281,6 +340,22 @@ abstract final class WidgetPayloadBuilder {
       'lt': ?_lentLine(date, language, format),
       // Sunrise and sunset, once a city is picked in Settings › Location.
       'sun': ?_sunLine(date, city, language, format),
+      // Birthdays of the people the app keeps.
+      if (birthdays[_key(date)] case final list? when list.isNotEmpty)
+        'bd': [for (final b in list) _birthday(b, language, format)],
+    };
+  }
+
+  /// `n` "Ma Hla's birthday" and `a` "Turns 30", in [language]'s words.
+  static Map<String, String> _birthday(
+    WidgetBirthday b,
+    Language language,
+    CalendarFormat format,
+  ) {
+    final l10n = _l10n(language);
+    return {
+      'n': b.myanmar ? l10n.myanmarBirthdayOf(b.name) : l10n.birthdayOf(b.name),
+      'a': l10n.personTurns(format.number(b.turns)),
     };
   }
 

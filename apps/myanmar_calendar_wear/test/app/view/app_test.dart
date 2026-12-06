@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:myanmar_calendar_dart/myanmar_calendar_dart.dart';
@@ -16,12 +18,13 @@ void main() {
   Future<WatchSettings> pump(
     WidgetTester tester, {
     Language language = Language.english,
+    Map<String, Object> extra = const {},
   }) async {
     // The large round emulator: 454 px at density 2.
     tester.view.physicalSize = const Size(454, 454);
     tester.view.devicePixelRatio = 2;
     addTearDown(tester.view.reset);
-    final settings = await testSettings(language: language);
+    final settings = await testSettings(language: language, extra: extra);
     await tester.pumpWidget(App(settings, now: now));
     await tester.pumpAndSettle();
     return settings;
@@ -106,6 +109,95 @@ void main() {
     expect(settings.preferences.getString('language'), 'my');
     expect(WatchSettings.languageOf(settings.preferences), Language.myanmar);
     expect(WatchPayloadWriter(settings.preferences).read()?['lang'], 'my');
+  });
+
+  /// What the phone sent: Yangon, and a birthday tomorrow.
+  final phone = {
+    WatchSettings.phoneSyncKey: jsonEncode({
+      'v': 1,
+      'city': 'yangon',
+      'bd': [
+        {'d': '2025-10-07', 'n': 'Ma Hla', 'a': 30},
+      ],
+    }),
+  };
+
+  testWidgets('today ends Lent; sunrise once the phone sends a city', (
+    tester,
+  ) async {
+    await pump(tester);
+    expect(find.text('Lent ends today'), findsOneWidget);
+    expect(find.byKey(const ValueKey('watch-sun')), findsNothing);
+  });
+
+  testWidgets('sunrise and birthdays from the phone', (tester) async {
+    await pump(tester, extra: phone);
+    expect(find.byKey(const ValueKey('watch-sun')), findsOneWidget);
+    expect(find.textContaining('Sunrise '), findsOneWidget);
+    await tester.fling(
+      find.byKey(const ValueKey('watch-pages')),
+      const Offset(0, -150),
+      1500,
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Tomorrow'), findsOneWidget);
+    expect(find.text("Ma Hla's birthday · Turns 30"), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('Coming up lists the birthday and the city', (tester) async {
+    await pump(tester, extra: phone);
+    await toComingUp(tester);
+    expect(find.text("Ma Hla's birthday"), findsOneWidget);
+    await tester.dragUntilVisible(
+      find.byKey(const ValueKey('watch-city')),
+      find.byKey(const ValueKey('watch-coming-up')),
+      const Offset(0, -100),
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('watch-city')),
+        matching: find.text('Yangon'),
+      ),
+      findsOneWidget,
+    );
+  });
+
+  testWidgets('picking a city on the watch saves it over the phone\'s', (
+    tester,
+  ) async {
+    final settings = await pump(tester, extra: phone);
+    await toComingUp(tester);
+    await tester.dragUntilVisible(
+      find.byKey(const ValueKey('watch-city')),
+      find.byKey(const ValueKey('watch-coming-up')),
+      const Offset(0, -100),
+    );
+    await tester.ensureVisible(find.byKey(const ValueKey('watch-city')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('watch-city')));
+    await tester.pumpAndSettle();
+    expect(find.text('Same as phone (Yangon)'), findsOneWidget);
+    await tester.dragUntilVisible(
+      find.byKey(const ValueKey('watch-city-mandalay')),
+      find.byKey(const ValueKey('watch-cities')),
+      const Offset(0, -100),
+    );
+    await tester.ensureVisible(
+      find.byKey(const ValueKey('watch-city-mandalay')),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('watch-city-mandalay')));
+    await tester.pumpAndSettle();
+
+    expect(settings.preferences.getString('sky_city'), 'mandalay');
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('watch-city')),
+        matching: find.text('Mandalay'),
+      ),
+      findsOneWidget,
+    );
   });
 
   testWidgets('ambient mode shows only today, dimmed', (tester) async {

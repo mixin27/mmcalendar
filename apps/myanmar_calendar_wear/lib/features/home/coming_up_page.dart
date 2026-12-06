@@ -5,10 +5,11 @@ import 'package:myanmar_calendar_wear/features/home/watch_strings.dart';
 import 'package:shared_localizations/shared_localizations.dart';
 
 /// One entry of the payload's `upcoming`: a holiday, Sabbath, full or new
-/// moon, with its day.
+/// moon, with its day; or a birthday from the payload's days.
 typedef UpcomingItem = ({DateTime date, String kind, String name});
 
-/// The next holidays, Sabbath days and moons, then the language button.
+/// The next holidays, Sabbath days, moons and birthdays, then the language
+/// and city buttons.
 ///
 /// It is the last page of the day pages; pulling down at its top goes back
 /// to them ([onPullDown]), since a list inside a page view doesn't hand
@@ -21,6 +22,8 @@ class ComingUpPage extends StatelessWidget {
     required this.languageName,
     required this.onLanguage,
     required this.onPullDown,
+    this.cityName,
+    this.onCity,
     super.key,
   });
 
@@ -31,6 +34,10 @@ class ComingUpPage extends StatelessWidget {
   final String languageName;
   final VoidCallback onLanguage;
   final VoidCallback onPullDown;
+
+  /// The city for sunrise and sunset, or null for none yet.
+  final String? cityName;
+  final VoidCallback? onCity;
 
   static List<UpcomingItem> parse(Map<String, Object?>? payload) => [
     for (final raw in (payload?['upcoming'] as List?) ?? const <Object?>[])
@@ -91,48 +98,23 @@ class ComingUpPage extends StatelessWidget {
                 ),
               ),
           const SizedBox(height: 6),
-          Center(
-            child: Semantics(
-              button: true,
-              label: l10n.language,
-              child: GestureDetector(
-                key: const ValueKey('watch-language'),
-                onTap: onLanguage,
-                child: Container(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 14,
-                    vertical: 8,
-                  ),
-                  decoration: BoxDecoration(
-                    color: WatchColors.accentSoft,
-                    borderRadius: BorderRadius.circular(24),
-                  ),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      const WatchIcon(
-                        WatchIcons.globe,
-                        size: 15,
-                        color: WatchColors.accent,
-                      ),
-                      const SizedBox(width: 6),
-                      Flexible(
-                        child: Text(
-                          languageName,
-                          overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(
-                            fontSize: 12.5,
-                            fontWeight: FontWeight.w600,
-                            color: WatchColors.label,
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ),
+          _SettingButton(
+            key: const ValueKey('watch-language'),
+            icon: WatchIcons.globe,
+            label: l10n.language,
+            value: languageName,
+            onTap: onLanguage,
           ),
+          if (onCity case final onCity?) ...[
+            const SizedBox(height: 6),
+            _SettingButton(
+              key: const ValueKey('watch-city'),
+              icon: WatchIcons.location,
+              label: l10n.location,
+              value: cityName ?? l10n.location,
+              onTap: onCity,
+            ),
+          ],
         ],
       ),
     );
@@ -152,6 +134,7 @@ class _UpcomingTile extends StatelessWidget {
       'sabbath' => (WatchIcons.moon, WatchColors.sabbath),
       'fullMoon' => (WatchIcons.circleFilled, WatchColors.moon),
       'newMoon' => (WatchIcons.circle, WatchColors.moon),
+      'birthday' => (WatchIcons.birthday, WatchColors.birthday),
       _ => (WatchIcons.event, WatchColors.accent),
     };
     return Container(
@@ -192,4 +175,56 @@ class _UpcomingTile extends StatelessWidget {
       ),
     );
   }
+}
+
+/// A pill under Coming up that opens a setting, showing its value.
+class _SettingButton extends StatelessWidget {
+  const _SettingButton({
+    required this.icon,
+    required this.label,
+    required this.value,
+    required this.onTap,
+    super.key,
+  });
+
+  final WatchIconData icon;
+  final String label;
+  final String value;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => Center(
+    child: Semantics(
+      button: true,
+      label: label,
+      child: GestureDetector(
+        onTap: onTap,
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+          decoration: BoxDecoration(
+            color: WatchColors.accentSoft,
+            borderRadius: BorderRadius.circular(24),
+          ),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              WatchIcon(icon, size: 15, color: WatchColors.accent),
+              const SizedBox(width: 6),
+              Flexible(
+                child: Text(
+                  value,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w600,
+                    color: WatchColors.label,
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    ),
+  );
 }
