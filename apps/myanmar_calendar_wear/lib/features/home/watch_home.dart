@@ -6,6 +6,7 @@ import 'package:myanmar_calendar_wear/app/watch_colors.dart';
 import 'package:myanmar_calendar_wear/features/day_details/models/day_details.dart';
 import 'package:myanmar_calendar_wear/features/home/coming_up_page.dart';
 import 'package:myanmar_calendar_wear/features/home/day_page.dart';
+import 'package:myanmar_calendar_wear/features/home/payload_day.dart';
 import 'package:myanmar_calendar_wear/features/home/watch_strings.dart';
 import 'package:myanmar_calendar_wear/features/settings/views/language_settings_screen.dart';
 import 'package:shared_localizations/shared_localizations.dart';
@@ -19,6 +20,8 @@ class WatchHome extends StatefulWidget {
     required this.payload,
     required this.onLanguage,
     this.now,
+    this.cityName,
+    this.onCity,
     super.key,
   });
 
@@ -30,6 +33,10 @@ class WatchHome extends StatefulWidget {
   /// The slim payload the Tile draws; null until it's written.
   final Map<String, Object?>? payload;
   final VoidCallback onLanguage;
+
+  /// The city for sunrise and sunset, for its button on Coming up.
+  final String? cityName;
+  final VoidCallback? onCity;
 
   /// The clock, for tests.
   final DateTime Function()? now;
@@ -89,9 +96,13 @@ class _WatchHomeState extends State<WatchHome> {
     final strings = WatchStrings(widget.payload, l10n);
     final upcoming = widget.payload == null
         ? null
-        : ComingUpPage.parse(
-            widget.payload,
-          ).where((i) => !i.date.isBefore(_today)).toList();
+        : ([
+            ...ComingUpPage.parse(
+              widget.payload,
+            ).where((i) => !i.date.isBefore(_today)),
+            // Birthdays the phone sent, after the day's other items.
+            ...PayloadDay.upcomingBirthdays(widget.payload, _today),
+          ]..sort((a, b) => a.date.compareTo(b.date)));
     final sabbath = upcoming
         ?.where((i) => i.kind == 'sabbath' && i.date.isAfter(_today))
         .firstOrNull;
@@ -115,6 +126,8 @@ class _WatchHomeState extends State<WatchHome> {
                   strings: strings,
                   languageName: LanguageSettingsScreen.nameOf(widget.language),
                   onLanguage: widget.onLanguage,
+                  cityName: widget.cityName,
+                  onCity: widget.onCity,
                   onPullDown: () => _pages.previousPage(
                     duration: const Duration(milliseconds: 250),
                     curve: Curves.easeOut,
@@ -130,6 +143,7 @@ class _WatchHomeState extends State<WatchHome> {
                 day: DayDetails(date, widget.language),
                 offset: index,
                 strings: strings,
+                extra: PayloadDay.of(widget.payload, date),
                 nextSabbath: index == 0 && sabbath != null
                     ? '${sabbath.name} · '
                           '${strings.countdown(sabbath.date.difference(_today).inDays)}'

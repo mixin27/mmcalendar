@@ -6626,6 +6626,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Soonest pinned countdown'**
   String get widgetCountdownPinned;
+
+  /// Watch app: city option that follows the city picked on the phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Same as phone'**
+  String get watchCityFromPhone;
+
+  /// Watch app: the same option once the phone has sent its city.
+  ///
+  /// In en, this message translates to:
+  /// **'Same as phone ({city})'**
+  String watchCityFromPhoneNamed(String city);
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

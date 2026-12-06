@@ -5,9 +5,11 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// Settings over in-memory preferences.
 Future<WatchSettings> testSettings({
   Language language = Language.english,
+  Map<String, Object> extra = const {},
 }) async {
   SharedPreferences.setMockInitialValues({
     WatchSettings.languageKey: language.code,
+    ...extra,
   });
   return WatchSettings.load();
 }

@@ -24,7 +24,9 @@ final class WatchPayloadTests: XCTestCase {
             {"d": "2026-11-13", "wd": 5, "my": "တန်ဆောင်မုန်း လဆုတ် ၉", "lu": "လဆုတ် ၉", "ln": "၉",
              "ph": 2, "il": 0.6, "wx": false, "hol": [], "sab": 0, "good": [], "avoid": [], "info": []},
             {"d": "2026-11-14", "wd": 6, "my": "တန်ဆောင်မုန်း လဆုတ် ၁၀", "lu": "လဆုတ် ၁၀", "ln": "၁၀",
-             "ph": 2, "il": 0.5, "wx": false, "hol": ["Holiday"], "sab": 1, "good": [], "avoid": [], "info": []}
+             "ph": 2, "il": 0.5, "wx": false, "hol": ["Holiday"], "sab": 1, "good": [], "avoid": [], "info": [],
+             "lt": "Lent day 13 of 89", "sun": "Sunrise 6:12 · Sunset 5:28",
+             "bd": [{"n": "Ma Hla's birthday", "a": "Turns 30"}]}
           ],
           "months": {}, "upcoming": [{"d": "2026-11-14", "k": "sabbath", "n": "ဥပုသ်"}],
           "thingyan": null,
@@ -45,6 +47,28 @@ final class WatchPayloadTests: XCTestCase {
         XCTAssertEqual(p.day(for: date("2026-11-14"))?.isSabbath, true)
         XCTAssertNil(p.day(for: date("2026-11-20")))
         XCTAssertEqual(p.events(on: date("2026-11-13")).map(\.ti), ["Pagoda"])
+    }
+
+    func testReadsLentSunAndBirthdays() throws {
+        let p = try payload()
+        let plain = try XCTUnwrap(p.day(for: date("2026-11-13")))
+        XCTAssertNil(plain.lt)
+        XCTAssertNil(plain.sun)
+        XCTAssertTrue(plain.birthdays.isEmpty)
+        let day = try XCTUnwrap(p.day(for: date("2026-11-14")))
+        XCTAssertEqual(day.lt, "Lent day 13 of 89")
+        XCTAssertEqual(day.sun, "Sunrise 6:12 · Sunset 5:28")
+        XCTAssertEqual(day.birthdays.map(\.n), ["Ma Hla's birthday"])
+        XCTAssertEqual(day.birthdays.first?.a, "Turns 30")
+    }
+
+    /// Birthdays join Coming up after the day's other items.
+    func testComingUpHasBirthdays() throws {
+        let p = try payload()
+        let items = p.comingUp(from: date("2026-11-13"))
+        XCTAssertEqual(items.map(\.k), ["sabbath", "birthday"])
+        XCTAssertEqual(items.last?.n, "Ma Hla's birthday")
+        XCTAssertTrue(p.comingUp(from: date("2026-11-15")).isEmpty)
     }
 
     func testWritesWesternDatesAndCountdowns() throws {

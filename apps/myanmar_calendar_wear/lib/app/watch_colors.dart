@@ -17,4 +17,6 @@ abstract final class WatchColors {
   static const moon = Color(0xFFFFC530);
   static const good = Color(0xFF34C77B);
   static const goodSoft = Color(0x2934C77B);
+  static const birthday = Color(0xFFFF7EB6);
+  static const birthdaySoft = Color(0x29FF7EB6);
 }

@@ -3,6 +3,7 @@ package dev.mixin27.mmcalendar
 import android.app.Application
 import android.content.SharedPreferences
 import dev.mixin27.mmcalendar.watch.MidnightRefresh
+import dev.mixin27.mmcalendar.watch.PhoneSync
 import dev.mixin27.mmcalendar.watch.WatchPayload
 import dev.mixin27.mmcalendar.watch.WatchRefresh
 
@@ -22,5 +23,7 @@ class WatchApplication : Application() {
         super.onCreate()
         WatchPayload.preferences(this).registerOnSharedPreferenceChangeListener(payloadListener)
         MidnightRefresh.schedule(this)
+        // Data the phone sent before this app was installed or updated.
+        PhoneSync.fetch(this)
     }
 }

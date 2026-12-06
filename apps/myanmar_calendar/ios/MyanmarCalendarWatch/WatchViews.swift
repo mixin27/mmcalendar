@@ -86,6 +86,16 @@ struct DayPageView: View {
                 Text(payload.westernDate(date, day))
                     .font(.footnote)
                     .foregroundStyle(.secondary)
+                if let lent = day.lt {
+                    Label(lent, systemImage: "leaf.fill")
+                        .font(.caption2)
+                        .foregroundStyle(palette.sabbath)
+                }
+                if let sun = day.sun {
+                    Label(sun, systemImage: "sunrise.fill")
+                        .font(.caption2)
+                        .foregroundStyle(.secondary)
+                }
                 if day.isSabbath || day.isSabbathEve {
                     Label(day.isSabbath ? payload.s.sabbath : payload.s.sabbathEve, systemImage: "moon.stars.fill")
                         .font(.footnote.weight(.semibold))
@@ -95,6 +105,19 @@ struct DayPageView: View {
                     Label(name, systemImage: "star.fill")
                         .font(.footnote.weight(.semibold))
                         .foregroundStyle(palette.holiday)
+                }
+                ForEach(day.birthdays, id: \.self) { birthday in
+                    Label {
+                        VStack(alignment: .leading, spacing: 0) {
+                            Text(birthday.n).font(.footnote.weight(.semibold))
+                            if let age = birthday.a {
+                                Text(age).font(.caption2).foregroundStyle(.secondary)
+                            }
+                        }
+                    } icon: {
+                        Image(systemName: "gift.fill")
+                    }
+                    .foregroundStyle(Color.birthday)
                 }
                 let events = payload.events(on: date)
                 if !events.isEmpty {
@@ -134,7 +157,7 @@ struct ComingUpView: View {
     let palette: Palette
 
     var body: some View {
-        let items = Array(payload.upcoming(from: today).prefix(12))
+        let items = Array(payload.comingUp(from: today).prefix(12))
         List {
             Text(payload.s.comingUp)
                 .font(.footnote.weight(.semibold))
@@ -164,6 +187,7 @@ struct ComingUpView: View {
         case "sabbath": return "moon.stars.fill"
         case "fullMoon": return "circle.fill"
         case "newMoon": return "circle"
+        case "birthday": return "gift.fill"
         default: return "calendar"
         }
     }
@@ -172,6 +196,7 @@ struct ComingUpView: View {
         switch kind {
         case "holiday": return palette.holiday
         case "sabbath": return palette.sabbath
+        case "birthday": return .birthday
         default: return palette.moon
         }
     }
@@ -192,7 +217,25 @@ struct NoDataView: View {
     }
 }
 
+extension Color {
+    /// Birthdays on the watch, as on the Wear OS app.
+    static let birthday = Color(red: 1, green: 0.494, blue: 0.714)
+}
+
 extension WidgetPayload {
+    /// Coming up from [date]: the payload's `upcoming`, with the days'
+    /// birthdays in date order (after the day's other items).
+    func comingUp(from date: Date) -> [Upcoming] {
+        let key = DayKey.string(date)
+        let birthdays = days
+            .filter { $0.d >= key }
+            .flatMap { day in day.birthdays.map { Upcoming(d: day.d, k: "birthday", n: $0.n) } }
+        let all = upcoming(from: date) + birthdays
+        return all.enumerated()
+            .sorted { $0.element.d == $1.element.d ? $0.offset < $1.offset : $0.element.d < $1.element.d }
+            .map(\.element)
+    }
+
     /// "Friday, 13 Nov 2026" in the app's words and digits.
     func westernDate(_ date: Date, _ day: Day) -> String {
         let c = Calendar.current.dateComponents([.year, .month, .day], from: date)

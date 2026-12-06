@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'package:flutter/foundation.dart' show defaultTargetPlatform;
 
 import 'package:material_ui/material_ui.dart';
 import 'package:myanmar_calendar_dart/myanmar_calendar_dart.dart';
@@ -41,12 +42,23 @@ class WidgetLocalDataSource {
   final Future<List<WidgetPin>> Function(DateTime today, Language language)?
   loadPins;
 
+  /// Birthdays over a range; null in the background isolate, where the
+  /// last loaded ones are kept.
+  final Future<List<WidgetBirthday>> Function(DateTime start, DateTime end)?
+  loadBirthdays;
+
   WidgetLocalDataSource(
     this.sharedPreferences, {
     this.loadEvents,
     this.loadNotes,
     this.loadPins,
+    this.loadBirthdays,
   });
+
+  /// What the phone sends a Wear OS watch (`WearSync.kt` reads it from
+  /// here and puts it on the Wearable Data Layer): the next 90 days of
+  /// birthdays and the picked city.
+  static const wearSyncKey = 'wear_sync';
 
   /// Builds and saves the widgets' data (see [WidgetPayloadBuilder]) and
   /// redraws every widget.
@@ -59,6 +71,8 @@ class WidgetLocalDataSource {
     final notes = await _notes(today);
     final language = Language.fromCode(effective.language);
     final pins = await _pins(today, language);
+    final birthdays = await _birthdays(today);
+    final city = resolveSkyCity();
     final payload = WidgetPayloadBuilder.build(
       today: today,
       language: language,
@@ -69,9 +83,11 @@ class WidgetLocalDataSource {
       englishWesternDates: resolveEnglishWesternDates(),
       notes: notes,
       pins: pins,
-      city: resolveSkyCity(),
+      city: city,
+      birthdays: birthdays,
     );
     await WidgetUpdateService.savePayload(payload);
+    await _saveWearSync(today, birthdays, city);
     await sharedPreferences.setString(
       _payloadEndKey,
       today
@@ -83,6 +99,70 @@ class WidgetLocalDataSource {
       await sharedPreferences.setBool(_legacyClearedKey, true);
     }
     await WidgetUpdateService.reloadAll();
+  }
+
+  static const _birthdaysCacheKey = 'widget_birthdays_cache_v1';
+
+  /// Birthdays over the payload's days, saved for the background refresh,
+  /// which can't read people; it uses the last ones.
+  Future<List<WidgetBirthday>> _birthdays(DateTime today) async {
+    final load = loadBirthdays;
+    if (load != null) {
+      try {
+        final birthdays = await load(
+          today,
+          today.add(const Duration(days: WidgetPayloadBuilder.horizonDays - 1)),
+        );
+        await sharedPreferences.setString(
+          _birthdaysCacheKey,
+          json.encode([for (final b in birthdays) b.toJson()]),
+        );
+        return birthdays;
+      } catch (e) {
+        debugPrint('Widget birthdays not loaded: $e');
+      }
+    }
+    final raw = sharedPreferences.getString(_birthdaysCacheKey);
+    if (raw == null) return const [];
+    try {
+      return [
+        for (final b in json.decode(raw) as List)
+          ?WidgetBirthday.fromJson(Map<String, Object?>.from(b as Map)),
+      ];
+    } catch (_) {
+      return const [];
+    }
+  }
+
+  /// Saves [wearSync] for the Android side to send to a Wear OS watch.
+  /// Unchanged data isn't rewritten, so nothing is sent again.
+  Future<void> _saveWearSync(
+    DateTime today,
+    List<WidgetBirthday> birthdays,
+    SkyCity? city,
+  ) async {
+    if (defaultTargetPlatform != TargetPlatform.android) return;
+    final value = json.encode(wearSync(today, birthdays, city));
+    if (sharedPreferences.getString(wearSyncKey) == value) return;
+    await sharedPreferences.setString(wearSyncKey, value);
+  }
+
+  /// `v` 1, `city` (a [SkyCity] id or null) and `bd`: birthdays from
+  /// [today] for [WidgetPayloadBuilder.slimDays] days.
+  static Map<String, Object?> wearSync(
+    DateTime today,
+    List<WidgetBirthday> birthdays,
+    SkyCity? city,
+  ) {
+    final end = today.add(const Duration(days: WidgetPayloadBuilder.slimDays));
+    return {
+      'v': 1,
+      'city': city?.id,
+      'bd': [
+        for (final b in birthdays)
+          if (!b.date.isBefore(today) && b.date.isBefore(end)) b.toJson(),
+      ],
+    };
   }
 
   static const _pinsCacheKey = 'widget_pins_cache_v1';

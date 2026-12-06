@@ -4928,5 +4928,18 @@
   "widgetCountdownPinned": "Soonest pinned countdown",
   "@widgetCountdownPinned": {
     "description": "Countdown widget target: the soonest of the user's pins."
+  },
+  "watchCityFromPhone": "Same as phone",
+  "@watchCityFromPhone": {
+    "description": "Watch app: city option that follows the city picked on the phone."
+  },
+  "watchCityFromPhoneNamed": "Same as phone ({city})",
+  "@watchCityFromPhoneNamed": {
+    "description": "Watch app: the same option once the phone has sent its city.",
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
   }
 }

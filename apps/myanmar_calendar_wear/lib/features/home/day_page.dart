@@ -3,12 +3,14 @@ import '../../app/watch_icons.dart';
 import 'package:myanmar_calendar_wear/app/watch_colors.dart';
 import 'package:myanmar_calendar_wear/features/day_details/models/day_details.dart';
 import 'package:myanmar_calendar_wear/features/day_details/views/day_detail_screen.dart';
+import 'package:myanmar_calendar_wear/features/home/payload_day.dart';
 import 'package:myanmar_calendar_wear/features/home/watch_strings.dart';
 import 'package:shared_localizations/shared_localizations.dart';
 import 'package:shared_moon/shared_moon.dart';
 
 /// One day at a glance, sized to fit the screen without scrolling: the
-/// moon, the Myanmar date, the Western date, then Sabbath and holidays.
+/// moon, the Myanmar date, the Western date, the Lent and sunrise lines,
+/// then Sabbath, holidays and birthdays.
 /// Tap it for the day's astrology.
 class DayPage extends StatelessWidget {
   const DayPage({
@@ -16,6 +18,7 @@ class DayPage extends StatelessWidget {
     required this.offset,
     required this.strings,
     this.nextSabbath,
+    this.extra = const PayloadDay(),
     super.key,
   });
 
@@ -27,6 +30,9 @@ class DayPage extends StatelessWidget {
 
   /// "Sabbath · in 3 days", shown on a plain day when nothing else is.
   final String? nextSabbath;
+
+  /// Lent, sunrise and birthdays, from the payload.
+  final PayloadDay extra;
 
   @override
   Widget build(BuildContext context) {
@@ -55,7 +61,18 @@ class DayPage extends StatelessWidget {
           color: WatchColors.holiday,
           background: WatchColors.holidaySoft,
         ),
-      if (day.sabbathLabel.isEmpty && holidays.isEmpty && nextSabbath != null)
+      for (final b in extra.birthdays.take(2))
+        _Chip(
+          icon: WatchIcons.birthday,
+          text: b.age.isEmpty ? b.name : '${b.name} · ${b.age}',
+          color: WatchColors.birthday,
+          background: WatchColors.birthdaySoft,
+          maxLines: 2,
+        ),
+      if (day.sabbathLabel.isEmpty &&
+          holidays.isEmpty &&
+          extra.birthdays.isEmpty &&
+          nextSabbath != null)
         _Chip(
           icon: WatchIcons.moon,
           text: nextSabbath!,
@@ -132,6 +149,20 @@ class DayPage extends StatelessWidget {
                           color: WatchColors.secondary,
                         ),
                       ),
+                      if (extra.lent case final lent?)
+                        _Line(
+                          key: const ValueKey('watch-lent'),
+                          icon: WatchIcons.lent,
+                          text: lent,
+                          color: WatchColors.sabbath,
+                        ),
+                      if (extra.sun case final sun?)
+                        _Line(
+                          key: const ValueKey('watch-sun'),
+                          icon: WatchIcons.sunrise,
+                          text: sun,
+                          color: WatchColors.secondary,
+                        ),
                       if (chips.isNotEmpty) ...[
                         const SizedBox(height: 8),
                         ...chips.expand(
@@ -150,18 +181,54 @@ class DayPage extends StatelessWidget {
   }
 }
 
+/// A small line under the date: Lent or sunrise and sunset.
+class _Line extends StatelessWidget {
+  const _Line({
+    required this.icon,
+    required this.text,
+    required this.color,
+    super.key,
+  });
+
+  final WatchIconData icon;
+  final String text;
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(top: 3),
+    child: Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        WatchIcon(icon, size: 11, color: color),
+        const SizedBox(width: 4),
+        Flexible(
+          child: Text(
+            text,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: TextStyle(fontSize: 10.5, color: color),
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
 class _Chip extends StatelessWidget {
   const _Chip({
     required this.icon,
     required this.text,
     required this.color,
     required this.background,
+    this.maxLines = 1,
   });
 
   final WatchIconData icon;
   final String text;
   final Color color;
   final Color background;
+  final int maxLines;
 
   @override
   Widget build(BuildContext context) {
@@ -179,8 +246,9 @@ class _Chip extends StatelessWidget {
           Flexible(
             child: Text(
               text,
-              maxLines: 1,
+              maxLines: maxLines,
               overflow: TextOverflow.ellipsis,
+              textAlign: TextAlign.center,
               style: TextStyle(
                 fontSize: 12,
                 fontWeight: FontWeight.w600,

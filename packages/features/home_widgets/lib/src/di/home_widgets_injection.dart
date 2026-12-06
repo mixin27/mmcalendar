@@ -28,6 +28,7 @@ Future<void> initHomeWidgetsDependencies() async {
       loadEvents: _loadEvents,
       loadNotes: _loadNotes,
       loadPins: _loadPins,
+      loadBirthdays: _loadBirthdays,
     ),
   );
 
@@ -49,6 +50,16 @@ Future<void> initHomeWidgetsDependencies() async {
                   ].join(','),
                 )
           : null,
+      watchBirthdays: birthdaysPort == null
+          ? null
+          : (today) => birthdaysPort!
+                .watchBirthdayMarks(
+                  today,
+                  today.add(
+                    const Duration(days: WidgetPayloadBuilder.horizonDays - 1),
+                  ),
+                )
+                .map((all) => Object.hashAll(all)),
     ),
   );
 
@@ -93,6 +104,20 @@ Future<List<WidgetPin>> _loadPins(DateTime today, Language language) async {
           title: c.title(l10n),
         ),
   ];
+}
+
+/// Birthdays from [start] to [end], when people are registered.
+Future<List<WidgetBirthday>> _loadBirthdays(
+  DateTime start,
+  DateTime end,
+) async {
+  final port = birthdaysPort;
+  if (port == null) return const [];
+  final marks = await port
+      .watchBirthdayMarks(start, end)
+      .first
+      .timeout(const Duration(seconds: 3));
+  return [for (final m in marks) WidgetBirthday.fromMark(m)];
 }
 
 /// Day notes' previews, when notes are registered.

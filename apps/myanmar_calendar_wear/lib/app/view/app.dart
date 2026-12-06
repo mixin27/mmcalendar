@@ -5,9 +5,11 @@ import 'package:myanmar_calendar_dart/myanmar_calendar_dart.dart';
 import 'package:myanmar_calendar_wear/ambient_mode/ambient_mode.dart';
 import 'package:myanmar_calendar_wear/app/watch_colors.dart';
 import 'package:myanmar_calendar_wear/features/home/watch_home.dart';
+import 'package:myanmar_calendar_wear/features/settings/views/city_settings_screen.dart';
 import 'package:myanmar_calendar_wear/features/settings/views/language_settings_screen.dart';
 import 'package:myanmar_calendar_wear/settings/watch_settings.dart';
 import 'package:myanmar_calendar_wear/watch_payload/watch_payload_writer.dart';
+import 'package:shared_core/shared_core.dart' show SkyCity;
 import 'package:shared_localizations/shared_localizations.dart';
 
 class App extends StatefulWidget {
@@ -29,9 +31,13 @@ class _AppState extends State<App> {
   /// The slim payload: Coming up reads it, as the Tile does.
   Map<String, Object?>? _payload;
 
+  /// Rewrites the payload on coming back, for what the phone sent since.
+  late final AppLifecycleListener _lifecycle;
+
   @override
   void initState() {
     super.initState();
+    _lifecycle = AppLifecycleListener(onResume: () => unawaited(_write()));
     // After the first frame: building the days takes a moment on a watch.
     WidgetsBinding.instance.addPostFrameCallback((_) => unawaited(_write()));
   }
@@ -43,6 +49,36 @@ class _AppState extends State<App> {
       widget.settings.preferences,
     ).write(language, now: widget.now?.call());
     if (mounted && language == _language) setState(() => _payload = payload);
+  }
+
+  @override
+  void dispose() {
+    _lifecycle.dispose();
+    super.dispose();
+  }
+
+  Future<void> _changeCity(SkyCity? city) async {
+    await widget.settings.setCity(city);
+    if (mounted) setState(() {});
+    // Sunrise and sunset on the day pages and the Tile.
+    await _write();
+  }
+
+  void _openCity() => _navigatorKey.currentState?.push(
+    MaterialPageRoute<void>(
+      builder: (_) => CitySettingsScreen(
+        current: widget.settings.ownCity,
+        phoneCity: widget.settings.phoneCity,
+        onCityChanged: (city) => unawaited(_changeCity(city)),
+      ),
+    ),
+  );
+
+  /// The city's name, or "Same as phone" when neither has one.
+  String _cityName(AppLocalizations l10n) {
+    final code = l10n.localeName.startsWith('my') ? 'my' : 'en';
+    final city = widget.settings.ownCity ?? widget.settings.phoneCity;
+    return city?.name(code) ?? l10n.watchCityFromPhone;
   }
 
   Future<void> _changeLanguage(Language language) async {
@@ -95,11 +131,15 @@ class _AppState extends State<App> {
               ),
           ],
         ),
-        home: WatchHome(
-          language: _language,
-          payload: _payload,
-          onLanguage: _openLanguage,
-          now: widget.now,
+        home: Builder(
+          builder: (context) => WatchHome(
+            language: _language,
+            payload: _payload,
+            onLanguage: _openLanguage,
+            cityName: _cityName(AppLocalizations.of(context)!),
+            onCity: _openCity,
+            now: widget.now,
+          ),
         ),
       ),
     );

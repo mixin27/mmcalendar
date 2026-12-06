@@ -53,6 +53,26 @@ class WatchPayload private constructor(json: JSONObject) {
 
         /** 1 Sabbath, 2 Sabbath eve. */
         val sab: Int = o.getInt("sab")
+
+        /** "Lent day 45 of 89", only during Buddhist Lent. */
+        val lt: String? = o.stringOrNull("lt")
+
+        /** "Sunrise 6:37 · Sunset 5:51", once a city is set. */
+        val sun: String? = o.stringOrNull("sun")
+
+        /** "Sunrise 6:37": [sun] up to its " · ". */
+        val sunrise: String? get() = sun?.substringBefore(" · ")
+
+        /** Birthdays that day, from the phone. */
+        val bd: List<Birthday> = o.optJSONArray("bd")?.objects()?.map { Birthday(it) } ?: emptyList()
+    }
+
+    class Birthday(o: JSONObject) {
+        /** "Ma Hla's birthday". */
+        val name: String = o.getString("n")
+
+        /** "Turns 30". */
+        val age: String = o.optString("a")
     }
 
     class Upcoming(o: JSONObject) {
@@ -107,5 +127,7 @@ class WatchPayload private constructor(json: JSONObject) {
 }
 
 private fun JSONArray.objects(): List<JSONObject> = (0 until length()).map { getJSONObject(it) }
+
+private fun JSONObject.stringOrNull(key: String): String? = if (isNull(key)) null else getString(key)
 
 private fun JSONArray.strings(): List<String> = (0 until length()).map { getString(it) }

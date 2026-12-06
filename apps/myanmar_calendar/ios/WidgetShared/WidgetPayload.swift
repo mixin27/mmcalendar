@@ -67,10 +67,20 @@ struct WidgetPayload: Decodable {
         let lt: String?
         /// "Sunrise 6:37 · Sunset 5:51", once a city is picked.
         let sun: String?
+        /// Birthdays that day; older payloads and plain days leave it out.
+        let bd: [Birthday]?
+
+        var birthdays: [Birthday] { bd ?? [] }
 
         var isSabbath: Bool { sab == 1 }
         var isSabbathEve: Bool { sab == 2 }
         var isMoonDay: Bool { ph == 1 || ph == 3 }
+    }
+
+    /// A birthday on a day: "Ma Hla's birthday", "Turns 30".
+    struct Birthday: Decodable, Hashable {
+        let n: String
+        let a: String?
     }
 
     struct Month: Decodable {

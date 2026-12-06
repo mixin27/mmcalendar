@@ -3656,4 +3656,12 @@ class AppLocalizationsMy extends AppLocalizations {
 
   @override
   String get widgetCountdownPinned => 'အနီးဆုံး ရေတွက်နေသည့်နေ့';
+
+  @override
+  String get watchCityFromPhone => 'ဖုန်းအတိုင်း';
+
+  @override
+  String watchCityFromPhoneNamed(String city) {
+    return 'ဖုန်းအတိုင်း ($city)';
+  }
 }

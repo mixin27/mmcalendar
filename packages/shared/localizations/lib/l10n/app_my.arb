@@ -2334,5 +2334,7 @@
   "countdownsEmpty": "ရေတွက်ရန် မရှိသေးပါ။ အားလပ်ရက်၊ ပွဲ သို့မဟုတ် လူတစ်ဦး၏ စာမျက်နှာတွင် “ပင်မစာမျက်နှာတွင် ရက်ရေတွက်ရန်” ကို ဖွင့်ပါ။",
   "countdownPassed": "ကျော်လွန်ပြီ",
   "countdownRemove": "ဖယ်ရှားရန်",
-  "widgetCountdownPinned": "အနီးဆုံး ရေတွက်နေသည့်နေ့"
+  "widgetCountdownPinned": "အနီးဆုံး ရေတွက်နေသည့်နေ့",
+  "watchCityFromPhone": "ဖုန်းအတိုင်း",
+  "watchCityFromPhoneNamed": "ဖုန်းအတိုင်း ({city})"
 }

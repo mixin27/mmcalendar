@@ -3723,4 +3723,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get widgetCountdownPinned => 'Soonest pinned countdown';
+
+  @override
+  String get watchCityFromPhone => 'Same as phone';
+
+  @override
+  String watchCityFromPhoneNamed(String city) {
+    return 'Same as phone ($city)';
+  }
 }

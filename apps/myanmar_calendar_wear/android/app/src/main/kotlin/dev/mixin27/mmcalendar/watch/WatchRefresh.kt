@@ -8,9 +8,13 @@ import androidx.wear.watchface.complications.datasource.ComplicationDataSourceUp
 /** Asks the system to redraw the Tile and every complication slot using ours. */
 object WatchRefresh {
     fun requestAll(context: Context) {
-        TileService.getUpdater(context).requestUpdate(CalendarTileService::class.java)
+        // The Tile updater binds to a service, which a BroadcastReceiver's
+        // own context may not do (MidnightReceiver crashed on app updates
+        // and clock changes); the application context may.
+        val app = context.applicationContext
+        TileService.getUpdater(app).requestUpdate(CalendarTileService::class.java)
         ComplicationDataSourceUpdateRequester
-            .create(context, ComponentName(context, MoonComplicationService::class.java))
+            .create(app, ComponentName(app, MoonComplicationService::class.java))
             .requestUpdateAll()
     }
 }

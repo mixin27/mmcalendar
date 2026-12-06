@@ -338,5 +338,66 @@ void main() {
         (full['days']! as List).take(WidgetPayloadBuilder.slimDays).toList(),
       );
     });
+
+    test('birthdays and sunrise on the slim days', () {
+      final birthdays = [
+        WidgetBirthday(date: DateTime(2026, 10, 20), name: 'Ma Hla', turns: 30),
+        WidgetBirthday(
+          date: DateTime(2026, 10, 20),
+          name: 'Ko Aung',
+          turns: 41,
+          myanmar: true,
+        ),
+        // Past the slim days: left out.
+        WidgetBirthday(date: DateTime(2027, 3, 1), name: 'Later', turns: 5),
+      ];
+      Map<Object?, Map> days(Language language) => {
+        for (final d
+            in WidgetPayloadBuilder.buildSlim(
+                  today: today,
+                  language: language,
+                  city: SkyCities.byId('mandalay'),
+                  birthdays: birthdays,
+                )['days']!
+                as List)
+          (d as Map)['d']: d,
+      };
+      final en = days(Language.english);
+      expect(en['2026-10-20']!['bd'], [
+        {'n': "Ma Hla's birthday", 'a': 'Turns 30'},
+        {'n': "Ko Aung's Myanmar birthday", 'a': 'Turns 41'},
+      ]);
+      expect(en['2026-10-19']!.containsKey('bd'), isFalse);
+      expect(en.values.where((d) => d['bd'] != null).map((d) => d['d']), [
+        '2026-10-20',
+      ]);
+      expect(en['2026-10-18']!['sun'], startsWith('Sunrise '));
+      final my = days(Language.myanmar)['2026-10-20']!['bd'] as List;
+      expect((my.first as Map)['a'], contains('၃၀'));
+    });
+
+    test('a birthday as the phone sends it reads back the same', () {
+      final b = WidgetBirthday(
+        date: DateTime(2026, 12, 25),
+        name: 'မမြ',
+        turns: 7,
+        myanmar: true,
+      );
+      expect(b.toJson(), {'d': '2026-12-25', 'n': 'မမြ', 'a': 7, 'm': true});
+      final back = WidgetBirthday.fromJson(b.toJson())!;
+      expect(
+        (back.date, back.name, back.turns, back.myanmar),
+        (b.date, b.name, b.turns, b.myanmar),
+      );
+      expect(
+        WidgetBirthday(
+          date: DateTime(2026, 1, 2),
+          name: 'A',
+          turns: 1,
+        ).toJson().containsKey('m'),
+        isFalse,
+      );
+      expect(WidgetBirthday.fromJson({'n': 'No date'}), isNull);
+    });
   });
 }

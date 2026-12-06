@@ -18,6 +18,10 @@ abstract final class WatchIcons {
   static const WatchIconData checkCircleFilled =
       HugeIcons.strokeRoundedCheckmarkCircle02;
   static const WatchIconData error = HugeIcons.strokeRoundedAlertCircle;
+  static const WatchIconData birthday = HugeIcons.strokeRoundedBirthdayCake;
+  static const WatchIconData sunrise = HugeIcons.strokeRoundedSunrise;
+  static const WatchIconData lent = HugeIcons.strokeRoundedLeaf01;
+  static const WatchIconData location = HugeIcons.strokeRoundedLocation01;
   static final WatchIconData starFilled = _filled(HugeIcons.strokeRoundedStar);
   static final WatchIconData circleFilled = _filled(
     HugeIcons.strokeRoundedCircle,

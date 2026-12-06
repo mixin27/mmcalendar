@@ -65,6 +65,8 @@ dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
     // Home screen widgets (same Glance as the home_widget plugin).
     implementation("androidx.glance:glance-appwidget:1.1.1")
+    // Sends birthdays and the city to the Wear OS app (WearSync).
+    implementation("com.google.android.gms:play-services-wearable:19.0.0")
     // JVM tests for the widgets' JSON code; Android's own org.json is a stub
     // off the device.
     testImplementation("junit:junit:4.13.2")

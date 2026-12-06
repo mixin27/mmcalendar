@@ -10,6 +10,8 @@ struct WatchComplications: WidgetBundle {
         MoonComplication()
         DateComplication()
         LineComplication()
+        LentLineComplication()
+        SunLineComplication()
         CornerComplication()
     }
 }
@@ -132,6 +134,35 @@ struct LineComplication: Widget {
         }
         .configurationDisplayName("Myanmar date line")
         .description("The Myanmar date in one line.")
+        .supportedFamilies([.accessoryInline])
+    }
+}
+
+/// The Buddhist Lent day in one line, or the Myanmar date outside Lent.
+struct LentLineComplication: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "WatchLentLineComplication", provider: DayProvider()) { entry in
+            ComplicationShell(entry: entry) { _, day in
+                Text(day.lt ?? day.my)
+            }
+        }
+        .configurationDisplayName("Lent day line")
+        .description("The day of Buddhist Lent, or the Myanmar date outside it.")
+        .supportedFamilies([.accessoryInline])
+    }
+}
+
+/// Sunrise and sunset in one line, once a city is picked on the iPhone;
+/// the Myanmar date until then.
+struct SunLineComplication: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "WatchSunLineComplication", provider: DayProvider()) { entry in
+            ComplicationShell(entry: entry) { _, day in
+                Text(day.sun ?? day.my)
+            }
+        }
+        .configurationDisplayName("Sunrise line")
+        .description("Sunrise and sunset in the city picked on your iPhone.")
         .supportedFamilies([.accessoryInline])
     }
 }

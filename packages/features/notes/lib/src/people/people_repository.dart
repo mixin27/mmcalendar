@@ -129,7 +129,7 @@ PeopleRepository? get peopleRepository =>
     : null;
 
 /// People and their birthdays, stored in the app database.
-class PeopleRepository {
+class PeopleRepository implements BirthdaysPort {
   PeopleRepository(
     this._dao, {
     DateTime Function()? clock,
@@ -284,6 +284,21 @@ class PeopleRepository {
     DateTime from,
     DateTime to,
   ) => watchAll().map((people) => birthdaysBetween(people, from, to));
+
+  @override
+  Stream<List<BirthdayMark>> watchBirthdayMarks(DateTime from, DateTime to) =>
+      watchBirthdays(from, to).map(
+        (days) => [
+          for (final day in days.keys.toList()..sort())
+            for (final b in days[day]!)
+              BirthdayMark(
+                date: day,
+                name: b.person.name,
+                turns: b.turns,
+                myanmar: b.kind == BirthdayKind.myanmar,
+              ),
+        ],
+      );
 
   /// [date]'s birthdays, as people change.
   Stream<List<Birthday>> watchDay(DateTime date) =>
