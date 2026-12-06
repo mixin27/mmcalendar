@@ -3,10 +3,7 @@ import 'dart:typed_data';
 
 import 'package:calendar_studio/calendar_studio.dart';
 import 'package:flutter/foundation.dart' show compute, kIsWeb;
-import 'package:file_picker/file_picker.dart';
 import 'package:integrations_database/integrations_database.dart';
-import 'package:printing/printing.dart';
-import 'package:share_plus/share_plus.dart';
 import 'package:shared_core/shared_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -178,6 +175,7 @@ class _StudioTemplateStore implements CalendarStudioTemplateStore {
   Future<void> delete(String id) => _database.delete(id);
 }
 
+/// Studio's exports go through the app's [FileDeliveryPort].
 class _StudioExportDelivery implements CalendarStudioExportDelivery {
   const _StudioExportDelivery();
 
@@ -186,40 +184,18 @@ class _StudioExportDelivery implements CalendarStudioExportDelivery {
     CalendarStudioExportArtifact artifact, {
     CalendarStudioExportDestination destination =
         CalendarStudioExportDestination.save,
-  }) async {
-    final bytes = Uint8List.fromList(artifact.bytes);
-    switch (destination) {
-      case CalendarStudioExportDestination.save:
-        await FilePicker.platform.saveFile(
-          dialogTitle: 'Save calendar export',
-          fileName: artifact.name,
-          bytes: bytes,
-        );
-      case CalendarStudioExportDestination.share:
-        await SharePlus.instance.share(
-          ShareParams(
-            title: 'Calendar Studio export',
-            subject: artifact.name,
-            files: [
-              XFile.fromData(
-                bytes,
-                mimeType: artifact.mimeType,
-                name: artifact.name,
-              ),
-            ],
-            fileNameOverrides: [artifact.name],
-          ),
-        );
-      case CalendarStudioExportDestination.print:
-        if (artifact.mimeType != 'application/pdf') {
-          throw ArgumentError('Only PDF calendar exports can be printed.');
-        }
-        await Printing.layoutPdf(
-          name: artifact.name,
-          onLayout: (_) async => bytes,
-        );
-    }
-  }
+  }) => getIt<FileDeliveryPort>().deliver(
+    DeliveredFile(
+      name: artifact.name,
+      mimeType: artifact.mimeType,
+      bytes: Uint8List.fromList(artifact.bytes),
+    ),
+    destination: switch (destination) {
+      CalendarStudioExportDestination.save => FileDestination.save,
+      CalendarStudioExportDestination.share => FileDestination.share,
+      CalendarStudioExportDestination.print => FileDestination.print,
+    },
+  );
 }
 
 CalendarStudioProject _decodeProject(String documentJson) =>

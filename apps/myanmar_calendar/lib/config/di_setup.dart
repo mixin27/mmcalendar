@@ -24,6 +24,7 @@ import 'package:workmanager/workmanager.dart';
 import '../services/auto_backup.dart';
 import 'legacy_cleanup.dart';
 import 'services/method_channel_app_icon_port.dart';
+import 'app_file_delivery.dart';
 
 final getIt = GetIt.instance;
 
@@ -40,6 +41,8 @@ Future<void> initializeDependencies({bool firebaseInitialized = true}) async {
   getIt.registerSingleton<DayNotesRepository>(dayNotes);
   getIt.registerSingleton<DayNotesPort>(dayNotes);
   getIt.registerSingleton<MeritRepository>(MeritRepository(database.meritDao));
+  // Save, share and print for made files (Studio, the year planner).
+  getIt.registerSingleton<FileDeliveryPort>(const AppFileDelivery());
 
   // The installed version, for About, App Update and What's new.
   final packageInfo = await PackageInfo.fromPlatform();

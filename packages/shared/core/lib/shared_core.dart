@@ -47,6 +47,7 @@ export 'src/ports/crashlytics_port.dart';
 export 'src/ports/display_preferences_port.dart';
 export 'src/ports/event_actions_port.dart';
 export 'src/ports/event_markers_port.dart';
+export 'src/ports/file_delivery_port.dart';
 export 'src/ports/day_notes_port.dart';
 export 'src/ports/holiday_config_port.dart';
 export 'src/ports/holiday_overrides_port.dart';

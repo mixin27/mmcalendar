@@ -4679,5 +4679,42 @@
   "installBannerAction": "Install",
   "@installBannerAction": {
     "description": "Toast action that installs the web app."
+  },
+  "yearPlanner": "Year planner",
+  "@yearPlanner": {
+    "description": "Views › Year action and sheet title: a one-page year calendar to print or save as PDF."
+  },
+  "yearPlannerHint": "One page with every month, public holidays, Sabbath days and full and new moons.",
+  "@yearPlannerHint": {
+    "description": "Year planner sheet: what the page shows."
+  },
+  "yearPlannerPortrait": "Portrait",
+  "@yearPlannerPortrait": {
+    "description": "Year planner: upright page."
+  },
+  "yearPlannerLandscape": "Landscape",
+  "@yearPlannerLandscape": {
+    "description": "Year planner: sideways page."
+  },
+  "yearPlannerPrint": "Print",
+  "@yearPlannerPrint": {
+    "description": "Year planner: opens the print dialog."
+  },
+  "yearPlannerPublicHolidays": "Public holidays",
+  "@yearPlannerPublicHolidays": {
+    "description": "Year planner page: heading of the holiday list."
+  },
+  "yearPlannerMyanmarYears": "Myanmar years {years}",
+  "@yearPlannerMyanmarYears": {
+    "description": "Year planner page subtitle: the Myanmar years the Western year spans, e.g. 1388–1389.",
+    "placeholders": {
+      "years": {
+        "type": "String"
+      }
+    }
+  },
+  "yearPlannerFailed": "Couldn't make the year planner. Try again.",
+  "@yearPlannerFailed": {
+    "description": "Year planner: making the PDF failed."
   }
 }

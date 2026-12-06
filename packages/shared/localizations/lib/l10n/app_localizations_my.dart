@@ -3478,4 +3478,30 @@ class AppLocalizationsMy extends AppLocalizations {
 
   @override
   String get installBannerAction => 'ထည့်ရန်';
+
+  @override
+  String get yearPlanner => 'တစ်နှစ်စာ ပြက္ခဒိန်';
+
+  @override
+  String get yearPlannerHint => 'လအားလုံး၊ ရုံးပိတ်ရက်များ၊ ဥပုသ်နေ့များ၊ လပြည့်နှင့် လကွယ်နေ့များကို စာမျက်နှာတစ်ခုတည်းတွင် ပြပါသည်။';
+
+  @override
+  String get yearPlannerPortrait => 'ဒေါင်လိုက်';
+
+  @override
+  String get yearPlannerLandscape => 'အလျားလိုက်';
+
+  @override
+  String get yearPlannerPrint => 'ပုံနှိပ်ရန်';
+
+  @override
+  String get yearPlannerPublicHolidays => 'ရုံးပိတ်ရက်များ';
+
+  @override
+  String yearPlannerMyanmarYears(String years) {
+    return 'မြန်မာနှစ် $years';
+  }
+
+  @override
+  String get yearPlannerFailed => 'တစ်နှစ်စာ ပြက္ခဒိန် မပြုလုပ်နိုင်ပါ။ ထပ်စမ်းကြည့်ပါ။';
 }

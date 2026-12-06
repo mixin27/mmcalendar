@@ -3545,4 +3545,30 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get installBannerAction => 'Install';
+
+  @override
+  String get yearPlanner => 'Year planner';
+
+  @override
+  String get yearPlannerHint => 'One page with every month, public holidays, Sabbath days and full and new moons.';
+
+  @override
+  String get yearPlannerPortrait => 'Portrait';
+
+  @override
+  String get yearPlannerLandscape => 'Landscape';
+
+  @override
+  String get yearPlannerPrint => 'Print';
+
+  @override
+  String get yearPlannerPublicHolidays => 'Public holidays';
+
+  @override
+  String yearPlannerMyanmarYears(String years) {
+    return 'Myanmar years $years';
+  }
+
+  @override
+  String get yearPlannerFailed => 'Couldn\'t make the year planner. Try again.';
 }

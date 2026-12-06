@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
+import 'package:holidays/holidays.dart';
 import 'package:shared_localizations/shared_localizations.dart';
 import 'package:shared_ui_kit/shared_ui_kit.dart';
 
@@ -15,6 +16,8 @@ import '../../domain/entities/year_data.dart';
 import '../bloc/views_bloc.dart';
 import '../bloc/views_event.dart';
 import '../bloc/views_state.dart';
+import '../year_planner/year_planner_data.dart';
+import '../year_planner/year_planner_page_sheet.dart';
 
 class YearViewPage extends StatefulWidget {
   const YearViewPage({super.key});
@@ -101,6 +104,13 @@ class _YearViewPageState extends State<YearViewPage>
               tooltip: l10n?.nextYear ?? 'Next Year',
               onPressed: () => go(const NavigateYearNext()),
             ),
+            if (state is YearViewLoaded)
+              IconButton(
+                key: const ValueKey('year-planner'),
+                icon: const AppIcon(AppIcons.print),
+                tooltip: l10n?.yearPlanner ?? 'Year planner',
+                onPressed: () => _openPlanner(context, state.yearData),
+              ),
           ],
           slivers: [
             if (state is YearViewLoaded)
@@ -160,6 +170,25 @@ class _YearViewPageState extends State<YearViewPage>
           ],
         );
       },
+    );
+  }
+
+  void _openPlanner(BuildContext context, YearData yearData) {
+    HapticFeedback.lightImpact();
+    _analyticsService.logCustomEvent(
+      name: 'year_planner_open',
+      parameters: {'year': yearData.year},
+    );
+    final data = YearPlannerData.build(
+      yearData,
+      format: context.calendarFormat,
+      l10n: AppLocalizations.of(context)!,
+      holidays: HolidayYears.of(yearData.year, context.calendarLanguage),
+    );
+    showYearPlannerSheet(
+      context,
+      data: data,
+      delivery: getIt<FileDeliveryPort>(),
     );
   }
 
