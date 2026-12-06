@@ -15,3 +15,10 @@ Size M.
 - Uses a device-calendar plugin. Needs the calendar permission on iOS and Android. Not available on web.
 - Needs privacy policy, Data safety and App privacy updates: calendar events are read on the device and never leave it.
 - Open questions: which calendars to show (a per-calendar toggle), and whether they appear in widgets and the watch payload.
+
+## Myanmar history
+Size M.
+- Views › History: a timeline of the dynasties, from Early Pagan on, with each one's events.
+- Day details: what happened on that date in Myanmar history.
+- Uses `ChronicleService` and the 281 chronicle entries already in myanmar_calendar_dart, which the app doesn't use yet.
+- Open questions: some entries have no Myanmar translation and need one, and whether "on this day" matches the Western or the Myanmar date.
