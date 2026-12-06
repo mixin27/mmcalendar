@@ -9,6 +9,44 @@ import 'package:shared_ui_kit/shared_ui_kit.dart' show MoonPhaseState;
 
 import 'widget_strings.dart';
 
+/// A countdown pin as the widgets show it.
+class WidgetPin {
+  const WidgetPin({
+    required this.id,
+    required this.date,
+    required this.kind,
+    required this.title,
+  });
+
+  /// Stable across app runs (`holiday:thingyan`, `event:12`).
+  final String id;
+
+  /// The next day it falls on.
+  final DateTime date;
+
+  /// `holiday`, `event` or `birthday`.
+  final String kind;
+  final String title;
+
+  Map<String, Object?> toJson() => {
+    'id': id,
+    'd': WidgetPayloadBuilder._key(date),
+    'k': kind,
+    'n': title,
+  };
+
+  static WidgetPin? fromJson(Map<String, Object?> json) {
+    final date = DateTime.tryParse(json['d'] as String? ?? '');
+    if (date == null) return null;
+    return WidgetPin(
+      id: json['id'] as String? ?? '',
+      date: date,
+      kind: json['k'] as String? ?? '',
+      title: json['n'] as String? ?? '',
+    );
+  }
+}
+
 /// One event as the widgets show it.
 class WidgetAgendaEvent {
   const WidgetAgendaEvent({
@@ -77,6 +115,8 @@ class WidgetAgendaEvent {
 ///   `rec` for a repeating event's occurrence).
 /// - `year`: Myanmar year `n`, `start`, `end` (exclusive), current `month`.
 /// - `notes`: day notes' previews (`d`, `t`) over the events' fortnight.
+/// - `pins`: countdown pins still to come (`id`, `d`, `k` holiday, event or
+///   birthday, `n`), soonest first.
 /// - `styles`, `prefs`: passed through.
 ///
 /// With [Language.shan] and `preferShanYear` (Settings › Prefer Shan Year)
@@ -101,6 +141,7 @@ abstract final class WidgetPayloadBuilder {
     DateTime? generatedAt,
     int days = horizonDays,
     Map<DateTime, String> notes = const {},
+    List<WidgetPin> pins = const [],
     SkyCity? city,
   }) {
     final start = DateTime(today.year, today.month, today.day);
@@ -147,6 +188,12 @@ abstract final class WidgetPayloadBuilder {
       'notes': [
         for (final day in (notes.keys.toList()..sort()))
           {'d': _key(day), 't': notes[day]},
+      ],
+      'pins': [
+        for (final pin
+            in pins.where((p) => !p.date.isBefore(start)).toList()
+              ..sort((a, b) => a.date.compareTo(b.date)))
+          pin.toJson(),
       ],
       'year': _year(start, language, format, shanYear: shanYear),
       'styles': styles,
@@ -377,7 +424,10 @@ abstract final class WidgetPayloadBuilder {
 
   /// Interface text for widgets: Myanmar for Myanmar, English otherwise
   /// (as in [WidgetStrings]).
-  static AppLocalizations _l10n(Language language) => lookupAppLocalizations(
+  static AppLocalizations _l10n(Language language) => l10nFor(language);
+
+  /// Interface text for widgets in [language]'s interface language.
+  static AppLocalizations l10nFor(Language language) => lookupAppLocalizations(
     Locale(language == Language.myanmar ? 'my' : 'en'),
   );
 

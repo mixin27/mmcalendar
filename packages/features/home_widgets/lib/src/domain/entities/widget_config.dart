@@ -9,7 +9,10 @@ enum CountdownTarget {
   fullMoon,
   newMoon,
   sabbath,
-  thingyan;
+  thingyan,
+
+  /// The soonest countdown pin (Home › Countdowns).
+  pinned;
 
   static CountdownTarget fromName(String? name) =>
       values.firstWhere((t) => t.name == name, orElse: () => fullMoon);

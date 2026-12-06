@@ -7,6 +7,7 @@ import 'package:shared_core/shared_core.dart';
 import 'package:shared_localizations/shared_localizations.dart';
 import 'package:shared_ui_kit/shared_ui_kit.dart';
 
+import '../../countdowns/countdown_widgets.dart';
 import 'astro_phrases.dart';
 import 'calendar_colors.dart';
 import 'day_cells.dart';
@@ -17,8 +18,8 @@ import 'lent_group.dart';
 ///
 /// Collapsed, it peeks with a one-line summary of the selected day (today
 /// by default). Pulled up, it shows that day's events, a link to the full
-/// Day Details, the next 30 days of holidays, Sabbaths, moons and events,
-/// and the Calendar Studio row.
+/// Day Details, the pinned Countdowns, the next 30 days of holidays,
+/// Sabbaths, moons and events, and the Calendar Studio row.
 class HomeDaySheet extends StatefulWidget {
   const HomeDaySheet({
     super.key,
@@ -205,6 +206,10 @@ class _HomeDaySheetState extends State<HomeDaySheet> {
                 ],
               ),
               const SizedBox(height: 14),
+              CountdownsGroup(
+                today: widget.today,
+                padding: const EdgeInsets.only(bottom: 14),
+              ),
               _UpcomingGroup(
                 today: widget.today,
                 events: widget.upcomingEvents,

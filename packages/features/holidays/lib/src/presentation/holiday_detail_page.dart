@@ -157,6 +157,17 @@ class HolidayDetailPage extends StatelessWidget {
             ],
           ),
         if (occurrence != null) HolidayReminderGroup(entry: entry),
+        if (occurrence != null && countdownPins != null)
+          AppGroup(
+            children: [
+              CountdownPinRow(
+                kind: CountdownPinKind.holiday,
+                ref: entry.id,
+                title: l10n.countdownPin,
+                subtitle: l10n.countdownPinSubtitle,
+              ),
+            ],
+          ),
         if (about != null)
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 4),

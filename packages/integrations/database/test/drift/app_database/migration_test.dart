@@ -7,7 +7,7 @@ import 'package:path/path.dart' as p;
 import 'package:sqlite3/sqlite3.dart' as sqlite;
 
 void main() {
-  test('manual migration from v1 to v10 preserves data, adds Studio and '
+  test('manual migration from v1 to v11 preserves data, adds Studio and '
       'notes storage and keeps the Detailed grid', () async {
     final tempDir = await Directory.systemTemp.createTemp(
       'mmcalendar_migration_',
@@ -26,7 +26,7 @@ void main() {
           .customSelect('PRAGMA user_version')
           .map((row) => row.read<int>('user_version'))
           .getSingle();
-      expect(userVersion, 10);
+      expect(userVersion, 11);
 
       final hasDayNotesTable = await migratedDb
           .customSelect('''
@@ -57,6 +57,16 @@ void main() {
           .map((row) => row.read<int>('c'))
           .getSingle();
       expect(hasPeopleTable, 1);
+
+      final hasPinsTable = await migratedDb
+          .customSelect('''
+            SELECT COUNT(*) AS c
+            FROM sqlite_master
+            WHERE type = 'table' AND name = 'countdown_pins'
+            ''')
+          .map((row) => row.read<int>('c'))
+          .getSingle();
+      expect(hasPinsTable, 1);
 
       // The install never picked a grid: it keeps Detailed rather than
       // switching to the new default.

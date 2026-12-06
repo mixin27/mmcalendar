@@ -31,13 +31,22 @@ import java.time.temporal.ChronoUnit
 class CountdownWidget : CalendarWidget() {
     override val sizes = setOf(WidgetSizes.small)
 
-    private fun target(w: WidgetScope): WidgetPayload.Upcoming? =
-        when (WidgetSettings.countdown(w.prefs, w.appWidgetId, w.payload)) {
+    private fun target(w: WidgetScope): WidgetPayload.Upcoming? {
+        val choice = WidgetSettings.countdown(w.prefs, w.appWidgetId, w.payload)
+        val pins = w.payload.pins(w.today)
+        // One pin ("pin:<id>"), or the soonest; once it has passed or been
+        // removed, the soonest pin, then the next full moon.
+        if (choice.startsWith(WidgetSettings.PIN_PREFIX) || choice == "pinned") {
+            val id = choice.removePrefix(WidgetSettings.PIN_PREFIX)
+            (pins.firstOrNull { it.id == id } ?: pins.firstOrNull())?.let { return it.upcoming() }
+        }
+        return when (choice) {
             "thingyan" -> w.payload.thingyan
             "sabbath" -> w.payload.upcoming(w.today).firstOrNull { it.k == "sabbath" }
             "newMoon" -> w.payload.upcoming(w.today).firstOrNull { it.k == "newMoon" }
             else -> w.payload.upcoming(w.today).firstOrNull { it.k == "fullMoon" }
         }
+    }
 
     override fun link(w: WidgetScope) = target(w)?.let { "day/${it.d}" } ?: "today"
 
@@ -51,8 +60,8 @@ class CountdownWidget : CalendarWidget() {
                     Spacer(GlanceModifier.width(6.dp))
                 }
                 if (target != null) {
-                    val thingyan = target.k == "thingyan"
-                    Chip(target.n, if (thingyan) w.p.holiday else w.p.accent, if (thingyan) w.p.holidaySoft else w.p.soft)
+                    val holiday = target.k == "thingyan" || target.k == "holiday"
+                    Chip(target.n, if (holiday) w.p.holiday else w.p.accent, if (holiday) w.p.holidaySoft else w.p.soft)
                 }
             }
             Spacer(GlanceModifier.defaultWeight())

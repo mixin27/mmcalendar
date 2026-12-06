@@ -25,6 +25,8 @@ import 'daos/merit_dao.dart';
 import 'tables/merit_entries_table.dart';
 import 'daos/people_dao.dart';
 import 'tables/people_table.dart';
+import 'daos/countdown_pins_dao.dart';
+import 'tables/countdown_pins_table.dart';
 
 part 'app_database.g.dart';
 
@@ -43,6 +45,7 @@ part 'app_database.g.dart';
     DayNotes,
     MeritEntries,
     People,
+    CountdownPins,
   ],
   daos: [
     CalendarDao,
@@ -54,6 +57,7 @@ part 'app_database.g.dart';
     DayNotesDao,
     MeritDao,
     PeopleDao,
+    CountdownPinsDao,
   ],
 )
 class AppDatabase extends _$AppDatabase {
@@ -68,7 +72,7 @@ class AppDatabase extends _$AppDatabase {
   }
 
   @override
-  int get schemaVersion => 10;
+  int get schemaVersion => 11;
 
   @override
   MigrationStrategy get migration {
@@ -117,6 +121,9 @@ class AppDatabase extends _$AppDatabase {
         }
         if (from < 10) {
           await m.create(people);
+        }
+        if (from < 11) {
+          await m.create(countdownPins);
         }
       },
       beforeOpen: (details) async {

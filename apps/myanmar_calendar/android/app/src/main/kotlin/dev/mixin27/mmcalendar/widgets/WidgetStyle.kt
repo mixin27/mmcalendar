@@ -67,6 +67,9 @@ class WidgetLook(val style: WidgetStyleId, val palette: Palette) {
 object WidgetSettings {
     const val STANDARD = "standard"
 
+    /** A Countdown widget set to one pin: `pin:holiday:thingyan`. */
+    const val PIN_PREFIX = "pin:"
+
     /** home_widget's preferences file (internal to the plugin). */
     const val PREFERENCES = "HomeWidgetPreferences"
 

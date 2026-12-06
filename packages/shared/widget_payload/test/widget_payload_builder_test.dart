@@ -234,6 +234,49 @@ void main() {
     expect((cells.first as Map).containsKey('today'), isFalse);
   });
 
+  test('pins still to come go in soonest first, and round-trip', () {
+    final dentist = WidgetPin(
+      id: 'event:7',
+      date: DateTime(2026, 11, 2),
+      kind: 'event',
+      title: 'Dentist',
+    );
+    final payload = WidgetPayloadBuilder.build(
+      today: today,
+      language: Language.english,
+      pins: [
+        dentist,
+        WidgetPin(
+          id: 'birthday:3',
+          date: DateTime(2026, 10, 20),
+          kind: 'birthday',
+          title: "Ma Hla's birthday",
+        ),
+        // Passed: a cached pin from before today.
+        WidgetPin(
+          id: 'holiday:x',
+          date: today.subtract(const Duration(days: 1)),
+          kind: 'holiday',
+          title: 'Old',
+        ),
+      ],
+    );
+    expect(payload['pins'], [
+      {
+        'id': 'birthday:3',
+        'd': '2026-10-20',
+        'k': 'birthday',
+        'n': "Ma Hla's birthday",
+      },
+      {'id': 'event:7', 'd': '2026-11-02', 'k': 'event', 'n': 'Dentist'},
+    ]);
+    final back = WidgetPin.fromJson(dentist.toJson())!;
+    expect(
+      (back.id, back.date, back.kind, back.title),
+      ('event:7', DateTime(2026, 11, 2), 'event', 'Dentist'),
+    );
+  });
+
   test('notes go in by day, earliest first, with the widget words', () {
     final payload = WidgetPayloadBuilder.build(
       today: today,

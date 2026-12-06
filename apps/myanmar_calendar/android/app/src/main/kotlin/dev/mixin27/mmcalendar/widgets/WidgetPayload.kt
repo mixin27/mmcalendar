@@ -37,6 +37,9 @@ class WidgetPayload private constructor(json: JSONObject) {
     val notes: Map<String, String> = json.optJSONArray("notes")?.map { it }
         ?.associate { it.getString("d") to it.getString("t") } ?: emptyMap()
 
+    /** Countdown pins (`id`, `d`, `k`, `n`), soonest first; older payloads leave them out. */
+    val pins: List<Pin> = json.optJSONArray("pins")?.map { Pin(it) } ?: emptyList()
+
     private val dayIndex = days.associateBy { it.d }
 
     class Strings(o: JSONObject) {
@@ -110,6 +113,22 @@ class WidgetPayload private constructor(json: JSONObject) {
 
     class Upcoming(val d: String, val k: String?, val n: String) {
         constructor(o: JSONObject) : this(o.getString("d"), o.optString("k").ifEmpty { null }, o.getString("n"))
+    }
+
+    /** A countdown pin: [k] is holiday, event or birthday. */
+    class Pin(o: JSONObject) {
+        val id: String = o.getString("id")
+        val d: String = o.getString("d")
+        val k: String = o.optString("k")
+        val n: String = o.getString("n")
+
+        fun upcoming() = Upcoming(d, k, n)
+    }
+
+    /** Pins from [from] on. */
+    fun pins(from: LocalDate): List<Pin> {
+        val key = from.toString()
+        return pins.filter { it.d >= key }
     }
 
     class Event(o: JSONObject) {

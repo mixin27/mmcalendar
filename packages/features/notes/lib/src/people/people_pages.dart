@@ -276,6 +276,17 @@ class PersonPage extends StatelessWidget {
                   ),
               ],
             ),
+            if (countdownPins != null)
+              AppGroup(
+                children: [
+                  CountdownPinRow(
+                    kind: CountdownPinKind.birthday,
+                    ref: '${person.id}',
+                    title: l10n.countdownPin,
+                    subtitle: l10n.countdownPinSubtitle,
+                  ),
+                ],
+              ),
             AppGroup(
               children: [
                 AppRow(

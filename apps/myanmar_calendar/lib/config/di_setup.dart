@@ -42,6 +42,10 @@ Future<void> initializeDependencies({bool firebaseInitialized = true}) async {
   getIt.registerSingleton<DayNotesRepository>(dayNotes);
   getIt.registerSingleton<DayNotesPort>(dayNotes);
   getIt.registerSingleton<MeritRepository>(MeritRepository(database.meritDao));
+  // Home's Countdowns; pins of events and people deleted since are dropped.
+  final pins = CountdownPinsStore(database.countdownPinsDao);
+  getIt.registerSingleton<CountdownPinsPort>(pins);
+  unawaited(pins.prune());
   // Save, share and print for made files (Studio, the year planner).
   getIt.registerSingleton<FileDeliveryPort>(const AppFileDelivery());
   // Sabbath practice's meditation bell.

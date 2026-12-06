@@ -22,7 +22,7 @@ enum StyleOption: String, AppEnum {
 }
 
 enum CountdownOption: String, AppEnum {
-    case standard, fullMoon, newMoon, sabbath, thingyan
+    case standard, fullMoon, newMoon, sabbath, thingyan, pinned
 
     static var typeDisplayRepresentation: TypeDisplayRepresentation = "Count down to"
     static var caseDisplayRepresentations: [CountdownOption: DisplayRepresentation] = [
@@ -31,7 +31,31 @@ enum CountdownOption: String, AppEnum {
         .newMoon: "Next new moon",
         .sabbath: "Next Sabbath",
         .thingyan: "Thingyan",
+        .pinned: "Pinned countdown",
     ]
+}
+
+/// A countdown pinned in the app (Home › Countdowns), from the payload.
+struct PinEntity: AppEntity {
+    let id: String
+    let name: String
+
+    static var typeDisplayRepresentation: TypeDisplayRepresentation = "Pinned countdown"
+    static var defaultQuery = PinQuery()
+
+    var displayRepresentation: DisplayRepresentation { DisplayRepresentation(title: "\(name)") }
+}
+
+struct PinQuery: EntityQuery {
+    func entities(for identifiers: [PinEntity.ID]) async throws -> [PinEntity] {
+        all().filter { identifiers.contains($0.id) }
+    }
+
+    func suggestedEntities() async throws -> [PinEntity] { all() }
+
+    private func all() -> [PinEntity] {
+        (PayloadStore.load()?.pins ?? []).map { PinEntity(id: $0.id, name: $0.n) }
+    }
 }
 
 /// Widgets whose only setting is their style.
@@ -56,8 +80,27 @@ struct CountdownIntent: StyledIntent {
     @Parameter(title: "Count down to", default: .standard)
     var target: CountdownOption
 
+    /// With Pinned countdown: which pin; none means the soonest.
+    @Parameter(title: "Pin")
+    var pin: PinEntity?
+
     @Parameter(title: "Style", default: .standard)
     var style: StyleOption
+
+    static var parameterSummary: some ParameterSummary {
+        When(\.$target, .equalTo, .pinned) {
+            Summary {
+                \.$target
+                \.$pin
+                \.$style
+            }
+        } otherwise: {
+            Summary {
+                \.$target
+                \.$style
+            }
+        }
+    }
 
     init() {}
 }
@@ -150,6 +193,8 @@ struct PayloadEntry: TimelineEntry {
     let payload: WidgetPayload?
     let styleName: String
     var countdown: CountdownOption = .standard
+    /// The Countdown widget's pin, when it counts down to one.
+    var pinId: String? = nil
 
     var day: WidgetPayload.Day? { payload?.day(for: date) }
 }
@@ -158,6 +203,7 @@ struct PayloadEntry: TimelineEntry {
 /// most 60), so the date rolls over without the app running.
 struct PayloadProvider<Intent: StyledIntent>: AppIntentTimelineProvider {
     var countdown: (Intent) -> CountdownOption = { _ in .standard }
+    var pin: (Intent) -> String? = { _ in nil }
 
     func placeholder(in context: Context) -> PayloadEntry {
         PayloadEntry(date: .now, payload: PayloadStore.load(), styleName: "app")
@@ -185,7 +231,8 @@ struct PayloadProvider<Intent: StyledIntent>: AppIntentTimelineProvider {
             date: date,
             payload: payload,
             styleName: configuration.style.resolved(default: payload?.prefs.style ?? "app"),
-            countdown: countdown(configuration)
+            countdown: countdown(configuration),
+            pinId: pin(configuration)
         )
     }
 }

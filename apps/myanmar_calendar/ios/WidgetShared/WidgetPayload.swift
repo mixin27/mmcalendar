@@ -19,6 +19,18 @@ struct WidgetPayload: Decodable {
     let prefs: Prefs
     /// Day notes' previews; older payloads leave them out.
     let notes: [Note]?
+    /// Countdown pins, soonest first; older payloads leave them out.
+    let pins: [Pin]?
+
+    /// A countdown pin: `k` is holiday, event or birthday.
+    struct Pin: Decodable {
+        let id: String
+        let d: String
+        let k: String
+        let n: String
+
+        var upcoming: Upcoming { Upcoming(d: d, k: k, n: n) }
+    }
 
     struct Strings: Decodable {
         let today, tomorrow, inDays, daysUnit, comingUp, events, noEvents, allDay: String
@@ -187,6 +199,12 @@ extension WidgetPayload {
         guard let target = DayKey.date(key) else { return nil }
         let start = Calendar.current.startOfDay(for: date)
         return Calendar.current.dateComponents([.day], from: start, to: target).day
+    }
+
+    /// Countdown pins from [date] on.
+    func pins(from date: Date) -> [Pin] {
+        let key = DayKey.string(date)
+        return (pins ?? []).filter { $0.d >= key }
     }
 
     /// Coming-up items from [date] on.

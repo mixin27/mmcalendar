@@ -10,12 +10,12 @@ struct CountdownWidget: Widget {
         AppIntentConfiguration(
             kind: kind,
             intent: CountdownIntent.self,
-            provider: PayloadProvider<CountdownIntent>(countdown: { $0.target })
+            provider: PayloadProvider<CountdownIntent>(countdown: { $0.target }, pin: { $0.pin?.id })
         ) { entry in
             CountdownView(entry: entry)
         }
         .configurationDisplayName("Countdown")
-        .description("Days until the next full moon, Sabbath or Thingyan.")
+        .description("Days until the next full moon, Sabbath, Thingyan or a countdown you pinned.")
         .supportedFamilies([.systemSmall])
     }
 }
@@ -34,8 +34,9 @@ struct CountdownView: View {
                     }
                     Spacer()
                     if let target {
-                        Chip(text: target.n, foreground: target.k == "thingyan" ? p.holiday : p.accent,
-                             background: target.k == "thingyan" ? p.holidaySoft : p.soft)
+                        let holiday = target.k == "thingyan" || target.k == "holiday"
+                        Chip(text: target.n, foreground: holiday ? p.holiday : p.accent,
+                             background: holiday ? p.holidaySoft : p.soft)
                     }
                 }
                 Spacer(minLength: 0)
@@ -57,6 +58,14 @@ struct CountdownView: View {
         let option = entry.countdown == .standard
             ? CountdownOption(rawValue: payload.prefs.cd) ?? .fullMoon
             : entry.countdown
+        if option == .pinned {
+            // The chosen pin, or the soonest; once it has passed or been
+            // removed, the soonest, then the next full moon.
+            let pins = payload.pins(from: entry.date)
+            if let pin = pins.first(where: { $0.id == entry.pinId }) ?? pins.first {
+                return pin.upcoming
+            }
+        }
         switch option {
         case .thingyan:
             return payload.thingyan.map { .init(d: $0.d, k: "thingyan", n: $0.n) }

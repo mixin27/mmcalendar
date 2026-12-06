@@ -24,6 +24,8 @@ export 'src/database/tables/merit_entries_table.dart';
 export 'src/database/daos/merit_dao.dart';
 export 'src/database/tables/people_table.dart';
 export 'src/database/daos/people_dao.dart';
+export 'src/database/tables/countdown_pins_table.dart';
+export 'src/database/daos/countdown_pins_dao.dart';
 
 // Models
 export 'src/models/base_model.dart';

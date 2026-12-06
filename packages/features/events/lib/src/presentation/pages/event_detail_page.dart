@@ -1,5 +1,5 @@
 import 'package:shared_core/shared_core.dart'
-    show CalendarLanguageContext, RoutePaths;
+    show CalendarLanguageContext, CountdownPinKind, RoutePaths, countdownPins;
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
@@ -355,6 +355,17 @@ class _EventDetailPageState extends State<EventDetailPage> {
             ),
         ],
       ),
+      if (countdownPins != null)
+        AppGroup(
+          children: [
+            CountdownPinRow(
+              kind: CountdownPinKind.event,
+              ref: '${widget.eventId}',
+              title: l10n?.countdownPin ?? 'Count down on Home',
+              subtitle: l10n?.countdownPinSubtitle,
+            ),
+          ],
+        ),
       AppGroup(
         children: [
           AppRow(

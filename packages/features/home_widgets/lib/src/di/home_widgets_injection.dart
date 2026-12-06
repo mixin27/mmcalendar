@@ -1,4 +1,6 @@
+import 'package:calendar/calendar.dart' show Countdowns;
 import 'package:get_it/get_it.dart';
+import 'package:myanmar_calendar_dart/myanmar_calendar_dart.dart' show Language;
 import 'package:shared_core/shared_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_widget_payload/shared_widget_payload.dart';
@@ -25,6 +27,7 @@ Future<void> initHomeWidgetsDependencies() async {
       sharedPreferences,
       loadEvents: _loadEvents,
       loadNotes: _loadNotes,
+      loadPins: _loadPins,
     ),
   );
 
@@ -34,6 +37,17 @@ Future<void> initHomeWidgetsDependencies() async {
       notes: getIt.isRegistered<DayNotesPort>() ? getIt<DayNotesPort>() : null,
       events: getIt.isRegistered<EventMarkersPort>()
           ? getIt<EventMarkersPort>()
+          : null,
+      watchPins: getIt.isRegistered<CountdownPinsPort>()
+          ? (today) =>
+                Countdowns.watchApp(today: today, language: Language.english)
+                // What the widgets draw: which pin, and on which day.
+                .map(
+                  (all) => [
+                    for (final c in all)
+                      if (c.date != null) '${c.pin.id}@${c.date}',
+                  ].join(','),
+                )
           : null,
     ),
   );
@@ -59,6 +73,26 @@ Future<void> initHomeWidgetsDependencies() async {
       repository: getIt<WidgetRepository>(),
     ),
   );
+}
+
+/// Countdown pins still to come, titled in the widgets' language.
+Future<List<WidgetPin>> _loadPins(DateTime today, Language language) async {
+  if (!getIt.isRegistered<CountdownPinsPort>()) return const [];
+  final all = await Countdowns.watchApp(
+    today: today,
+    language: language,
+  ).first.timeout(const Duration(seconds: 5));
+  final l10n = WidgetPayloadBuilder.l10nFor(language);
+  return [
+    for (final c in all)
+      if (c.date != null)
+        WidgetPin(
+          id: c.pin.id,
+          date: c.date!,
+          kind: c.pin.kind.name,
+          title: c.title(l10n),
+        ),
+  ];
 }
 
 /// Day notes' previews, when notes are registered.
