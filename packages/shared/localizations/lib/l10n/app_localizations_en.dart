@@ -3571,4 +3571,132 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get yearPlannerFailed => 'Couldn\'t make the year planner. Try again.';
+
+  @override
+  String get sabbathPractice => 'Sabbath practice';
+
+  @override
+  String get sabbathPracticeSubtitle => 'Precepts and a meditation timer';
+
+  @override
+  String sabbathPracticeNextSabbath(String date) {
+    return 'Not a Sabbath day. Next Sabbath: $date.';
+  }
+
+  @override
+  String get preceptsFive => 'Five Precepts';
+
+  @override
+  String get preceptsEight => 'Eight Precepts';
+
+  @override
+  String get preceptsFooter => 'Tick each precept as you undertake it. Ticks are kept for today only.';
+
+  @override
+  String get preceptsLog => 'Log precepts kept';
+
+  @override
+  String get meritLogged => 'Logged in your Merit diary';
+
+  @override
+  String get meditationLength => 'Length';
+
+  @override
+  String get meditationInterval => 'Interval bell';
+
+  @override
+  String get meditationIntervalOff => 'Off';
+
+  @override
+  String get meditationStart => 'Start';
+
+  @override
+  String get meditationPause => 'Pause';
+
+  @override
+  String get meditationResume => 'Resume';
+
+  @override
+  String get meditationEnd => 'End';
+
+  @override
+  String get meditationAgain => 'Sit again';
+
+  @override
+  String meditationDone(String minutes) {
+    return 'You sat for $minutes.';
+  }
+
+  @override
+  String meditationLog(String minutes) {
+    return 'Log $minutes of meditation';
+  }
+
+  @override
+  String get meditationEndTitle => 'Meditation finished';
+
+  @override
+  String meditationEndBody(String minutes) {
+    return 'Your $minutes sit has ended.';
+  }
+
+  @override
+  String get meditationFooter => 'The screen stays on while the timer runs. If you leave the app, a notification rings at the end.';
+
+  @override
+  String get meditationFooterWeb => 'Keep this tab open: the bell rings here.';
+
+  @override
+  String get preceptKillingPali => 'Pāṇātipātā veramaṇī';
+
+  @override
+  String get preceptKilling => 'I undertake to abstain from killing living beings.';
+
+  @override
+  String get preceptStealingPali => 'Adinnādānā veramaṇī';
+
+  @override
+  String get preceptStealing => 'I undertake to abstain from taking what is not given.';
+
+  @override
+  String get preceptSexualMisconductPali => 'Kāmesu micchācārā veramaṇī';
+
+  @override
+  String get preceptSexualMisconduct => 'I undertake to abstain from sexual misconduct.';
+
+  @override
+  String get preceptChastityPali => 'Abrahmacariyā veramaṇī';
+
+  @override
+  String get preceptChastity => 'I undertake to abstain from all sexual activity.';
+
+  @override
+  String get preceptFalseSpeechPali => 'Musāvādā veramaṇī';
+
+  @override
+  String get preceptFalseSpeech => 'I undertake to abstain from false speech.';
+
+  @override
+  String get preceptIntoxicantsPali => 'Surāmeraya-majja-pamādaṭṭhānā veramaṇī';
+
+  @override
+  String get preceptIntoxicants => 'I undertake to abstain from intoxicating drinks and drugs that cause heedlessness.';
+
+  @override
+  String get preceptEatingAfterNoonPali => 'Vikālabhojanā veramaṇī';
+
+  @override
+  String get preceptEatingAfterNoon => 'I undertake to abstain from eating after noon.';
+
+  @override
+  String get preceptEntertainmentPali => 'Nacca-gīta-vādita-visūkadassana-mālā-gandha-vilepana-dhāraṇa-maṇḍana-vibhūsanaṭṭhānā veramaṇī';
+
+  @override
+  String get preceptEntertainment => 'I undertake to abstain from dancing, singing, music and shows, and from wearing garlands, perfumes and cosmetics.';
+
+  @override
+  String get preceptLuxuriousSeatsPali => 'Uccāsayana-mahāsayanā veramaṇī';
+
+  @override
+  String get preceptLuxuriousSeats => 'I undertake to abstain from high and luxurious seats and beds.';
 }

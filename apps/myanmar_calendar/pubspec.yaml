@@ -100,6 +100,11 @@ dependencies:
   # firebase-ios-sdk 12.19.0; the other FlutterFire plugins pin 12.18.0
   # and iOS SPM needs one exact SDK version.
   firebase_auth: '>=6.6.0 <6.7.0'
+  # Sabbath practice: the meditation bell, the screen kept on while the
+  # timer runs, and the end bell when the app is in the background.
+  audioplayers: ^6.8.1
+  wakelock_plus: ^1.5.2
+  flutter_local_notifications: ^22.3.0
 
 dev_dependencies:
   flutter_test:
@@ -118,6 +123,7 @@ flutter:
     - assets/fonts/google_fonts/
     - assets/images/
     - assets/branding/
+    - assets/sounds/
 
   fonts:
     - family: Noto Sans Myanmar

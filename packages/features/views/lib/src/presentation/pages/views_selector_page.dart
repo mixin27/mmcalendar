@@ -1,4 +1,4 @@
-import 'package:notes/notes.dart' show birthdayColor;
+import 'package:notes/notes.dart' show birthdayColor, meritColor;
 import 'package:shared_core/shared_core.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -134,6 +134,17 @@ class _ViewsSelectorPageState extends State<ViewsSelectorPage> {
               chevron: true,
               onTap: () =>
                   context.go('${RoutePaths.views}/${RoutePaths.merit}'),
+            ),
+            AppRow(
+              key: const ValueKey('views-sabbath-practice'),
+              icon: AppIcons.meditation,
+              iconColor: meritColor,
+              title: l10n?.sabbathPractice ?? 'Sabbath practice',
+              subtitle: l10n?.sabbathPracticeSubtitle,
+              chevron: true,
+              onTap: () => context.go(
+                '${RoutePaths.views}/${RoutePaths.sabbathPractice}',
+              ),
             ),
             AppRow(
               key: const ValueKey('views-notes'),

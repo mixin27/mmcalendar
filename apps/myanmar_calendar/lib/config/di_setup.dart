@@ -21,6 +21,7 @@ import 'package:telegram_web/telegram_web.dart';
 import 'package:views/views.dart';
 import 'package:workmanager/workmanager.dart';
 
+import '../services/app_meditation_bell.dart';
 import '../services/auto_backup.dart';
 import 'legacy_cleanup.dart';
 import 'services/method_channel_app_icon_port.dart';
@@ -43,6 +44,8 @@ Future<void> initializeDependencies({bool firebaseInitialized = true}) async {
   getIt.registerSingleton<MeritRepository>(MeritRepository(database.meritDao));
   // Save, share and print for made files (Studio, the year planner).
   getIt.registerSingleton<FileDeliveryPort>(const AppFileDelivery());
+  // Sabbath practice's meditation bell.
+  getIt.registerSingleton<MeditationBell>(AppMeditationBell());
 
   // The installed version, for About, App Update and What's new.
   final packageInfo = await PackageInfo.fromPlatform();

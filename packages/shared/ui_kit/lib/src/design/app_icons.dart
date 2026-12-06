@@ -130,11 +130,13 @@ abstract final class AppIcons {
   static const AppIconData openExternal = HugeIcons.strokeRoundedLinkSquare02;
   static const AppIconData openFile = HugeIcons.strokeRoundedFolderOpen;
   static const AppIconData palette = HugeIcons.strokeRoundedPaintBoard;
+  static const AppIconData pause = HugeIcons.strokeRoundedPause;
   static const AppIconData pentagon = HugeIcons.strokeRoundedPentagon;
   static const AppIconData person = HugeIcons.strokeRoundedUser;
   static const AppIconData personAdd = HugeIcons.strokeRoundedUserAdd01;
   static const AppIconData photos = HugeIcons.strokeRoundedAlbum02;
   static const AppIconData pin = HugeIcons.strokeRoundedPin;
+  static const AppIconData play = HugeIcons.strokeRoundedPlay;
   static const AppIconData place = HugeIcons.strokeRoundedLocation01;
   static const AppIconData print = HugeIcons.strokeRoundedPrinter;
   static const AppIconData privacy = HugeIcons.strokeRoundedSecurityCheck;
@@ -168,9 +170,11 @@ abstract final class AppIcons {
   static const AppIconData sports = HugeIcons.strokeRoundedFootball;
   static const AppIconData squareOutline = HugeIcons.strokeRoundedSquare;
   static const AppIconData star = HugeIcons.strokeRoundedStar;
+  static const AppIconData stop = HugeIcons.strokeRoundedStop;
   static const AppIconData studio = HugeIcons.strokeRoundedPaintBrush02;
   static const AppIconData sun = HugeIcons.strokeRoundedSun03;
   static const AppIconData sunrise = HugeIcons.strokeRoundedSunrise;
+  static const AppIconData timer = HugeIcons.strokeRoundedTimer02;
   static const AppIconData swap =
       HugeIcons.strokeRoundedArrowDataTransferHorizontal;
   static const AppIconData sync = HugeIcons.strokeRoundedRefreshCcw;

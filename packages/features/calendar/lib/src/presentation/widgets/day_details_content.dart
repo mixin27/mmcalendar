@@ -81,6 +81,7 @@ class DayDetailsContent extends StatelessWidget {
             _holidays(context),
           _astrology(context),
           if (completeDate.isSabbath) const SabbathReminderGroup(),
+          if (completeDate.isSabbath) SabbathPracticeGroup(date: date),
           if (completeDate.nagahle.isNotEmpty) _nagahle(context),
           _aiPrompt(context),
           DayNoteGroup(date: date),
