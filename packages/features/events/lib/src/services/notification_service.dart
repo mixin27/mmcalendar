@@ -144,13 +144,17 @@ class NotificationServiceImpl implements NotificationService {
   }
 
   /// Cancels every event notification. Holiday reminders (payload
-  /// `holiday_…`) are scheduled by the holidays feature and stay.
+  /// `holiday_…`) and the meditation timer's end bell (`meditation_…`) are
+  /// scheduled by other features and stay.
   @override
   Future<void> cancelAllNotifications() async {
     if (!_isInitialized) await initialize();
     final pending = await _notificationsPlugin.pendingNotificationRequests();
     for (final request in pending) {
-      if (request.payload?.startsWith('holiday_') ?? false) continue;
+      final payload = request.payload ?? '';
+      if (payload.startsWith('holiday_') || payload.startsWith('meditation_')) {
+        continue;
+      }
       await _notificationsPlugin.cancel(id: request.id);
     }
   }

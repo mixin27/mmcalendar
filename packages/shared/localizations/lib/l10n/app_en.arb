@@ -4716,5 +4716,185 @@
   "yearPlannerFailed": "Couldn't make the year planner. Try again.",
   "@yearPlannerFailed": {
     "description": "Year planner: making the PDF failed."
+  },
+  "sabbathPractice": "Sabbath practice",
+  "@sabbathPractice": {
+    "description": "Title of the Sabbath practice page: precepts and a meditation timer."
+  },
+  "sabbathPracticeSubtitle": "Precepts and a meditation timer",
+  "@sabbathPracticeSubtitle": {
+    "description": "Row subtitle for Sabbath practice in Views and day details."
+  },
+  "sabbathPracticeNextSabbath": "Not a Sabbath day. Next Sabbath: {date}.",
+  "@sabbathPracticeNextSabbath": {
+    "description": "Sabbath practice opened on another day; {date} is like 'Sat 12 Dec'.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "preceptsFive": "Five Precepts",
+  "@preceptsFive": {
+    "description": "The Five Precepts."
+  },
+  "preceptsEight": "Eight Precepts",
+  "@preceptsEight": {
+    "description": "The Eight (Uposatha) Precepts."
+  },
+  "preceptsFooter": "Tick each precept as you undertake it. Ticks are kept for today only.",
+  "@preceptsFooter": {
+    "description": "Footer under the precepts checklist."
+  },
+  "preceptsLog": "Log precepts kept",
+  "@preceptsLog": {
+    "description": "Button: adds a Precepts entry to the Merit diary."
+  },
+  "meritLogged": "Logged in your Merit diary",
+  "@meritLogged": {
+    "description": "Shown after precepts or meditation are logged in the Merit diary."
+  },
+  "meditationLength": "Length",
+  "@meditationLength": {
+    "description": "Meditation timer: how long to sit."
+  },
+  "meditationInterval": "Interval bell",
+  "@meditationInterval": {
+    "description": "Meditation timer: a bell every few minutes during the sit."
+  },
+  "meditationIntervalOff": "Off",
+  "@meditationIntervalOff": {
+    "description": "Interval bell: none."
+  },
+  "meditationStart": "Start",
+  "@meditationStart": {
+    "description": "Starts the meditation timer."
+  },
+  "meditationPause": "Pause",
+  "@meditationPause": {
+    "description": "Pauses the meditation timer."
+  },
+  "meditationResume": "Resume",
+  "@meditationResume": {
+    "description": "Resumes the meditation timer."
+  },
+  "meditationEnd": "End",
+  "@meditationEnd": {
+    "description": "Ends the sit early."
+  },
+  "meditationAgain": "Sit again",
+  "@meditationAgain": {
+    "description": "Resets the timer after a sit."
+  },
+  "meditationDone": "You sat for {minutes}.",
+  "@meditationDone": {
+    "description": "After a sit; {minutes} is like '20 min'.",
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "meditationLog": "Log {minutes} of meditation",
+  "@meditationLog": {
+    "description": "Button: adds the sit to the Merit diary; {minutes} is like '20 min'.",
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "meditationEndTitle": "Meditation finished",
+  "@meditationEndTitle": {
+    "description": "Notification title when the timer ends with the app in the background."
+  },
+  "meditationEndBody": "Your {minutes} sit has ended.",
+  "@meditationEndBody": {
+    "description": "Notification body; {minutes} is like '20 min'.",
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "meditationFooter": "The screen stays on while the timer runs. If you leave the app, a notification rings at the end.",
+  "@meditationFooter": {
+    "description": "Footer under the meditation timer on phones."
+  },
+  "meditationFooterWeb": "Keep this tab open: the bell rings here.",
+  "@meditationFooterWeb": {
+    "description": "Footer under the meditation timer on web."
+  },
+  "preceptKillingPali": "Pāṇātipātā veramaṇī",
+  "@preceptKillingPali": {
+    "description": "Pali of the first precept, in the app language's script."
+  },
+  "preceptKilling": "I undertake to abstain from killing living beings.",
+  "@preceptKilling": {
+    "description": "Meaning of the first precept."
+  },
+  "preceptStealingPali": "Adinnādānā veramaṇī",
+  "@preceptStealingPali": {
+    "description": "Pali of the second precept."
+  },
+  "preceptStealing": "I undertake to abstain from taking what is not given.",
+  "@preceptStealing": {
+    "description": "Meaning of the second precept."
+  },
+  "preceptSexualMisconductPali": "Kāmesu micchācārā veramaṇī",
+  "@preceptSexualMisconductPali": {
+    "description": "Pali of the third of the Five Precepts."
+  },
+  "preceptSexualMisconduct": "I undertake to abstain from sexual misconduct.",
+  "@preceptSexualMisconduct": {
+    "description": "Meaning of the third of the Five Precepts."
+  },
+  "preceptChastityPali": "Abrahmacariyā veramaṇī",
+  "@preceptChastityPali": {
+    "description": "Pali of the third of the Eight Precepts."
+  },
+  "preceptChastity": "I undertake to abstain from all sexual activity.",
+  "@preceptChastity": {
+    "description": "Meaning of the third of the Eight Precepts."
+  },
+  "preceptFalseSpeechPali": "Musāvādā veramaṇī",
+  "@preceptFalseSpeechPali": {
+    "description": "Pali of the false speech precept."
+  },
+  "preceptFalseSpeech": "I undertake to abstain from false speech.",
+  "@preceptFalseSpeech": {
+    "description": "Meaning of the false speech precept."
+  },
+  "preceptIntoxicantsPali": "Surāmeraya-majja-pamādaṭṭhānā veramaṇī",
+  "@preceptIntoxicantsPali": {
+    "description": "Pali of the intoxicants precept."
+  },
+  "preceptIntoxicants": "I undertake to abstain from intoxicating drinks and drugs that cause heedlessness.",
+  "@preceptIntoxicants": {
+    "description": "Meaning of the intoxicants precept."
+  },
+  "preceptEatingAfterNoonPali": "Vikālabhojanā veramaṇī",
+  "@preceptEatingAfterNoonPali": {
+    "description": "Pali of the precept against eating after noon."
+  },
+  "preceptEatingAfterNoon": "I undertake to abstain from eating after noon.",
+  "@preceptEatingAfterNoon": {
+    "description": "Meaning of the precept against eating after noon."
+  },
+  "preceptEntertainmentPali": "Nacca-gīta-vādita-visūkadassana-mālā-gandha-vilepana-dhāraṇa-maṇḍana-vibhūsanaṭṭhānā veramaṇī",
+  "@preceptEntertainmentPali": {
+    "description": "Pali of the seventh of the Eight Precepts."
+  },
+  "preceptEntertainment": "I undertake to abstain from dancing, singing, music and shows, and from wearing garlands, perfumes and cosmetics.",
+  "@preceptEntertainment": {
+    "description": "Meaning of the seventh of the Eight Precepts."
+  },
+  "preceptLuxuriousSeatsPali": "Uccāsayana-mahāsayanā veramaṇī",
+  "@preceptLuxuriousSeatsPali": {
+    "description": "Pali of the eighth of the Eight Precepts."
+  },
+  "preceptLuxuriousSeats": "I undertake to abstain from high and luxurious seats and beds.",
+  "@preceptLuxuriousSeats": {
+    "description": "Meaning of the eighth of the Eight Precepts."
   }
 }

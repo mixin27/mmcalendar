@@ -166,6 +166,14 @@ final GoRouter router = GoRouter(
                   builder: (context, state) => const MeritDiaryPage(),
                 ),
                 GoRoute(
+                  path: RoutePaths.sabbathPractice,
+                  builder: (context, state) => SabbathPracticePage(
+                    date: DateTime.tryParse(
+                      state.uri.queryParameters['date'] ?? '',
+                    ),
+                  ),
+                ),
+                GoRoute(
                   path: RoutePaths.people,
                   builder: (context, state) => const PeoplePage(),
                   routes: [

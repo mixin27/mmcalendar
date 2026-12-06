@@ -6,8 +6,8 @@ Ideas that weren't picked are in [ideas.md](ideas.md).
 
 | # | Item | Size | Status |
 |---|---|---|---|
-| 1 | Year planner print | S | In review |
-| 2 | Sabbath practice | S–M | Planned |
+| 1 | Year planner print | S | Merged |
+| 2 | Sabbath practice | S–M | In review |
 | 3 | Countdowns | S–M | Planned |
 | 4 | More on the watches | M | Planned |
 | 5 | Desktop apps (macOS and Windows) | M | Planned |

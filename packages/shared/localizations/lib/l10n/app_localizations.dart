@@ -6338,6 +6338,246 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Couldn\'t make the year planner. Try again.'**
   String get yearPlannerFailed;
+
+  /// Title of the Sabbath practice page: precepts and a meditation timer.
+  ///
+  /// In en, this message translates to:
+  /// **'Sabbath practice'**
+  String get sabbathPractice;
+
+  /// Row subtitle for Sabbath practice in Views and day details.
+  ///
+  /// In en, this message translates to:
+  /// **'Precepts and a meditation timer'**
+  String get sabbathPracticeSubtitle;
+
+  /// Sabbath practice opened on another day; {date} is like 'Sat 12 Dec'.
+  ///
+  /// In en, this message translates to:
+  /// **'Not a Sabbath day. Next Sabbath: {date}.'**
+  String sabbathPracticeNextSabbath(String date);
+
+  /// The Five Precepts.
+  ///
+  /// In en, this message translates to:
+  /// **'Five Precepts'**
+  String get preceptsFive;
+
+  /// The Eight (Uposatha) Precepts.
+  ///
+  /// In en, this message translates to:
+  /// **'Eight Precepts'**
+  String get preceptsEight;
+
+  /// Footer under the precepts checklist.
+  ///
+  /// In en, this message translates to:
+  /// **'Tick each precept as you undertake it. Ticks are kept for today only.'**
+  String get preceptsFooter;
+
+  /// Button: adds a Precepts entry to the Merit diary.
+  ///
+  /// In en, this message translates to:
+  /// **'Log precepts kept'**
+  String get preceptsLog;
+
+  /// Shown after precepts or meditation are logged in the Merit diary.
+  ///
+  /// In en, this message translates to:
+  /// **'Logged in your Merit diary'**
+  String get meritLogged;
+
+  /// Meditation timer: how long to sit.
+  ///
+  /// In en, this message translates to:
+  /// **'Length'**
+  String get meditationLength;
+
+  /// Meditation timer: a bell every few minutes during the sit.
+  ///
+  /// In en, this message translates to:
+  /// **'Interval bell'**
+  String get meditationInterval;
+
+  /// Interval bell: none.
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get meditationIntervalOff;
+
+  /// Starts the meditation timer.
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get meditationStart;
+
+  /// Pauses the meditation timer.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause'**
+  String get meditationPause;
+
+  /// Resumes the meditation timer.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume'**
+  String get meditationResume;
+
+  /// Ends the sit early.
+  ///
+  /// In en, this message translates to:
+  /// **'End'**
+  String get meditationEnd;
+
+  /// Resets the timer after a sit.
+  ///
+  /// In en, this message translates to:
+  /// **'Sit again'**
+  String get meditationAgain;
+
+  /// After a sit; {minutes} is like '20 min'.
+  ///
+  /// In en, this message translates to:
+  /// **'You sat for {minutes}.'**
+  String meditationDone(String minutes);
+
+  /// Button: adds the sit to the Merit diary; {minutes} is like '20 min'.
+  ///
+  /// In en, this message translates to:
+  /// **'Log {minutes} of meditation'**
+  String meditationLog(String minutes);
+
+  /// Notification title when the timer ends with the app in the background.
+  ///
+  /// In en, this message translates to:
+  /// **'Meditation finished'**
+  String get meditationEndTitle;
+
+  /// Notification body; {minutes} is like '20 min'.
+  ///
+  /// In en, this message translates to:
+  /// **'Your {minutes} sit has ended.'**
+  String meditationEndBody(String minutes);
+
+  /// Footer under the meditation timer on phones.
+  ///
+  /// In en, this message translates to:
+  /// **'The screen stays on while the timer runs. If you leave the app, a notification rings at the end.'**
+  String get meditationFooter;
+
+  /// Footer under the meditation timer on web.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep this tab open: the bell rings here.'**
+  String get meditationFooterWeb;
+
+  /// Pali of the first precept, in the app language's script.
+  ///
+  /// In en, this message translates to:
+  /// **'Pāṇātipātā veramaṇī'**
+  String get preceptKillingPali;
+
+  /// Meaning of the first precept.
+  ///
+  /// In en, this message translates to:
+  /// **'I undertake to abstain from killing living beings.'**
+  String get preceptKilling;
+
+  /// Pali of the second precept.
+  ///
+  /// In en, this message translates to:
+  /// **'Adinnādānā veramaṇī'**
+  String get preceptStealingPali;
+
+  /// Meaning of the second precept.
+  ///
+  /// In en, this message translates to:
+  /// **'I undertake to abstain from taking what is not given.'**
+  String get preceptStealing;
+
+  /// Pali of the third of the Five Precepts.
+  ///
+  /// In en, this message translates to:
+  /// **'Kāmesu micchācārā veramaṇī'**
+  String get preceptSexualMisconductPali;
+
+  /// Meaning of the third of the Five Precepts.
+  ///
+  /// In en, this message translates to:
+  /// **'I undertake to abstain from sexual misconduct.'**
+  String get preceptSexualMisconduct;
+
+  /// Pali of the third of the Eight Precepts.
+  ///
+  /// In en, this message translates to:
+  /// **'Abrahmacariyā veramaṇī'**
+  String get preceptChastityPali;
+
+  /// Meaning of the third of the Eight Precepts.
+  ///
+  /// In en, this message translates to:
+  /// **'I undertake to abstain from all sexual activity.'**
+  String get preceptChastity;
+
+  /// Pali of the false speech precept.
+  ///
+  /// In en, this message translates to:
+  /// **'Musāvādā veramaṇī'**
+  String get preceptFalseSpeechPali;
+
+  /// Meaning of the false speech precept.
+  ///
+  /// In en, this message translates to:
+  /// **'I undertake to abstain from false speech.'**
+  String get preceptFalseSpeech;
+
+  /// Pali of the intoxicants precept.
+  ///
+  /// In en, this message translates to:
+  /// **'Surāmeraya-majja-pamādaṭṭhānā veramaṇī'**
+  String get preceptIntoxicantsPali;
+
+  /// Meaning of the intoxicants precept.
+  ///
+  /// In en, this message translates to:
+  /// **'I undertake to abstain from intoxicating drinks and drugs that cause heedlessness.'**
+  String get preceptIntoxicants;
+
+  /// Pali of the precept against eating after noon.
+  ///
+  /// In en, this message translates to:
+  /// **'Vikālabhojanā veramaṇī'**
+  String get preceptEatingAfterNoonPali;
+
+  /// Meaning of the precept against eating after noon.
+  ///
+  /// In en, this message translates to:
+  /// **'I undertake to abstain from eating after noon.'**
+  String get preceptEatingAfterNoon;
+
+  /// Pali of the seventh of the Eight Precepts.
+  ///
+  /// In en, this message translates to:
+  /// **'Nacca-gīta-vādita-visūkadassana-mālā-gandha-vilepana-dhāraṇa-maṇḍana-vibhūsanaṭṭhānā veramaṇī'**
+  String get preceptEntertainmentPali;
+
+  /// Meaning of the seventh of the Eight Precepts.
+  ///
+  /// In en, this message translates to:
+  /// **'I undertake to abstain from dancing, singing, music and shows, and from wearing garlands, perfumes and cosmetics.'**
+  String get preceptEntertainment;
+
+  /// Pali of the eighth of the Eight Precepts.
+  ///
+  /// In en, this message translates to:
+  /// **'Uccāsayana-mahāsayanā veramaṇī'**
+  String get preceptLuxuriousSeatsPali;
+
+  /// Meaning of the eighth of the Eight Precepts.
+  ///
+  /// In en, this message translates to:
+  /// **'I undertake to abstain from high and luxurious seats and beds.'**
+  String get preceptLuxuriousSeats;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

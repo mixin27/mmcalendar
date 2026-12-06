@@ -3504,4 +3504,132 @@ class AppLocalizationsMy extends AppLocalizations {
 
   @override
   String get yearPlannerFailed => 'တစ်နှစ်စာ ပြက္ခဒိန် မပြုလုပ်နိုင်ပါ။ ထပ်စမ်းကြည့်ပါ။';
+
+  @override
+  String get sabbathPractice => 'ဥပုသ်ကျင့်စဉ်';
+
+  @override
+  String get sabbathPracticeSubtitle => 'သီလနှင့် ဘာဝနာ အချိန်မှတ်';
+
+  @override
+  String sabbathPracticeNextSabbath(String date) {
+    return 'ဥပုသ်နေ့ မဟုတ်ပါ။ နောက်ဥပုသ်နေ့ - $date။';
+  }
+
+  @override
+  String get preceptsFive => 'ငါးပါးသီလ';
+
+  @override
+  String get preceptsEight => 'ရှစ်ပါးသီလ';
+
+  @override
+  String get preceptsFooter => 'ဆောက်တည်သည့် သီလတစ်ပါးချင်းကို အမှန်ခြစ်ပါ။ ယနေ့အတွက်သာ မှတ်ထားပါသည်။';
+
+  @override
+  String get preceptsLog => 'သီလဆောက်တည်ကြောင်း မှတ်ရန်';
+
+  @override
+  String get meritLogged => 'ကုသိုလ်မှတ်တမ်းတွင် မှတ်ပြီးပါပြီ';
+
+  @override
+  String get meditationLength => 'ကြာချိန်';
+
+  @override
+  String get meditationInterval => 'ကြားခေါင်းလောင်း';
+
+  @override
+  String get meditationIntervalOff => 'မထိုး';
+
+  @override
+  String get meditationStart => 'စတင်ရန်';
+
+  @override
+  String get meditationPause => 'ခဏရပ်ရန်';
+
+  @override
+  String get meditationResume => 'ဆက်ရန်';
+
+  @override
+  String get meditationEnd => 'ရပ်ရန်';
+
+  @override
+  String get meditationAgain => 'ထပ်ထိုင်ရန်';
+
+  @override
+  String meditationDone(String minutes) {
+    return '$minutes ထိုင်ခဲ့ပါသည်။';
+  }
+
+  @override
+  String meditationLog(String minutes) {
+    return 'ဘာဝနာ $minutes မှတ်ရန်';
+  }
+
+  @override
+  String get meditationEndTitle => 'ဘာဝနာ ပြီးပါပြီ';
+
+  @override
+  String meditationEndBody(String minutes) {
+    return '$minutes ထိုင်ချိန် ပြည့်ပါပြီ။';
+  }
+
+  @override
+  String get meditationFooter => 'အချိန်မှတ်နေစဉ် ဖန်သားပြင် ပိတ်မသွားပါ။ အက်ပ်မှ ထွက်ထားလျှင် အချိန်ပြည့်သည့်အခါ အသိပေးချက်ဖြင့် ခေါင်းလောင်းထိုးပါမည်။';
+
+  @override
+  String get meditationFooterWeb => 'ဤ tab ကို ဖွင့်ထားပါ။ ခေါင်းလောင်းကို ဤနေရာတွင် ထိုးပါမည်။';
+
+  @override
+  String get preceptKillingPali => 'ပါဏာတိပါတာ ဝေရမဏီ';
+
+  @override
+  String get preceptKilling => 'သူ့အသက်ကို သတ်ခြင်းမှ ရှောင်ကြဉ်ပါမည်။';
+
+  @override
+  String get preceptStealingPali => 'အဒိန္နာဒါနာ ဝေရမဏီ';
+
+  @override
+  String get preceptStealing => 'သူ့ဥစ္စာကို မပေးဘဲ ယူခြင်းမှ ရှောင်ကြဉ်ပါမည်။';
+
+  @override
+  String get preceptSexualMisconductPali => 'ကာမေသု မိစ္ဆာစာရာ ဝေရမဏီ';
+
+  @override
+  String get preceptSexualMisconduct => 'ကာမဂုဏ်တို့၌ မှားယွင်းစွာ ကျင့်ခြင်းမှ ရှောင်ကြဉ်ပါမည်။';
+
+  @override
+  String get preceptChastityPali => 'အဗြဟ္မစရိယာ ဝေရမဏီ';
+
+  @override
+  String get preceptChastity => 'မမြတ်သော အကျင့် (မေထုန်) မှ ရှောင်ကြဉ်ပါမည်။';
+
+  @override
+  String get preceptFalseSpeechPali => 'မုသာဝါဒါ ဝေရမဏီ';
+
+  @override
+  String get preceptFalseSpeech => 'မဟုတ်မမှန် ပြောဆိုခြင်းမှ ရှောင်ကြဉ်ပါမည်။';
+
+  @override
+  String get preceptIntoxicantsPali => 'သုရာမေရယ မဇ္ဇပမာဒဋ္ဌာနာ ဝေရမဏီ';
+
+  @override
+  String get preceptIntoxicants => 'မေ့လျော့စေတတ်သော သေရည်သေရက် သောက်စားခြင်းမှ ရှောင်ကြဉ်ပါမည်။';
+
+  @override
+  String get preceptEatingAfterNoonPali => 'ဝိကာလဘောဇနာ ဝေရမဏီ';
+
+  @override
+  String get preceptEatingAfterNoon => 'နေလွဲညစာ စားခြင်းမှ ရှောင်ကြဉ်ပါမည်။';
+
+  @override
+  String get preceptEntertainmentPali => 'နစ္စ ဂီတ ဝါဒိတ ဝိသူကဒဿန မာလာ ဂန္ဓ ဝိလေပန ဓာရဏ မဏ္ဍန ဝိဘူသနဋ္ဌာနာ ဝေရမဏီ';
+
+  @override
+  String get preceptEntertainment => 'က ခုန် တီးမှုတ်ခြင်း၊ ပွဲကြည့်ခြင်းနှင့် ပန်း နံ့သာ အလှကုန်တို့ဖြင့် ပြင်ဆင်ခြင်းမှ ရှောင်ကြဉ်ပါမည်။';
+
+  @override
+  String get preceptLuxuriousSeatsPali => 'ဥစ္စာသယန မဟာသယနာ ဝေရမဏီ';
+
+  @override
+  String get preceptLuxuriousSeats => 'မြင့်မြတ်ခမ်းနားသော နေရာ အိပ်ရာတို့မှ ရှောင်ကြဉ်ပါမည်။';
 }
