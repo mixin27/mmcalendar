@@ -14,6 +14,9 @@ See the Myanmar and Western date of every day side by side, with the moon, Sabba
 • Buddhist Lent: the day of Lent, the Sabbath days left and the key days ahead
 • Sunrise, sunset, moonrise and moonset for your city, and dawn on Sabbath days
 • People and birthdays: ages, birth signs and Mahabote, with Western and Myanmar birthday reminders
+• Sabbath practice: the Five or Eight Precepts, and a meditation timer with a bell
+• Countdowns to the holidays, events and birthdays you pin
+• Print a one-page year planner with every month, holiday and Sabbath day
 • Home-screen widgets in five styles
 • Myanmar and English interface; calendar data in Myanmar, English, Zawgyi, Mon, Shan and Karen
 
@@ -21,6 +24,7 @@ See the Myanmar and Western date of every day side by side, with the moon, Sabba
 • Watch app: today and the next six days with the moon, Myanmar date, Sabbath and holidays. Tap a day for its astrology, and see the coming holidays, Sabbath days and full moons
 • Tile: swipe from the watch face to see today's Myanmar date, the moon and the next Sabbath or holiday
 • Complication: put today's Myanmar date, the moon's day or how full the moon is on your watch face
+• The day of Lent, sunrise and birthdays, with birthdays and your city sent from the phone app
 
 <b>Class timetables and multiple dates:</b>
 Set up a weekly timetable in one go: pick the weekdays (say, every Wednesday and Thursday), give each day its own time, choose when the term ends, and add a reminder. For irregular days such as exams or make-up classes, pick any set of dates on the Myanmar calendar and save them as one event.

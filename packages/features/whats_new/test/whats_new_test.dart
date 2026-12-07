@@ -52,6 +52,19 @@ void main() {
       },
     );
 
+    test('updating from 2.8.0 to 2.9.0 shows only 2.9.0', () async {
+      final store = await _store({
+        WhatsNewStore.lastSeenKey: '2.8.0',
+      }, current: '2.9.0');
+      expect(store.pending().map((p) => p.item.id), [
+        'yearPlanner',
+        'sabbathPractice',
+        'countdowns',
+        'watches',
+        'desktop',
+      ]);
+    });
+
     test('updating from 2.7.1 to 2.8.0 shows only 2.8.0', () async {
       final store = await _store({
         WhatsNewStore.lastSeenKey: '2.7.1',

@@ -72,6 +72,7 @@ abstract final class AppIcons {
   static const AppIconData crop = HugeIcons.strokeRoundedCrop;
   static const AppIconData dateRange = HugeIcons.strokeRoundedCalendar04;
   static const AppIconData delete = HugeIcons.strokeRoundedDelete02;
+  static const AppIconData desktop = HugeIcons.strokeRoundedComputer;
   static const AppIconData diamond = HugeIcons.strokeRoundedDiamond01;
   static const AppIconData distributeH =
       HugeIcons.strokeRoundedDistributeHorizontalCenter;

@@ -2826,6 +2826,45 @@ class AppLocalizationsEn extends AppLocalizations {
   String get whatsNewNewIconsBody_280 => 'New, clearer icons throughout the app, with a bolder icon for the tab you\'re on.';
 
   @override
+  String get whatsNewYearPlannerTitle_290 => 'Print a year planner';
+
+  @override
+  String get whatsNewYearPlannerBody_290 => 'Print or save one page with all twelve months, full and new moons, public holidays and Sabbath days, from Views › Year View.';
+
+  @override
+  String get whatsNewYearPlannerAction_290 => 'Open Year View';
+
+  @override
+  String get whatsNewSabbathPracticeTitle_290 => 'Sabbath practice';
+
+  @override
+  String get whatsNewSabbathPracticeBody_290 => 'Keep the Five or Eight Precepts with a checklist, and meditate with a timer and bell. Both go into your merit diary.';
+
+  @override
+  String get whatsNewSabbathPracticeAction_290 => 'Start';
+
+  @override
+  String get whatsNewCountdownsTitle_290 => 'Countdowns';
+
+  @override
+  String get whatsNewCountdownsBody_290 => 'Pin a holiday, event or birthday to count the days to it on Home, and show it on the Countdown widget.';
+
+  @override
+  String get whatsNewCountdownsAction_290 => 'See countdowns';
+
+  @override
+  String get whatsNewWatchesTitle_290 => 'More on your watch';
+
+  @override
+  String get whatsNewWatchesBody_290 => 'Apple Watch and Wear OS now show the day of Lent, sunrise and birthdays. Wear OS gets birthdays and your city from your phone.';
+
+  @override
+  String get whatsNewDesktopTitle_290 => 'On your Mac and PC';
+
+  @override
+  String get whatsNewDesktopBody_290 => 'Myanmar Calendar now runs on macOS and Windows. Download it from the releases page on GitHub.';
+
+  @override
   String get notesTitle => 'Notes';
 
   @override

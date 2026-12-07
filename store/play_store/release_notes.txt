@@ -1,16 +1,14 @@
 <en-US>
-• Buddhist Lent: the day of Lent, Sabbath days left and key days ahead
-• Sunrise, sunset, moonrise and moonset for your city
-• People: ages, birth signs, and Western and Myanmar birthday reminders
-• Automatic weekly or monthly backups to a folder or Google Drive
-• Subscribe to Myanmar holiday calendars in Google Calendar
-• New, clearer icons
+• Sabbath practice: precepts checklist and a meditation timer with a bell
+• Countdowns to pinned holidays, events and birthdays, on Home and the widget
+• Print a one-page year planner from Views › Year View
+• Wear OS: day of Lent, sunrise and birthdays from your phone
+• Now also on Windows and macOS, from GitHub
 </en-US>
 <my-MM>
-• ဝါတွင်း – ဝါတွင်း ရက်၊ ကျန်သော ဥပုသ်နေ့များနှင့် အထူးနေ့များ
-• သင့်မြို့အတွက် နေထွက်၊ နေဝင်၊ လထွက်၊ လဝင် အချိန်
-• လူများ – အသက်၊ မွေးနေ့ နံနှင့် အင်္ဂလိပ်၊ မြန်မာ မွေးနေ့ သတိပေးချက်
-• ဖိုင်တွဲ သို့မဟုတ် Google Drive သို့ အပတ်စဉ်၊ လစဉ် အလိုအလျောက် အရန်သိမ်း
-• Google Calendar တွင် မြန်မာ ရုံးပိတ်ရက် ပြက္ခဒိန် စာရင်းသွင်းနိုင်
-• ပိုရှင်းလင်းသော အိုင်ကွန်အသစ်များ
+• ဥပုသ်ကျင့်စဉ် – သီလ စာရင်းနှင့် ခေါင်းလောင်းပါ တရားထိုင် အချိန်မှတ်
+• ပင်ထိုးထားသော ရုံးပိတ်ရက်၊ ပွဲ၊ မွေးနေ့ ကျန်ရက်များ ပင်မစာမျက်နှာနှင့် widget တွင်
+• Views › နှစ်မြင်ကွင်း မှ တစ်နှစ်စာ ပြက္ခဒိန် ပုံနှိပ်နိုင်
+• Wear OS – ဝါတွင်းရက်၊ နေထွက်ချိန်နှင့် ဖုန်းမှ မွေးနေ့များ
+• Windows နှင့် macOS တွင်လည်း GitHub မှ ရနိုင်
 </my-MM>

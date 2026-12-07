@@ -3666,6 +3666,58 @@
   "@whatsNewNewIconsBody_280": {
     "description": "Feature description. (2.8.0)"
   },
+  "whatsNewYearPlannerTitle_290": "Print a year planner",
+  "@whatsNewYearPlannerTitle_290": {
+    "description": "Feature title. (2.9.0)"
+  },
+  "whatsNewYearPlannerBody_290": "Print or save one page with all twelve months, full and new moons, public holidays and Sabbath days, from Views › Year View.",
+  "@whatsNewYearPlannerBody_290": {
+    "description": "Feature description. (2.9.0)"
+  },
+  "whatsNewYearPlannerAction_290": "Open Year View",
+  "@whatsNewYearPlannerAction_290": {
+    "description": "Feature button. (2.9.0)"
+  },
+  "whatsNewSabbathPracticeTitle_290": "Sabbath practice",
+  "@whatsNewSabbathPracticeTitle_290": {
+    "description": "Feature title. (2.9.0)"
+  },
+  "whatsNewSabbathPracticeBody_290": "Keep the Five or Eight Precepts with a checklist, and meditate with a timer and bell. Both go into your merit diary.",
+  "@whatsNewSabbathPracticeBody_290": {
+    "description": "Feature description. (2.9.0)"
+  },
+  "whatsNewSabbathPracticeAction_290": "Start",
+  "@whatsNewSabbathPracticeAction_290": {
+    "description": "Feature button. (2.9.0)"
+  },
+  "whatsNewCountdownsTitle_290": "Countdowns",
+  "@whatsNewCountdownsTitle_290": {
+    "description": "Feature title. (2.9.0)"
+  },
+  "whatsNewCountdownsBody_290": "Pin a holiday, event or birthday to count the days to it on Home, and show it on the Countdown widget.",
+  "@whatsNewCountdownsBody_290": {
+    "description": "Feature description. (2.9.0)"
+  },
+  "whatsNewCountdownsAction_290": "See countdowns",
+  "@whatsNewCountdownsAction_290": {
+    "description": "Feature button. (2.9.0)"
+  },
+  "whatsNewWatchesTitle_290": "More on your watch",
+  "@whatsNewWatchesTitle_290": {
+    "description": "Feature title. (2.9.0)"
+  },
+  "whatsNewWatchesBody_290": "Apple Watch and Wear OS now show the day of Lent, sunrise and birthdays. Wear OS gets birthdays and your city from your phone.",
+  "@whatsNewWatchesBody_290": {
+    "description": "Feature description. (2.9.0)"
+  },
+  "whatsNewDesktopTitle_290": "On your Mac and PC",
+  "@whatsNewDesktopTitle_290": {
+    "description": "Feature title. (2.9.0)"
+  },
+  "whatsNewDesktopBody_290": "Myanmar Calendar now runs on macOS and Windows. Download it from the releases page on GitHub.",
+  "@whatsNewDesktopBody_290": {
+    "description": "Feature description. (2.9.0)"
+  },
   "notesTitle": "Notes",
   "@notesTitle": {
     "description": "Notes page title."

@@ -2759,6 +2759,45 @@ class AppLocalizationsMy extends AppLocalizations {
   String get whatsNewNewIconsBody_280 => 'အက်ပ်တစ်ခုလုံးတွင် ပိုရှင်းလင်းသော အိုင်ကွန်အသစ်များနှင့် ရောက်နေသော tab ကို ပိုထင်ရှားစွာ ပြပါပြီ။';
 
   @override
+  String get whatsNewYearPlannerTitle_290 => 'တစ်နှစ်စာ ပြက္ခဒိန် ပုံနှိပ်ခြင်း';
+
+  @override
+  String get whatsNewYearPlannerBody_290 => 'လ ၁၂ လလုံး၊ လပြည့်၊ လကွယ်၊ ရုံးပိတ်ရက်နှင့် ဥပုသ်နေ့များ ပါသော စာမျက်နှာတစ်ခုကို Views › နှစ်မြင်ကွင်း မှ ပုံနှိပ်နိုင် သို့မဟုတ် သိမ်းနိုင်ပါပြီ။';
+
+  @override
+  String get whatsNewYearPlannerAction_290 => 'နှစ်မြင်ကွင်း ဖွင့်ရန်';
+
+  @override
+  String get whatsNewSabbathPracticeTitle_290 => 'ဥပုသ်ကျင့်စဉ်';
+
+  @override
+  String get whatsNewSabbathPracticeBody_290 => 'ငါးပါးသီလ သို့မဟုတ် ရှစ်ပါးသီလကို စာရင်းဖြင့် စောင့်ထိန်းပြီး ခေါင်းလောင်းပါသော အချိန်မှတ်ဖြင့် တရားထိုင်နိုင်ပါပြီ။ နှစ်ခုလုံး ကုသိုလ်မှတ်တမ်းတွင် ပါဝင်ပါသည်။';
+
+  @override
+  String get whatsNewSabbathPracticeAction_290 => 'စတင်ရန်';
+
+  @override
+  String get whatsNewCountdownsTitle_290 => 'ရက်ရေတွက်ခြင်း';
+
+  @override
+  String get whatsNewCountdownsBody_290 => 'ရုံးပိတ်ရက်၊ ပွဲ သို့မဟုတ် မွေးနေ့ကို ပင်ထိုးပြီး ပင်မစာမျက်နှာနှင့် Countdown widget တွင် ကျန်ရက်များကို ကြည့်နိုင်ပါပြီ။';
+
+  @override
+  String get whatsNewCountdownsAction_290 => 'ကြည့်ရန်';
+
+  @override
+  String get whatsNewWatchesTitle_290 => 'နာရီတွင် ပိုမိုပြည့်စုံ';
+
+  @override
+  String get whatsNewWatchesBody_290 => 'Apple Watch နှင့် Wear OS တွင် ဝါတွင်းရက်၊ နေထွက်ချိန်နှင့် မွေးနေ့များကို ပြပါပြီ။ Wear OS သည် မွေးနေ့များနှင့် မြို့ကို ဖုန်းမှ ရယူပါသည်။';
+
+  @override
+  String get whatsNewDesktopTitle_290 => 'Mac နှင့် PC တွင်လည်း';
+
+  @override
+  String get whatsNewDesktopBody_290 => 'မြန်မာပြက္ခဒိန်ကို macOS နှင့် Windows တွင် သုံးနိုင်ပါပြီ။ GitHub ရှိ releases စာမျက်နှာမှ ဒေါင်းလုဒ်လုပ်ပါ။';
+
+  @override
   String get notesTitle => 'မှတ်စုများ';
 
   @override

@@ -1,3 +1,12 @@
+## [2.9.0+290] - 2026-12-07
+
+- Year planner (Views › Year View › Print): one page with all twelve months, full and new moons, public holidays, Sabbath days and a holiday list, in portrait or landscape, on A4 or Letter. Print it, save it as a PDF or share it.
+- Sabbath practice (Views › Sabbath practice, and day details on Sabbath days): a checklist of the Five or Eight Precepts, and a meditation timer with a bell at the start, the end and optional intervals. The bell rings even when the app is in the background. Keeping the precepts and each sitting go into your merit diary.
+- Countdowns: pin a holiday, event or birthday from its details to count the days to it on Home. The Countdown widget can show a pin. Pins are included in backups.
+- Apple Watch and Wear OS: the day of Lent, sunrise and sunset, and birthdays in the day pages and Coming up, plus new Lent and sunrise complications on Apple Watch. Wear OS gets birthdays and your city from the phone app, and you can pick a city on the watch.
+- Desktop apps for macOS (12 or later) and Windows (10 or later), from the GitHub releases page. Widgets, automatic backups and app icons are phone-only; the Windows app has no analytics, crash reports or Studio AI.
+- Fixed the Apple Watch app sometimes hanging at launch.
+
 ## [2.8.0+280] - 2026-11-30
 
 - Buddhist Lent: during Lent, Home and day details show which day of Lent it is, with progress, the next Sabbath, the Sabbaths left and the key days ahead. Views › Buddhist Lent lists this Lent's Sabbath days with your merit diary ticks. The Today widget can show a Lent line.
