@@ -7,10 +7,12 @@ name: Desktop apps
 #   to the tag's GitHub release. If the release doesn't exist yet, a draft
 #   is created with the files; publish (or edit) that draft by hand.
 # - Pull requests that touch the desktop runners or this file: builds both,
-#   uploads nothing to a release (the files are kept as run artifacts).
+#   ad-hoc signed and not notarized, and uploads nothing to a release (the
+#   files are kept as run artifacts).
 #
-# macOS signing is optional. With the five MACOS_* / APPLE_* secrets below
-# set, the app is signed with the Developer ID certificate and notarized.
+# macOS signing is optional. On tags and manual runs, with the five
+# MACOS_* / APPLE_* secrets below set, the app is signed with the Developer
+# ID certificate and notarized.
 # Without them it is ad-hoc signed and macOS asks people to allow it once
 # (see README, "Desktop apps"). The Windows build is unsigned, so SmartScreen
 # warns on first launch.
@@ -91,8 +93,11 @@ jobs:
           sed -i '' 's/DEVELOPMENT_TEAM = [A-Z0-9]*;/DEVELOPMENT_TEAM = "";/' macos/Runner.xcodeproj/project.pbxproj
           flutter build macos --release
 
+      # Releases only: tags and manual runs. Pull requests build an
+      # ad-hoc signed app to check that it compiles.
       - name: Import the Developer ID certificate
         id: signing
+        if: github.event_name != 'pull_request'
         env:
           P12: ${{ secrets.MACOS_CERTIFICATE_P12_BASE64 }}
           P12_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
