@@ -5,15 +5,33 @@ private let dayPages = 7
 
 struct WatchRootView: View {
     @ObservedObject var store: WatchStore
+    @Environment(\.scenePhase) private var scenePhase
+
+    /// The day the pages start on. It moves at midnight and whenever the
+    /// app comes back to the front. Not a `TimelineView`: one around the
+    /// paged `TabView` kept SwiftUI updating in a loop at launch, so the
+    /// app hung on the launch screen.
+    @State private var today = Calendar.current.startOfDay(for: .now)
 
     var body: some View {
-        if let payload = store.payload, payload.day(for: .now) != nil {
-            TimelineView(.everyMinute) { context in
-                WatchPagesView(payload: payload, today: Calendar.current.startOfDay(for: context.date))
+        Group {
+            if let payload = store.payload, payload.day(for: today) != nil {
+                WatchPagesView(payload: payload, today: today)
+            } else {
+                NoDataView()
             }
-        } else {
-            NoDataView()
         }
+        .onReceive(NotificationCenter.default.publisher(for: .NSCalendarDayChanged).receive(on: RunLoop.main)) { _ in
+            refreshToday()
+        }
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active { refreshToday() }
+        }
+    }
+
+    private func refreshToday() {
+        let now = Calendar.current.startOfDay(for: .now)
+        if now != today { today = now }
     }
 }
 
