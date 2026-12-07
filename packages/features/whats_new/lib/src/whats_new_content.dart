@@ -40,6 +40,49 @@ class WhatsNewRelease {
 /// Every release with something to announce, newest first. Add a release
 /// here with its strings in the ARB files when a version ships features.
 const whatsNewReleases = <WhatsNewRelease>[
+  WhatsNewRelease('2.9.0', [
+    WhatsNewItem(
+      id: 'yearPlanner',
+      icon: AppIcons.print,
+      color: Color(0xFF2F6FD6),
+      title: _wnYearPlannerTitle,
+      body: _wnYearPlannerBody,
+      action: _wnYearPlannerAction,
+      route: '${RoutePaths.views}/${RoutePaths.yearView}',
+    ),
+    WhatsNewItem(
+      id: 'sabbathPractice',
+      icon: AppIcons.meditation,
+      color: Color(0xFFB7700B),
+      title: _wnSabbathPracticeTitle,
+      body: _wnSabbathPracticeBody,
+      action: _wnSabbathPracticeAction,
+      route: '${RoutePaths.views}/${RoutePaths.sabbathPractice}',
+    ),
+    WhatsNewItem(
+      id: 'countdowns',
+      icon: AppIcons.countdown,
+      color: Color(0xFFE0457B),
+      title: _wnCountdownsTitle,
+      body: _wnCountdownsBody,
+      action: _wnCountdownsAction,
+      route: '${RoutePaths.home}/${RoutePaths.countdowns}',
+    ),
+    WhatsNewItem(
+      id: 'watches',
+      icon: AppIcons.watch,
+      color: Color(0xFF16A3B0),
+      title: _wnWatchesTitle,
+      body: _wnWatchesBody,
+    ),
+    WhatsNewItem(
+      id: 'desktop',
+      icon: AppIcons.desktop,
+      color: Color(0xFF4C5BD4),
+      title: _wnDesktopTitle,
+      body: _wnDesktopBody,
+    ),
+  ]),
   WhatsNewRelease('2.8.0', [
     WhatsNewItem(
       id: 'lent',
@@ -461,3 +504,23 @@ String _wnAutoBackupAction(AppLocalizations l) =>
     l.whatsNewAutoBackupAction_280;
 String _wnNewIconsTitle(AppLocalizations l) => l.whatsNewNewIconsTitle_280;
 String _wnNewIconsBody(AppLocalizations l) => l.whatsNewNewIconsBody_280;
+
+String _wnYearPlannerTitle(AppLocalizations l) =>
+    l.whatsNewYearPlannerTitle_290;
+String _wnYearPlannerBody(AppLocalizations l) => l.whatsNewYearPlannerBody_290;
+String _wnYearPlannerAction(AppLocalizations l) =>
+    l.whatsNewYearPlannerAction_290;
+String _wnSabbathPracticeTitle(AppLocalizations l) =>
+    l.whatsNewSabbathPracticeTitle_290;
+String _wnSabbathPracticeBody(AppLocalizations l) =>
+    l.whatsNewSabbathPracticeBody_290;
+String _wnSabbathPracticeAction(AppLocalizations l) =>
+    l.whatsNewSabbathPracticeAction_290;
+String _wnCountdownsTitle(AppLocalizations l) => l.whatsNewCountdownsTitle_290;
+String _wnCountdownsBody(AppLocalizations l) => l.whatsNewCountdownsBody_290;
+String _wnCountdownsAction(AppLocalizations l) =>
+    l.whatsNewCountdownsAction_290;
+String _wnWatchesTitle(AppLocalizations l) => l.whatsNewWatchesTitle_290;
+String _wnWatchesBody(AppLocalizations l) => l.whatsNewWatchesBody_290;
+String _wnDesktopTitle(AppLocalizations l) => l.whatsNewDesktopTitle_290;
+String _wnDesktopBody(AppLocalizations l) => l.whatsNewDesktopBody_290;

@@ -4995,6 +4995,84 @@ abstract class AppLocalizations {
   /// **'New, clearer icons throughout the app, with a bolder icon for the tab you\'re on.'**
   String get whatsNewNewIconsBody_280;
 
+  /// Feature title. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Print a year planner'**
+  String get whatsNewYearPlannerTitle_290;
+
+  /// Feature description. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Print or save one page with all twelve months, full and new moons, public holidays and Sabbath days, from Views › Year View.'**
+  String get whatsNewYearPlannerBody_290;
+
+  /// Feature button. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Open Year View'**
+  String get whatsNewYearPlannerAction_290;
+
+  /// Feature title. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Sabbath practice'**
+  String get whatsNewSabbathPracticeTitle_290;
+
+  /// Feature description. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Keep the Five or Eight Precepts with a checklist, and meditate with a timer and bell. Both go into your merit diary.'**
+  String get whatsNewSabbathPracticeBody_290;
+
+  /// Feature button. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get whatsNewSabbathPracticeAction_290;
+
+  /// Feature title. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Countdowns'**
+  String get whatsNewCountdownsTitle_290;
+
+  /// Feature description. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Pin a holiday, event or birthday to count the days to it on Home, and show it on the Countdown widget.'**
+  String get whatsNewCountdownsBody_290;
+
+  /// Feature button. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'See countdowns'**
+  String get whatsNewCountdownsAction_290;
+
+  /// Feature title. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'More on your watch'**
+  String get whatsNewWatchesTitle_290;
+
+  /// Feature description. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Apple Watch and Wear OS now show the day of Lent, sunrise and birthdays. Wear OS gets birthdays and your city from your phone.'**
+  String get whatsNewWatchesBody_290;
+
+  /// Feature title. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'On your Mac and PC'**
+  String get whatsNewDesktopTitle_290;
+
+  /// Feature description. (2.9.0)
+  ///
+  /// In en, this message translates to:
+  /// **'Myanmar Calendar now runs on macOS and Windows. Download it from the releases page on GitHub.'**
+  String get whatsNewDesktopBody_290;
+
   /// Notes page title.
   ///
   /// In en, this message translates to:

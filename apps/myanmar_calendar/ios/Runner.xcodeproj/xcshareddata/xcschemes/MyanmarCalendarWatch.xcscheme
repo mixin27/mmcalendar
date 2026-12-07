@@ -65,7 +65,6 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "6A9FC461AC0FF96A7278B267"
             BuildableName = "MyanmarCalendarWatch.app"
-            BlueprintName = "MyanmarCalendarWatch"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
@@ -82,7 +81,6 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "6A9FC461AC0FF96A7278B267"
             BuildableName = "MyanmarCalendarWatch.app"
-            BlueprintName = "MyanmarCalendarWatch"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>

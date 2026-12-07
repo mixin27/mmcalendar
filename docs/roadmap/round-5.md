@@ -10,7 +10,7 @@ Ideas that weren't picked are in [ideas.md](ideas.md).
 | 2 | Sabbath practice | S–M | Merged |
 | 3 | Countdowns | S–M | Merged |
 | 4 | More on the watches | M | Merged |
-| 5 | Desktop apps (macOS and Windows) | M | In review |
+| 5 | Desktop apps (macOS and Windows) | M | Merged |
 
 ---
 

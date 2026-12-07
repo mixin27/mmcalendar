@@ -1,19 +1,16 @@
-Version 2.8 follows Buddhist Lent, the sun and the moon, and the people you love.
+Version 2.9 helps you keep the Sabbath, count down to the days that matter, and print the year.
 
-BUDDHIST LENT
-During Lent, see which day it is, the Sabbath days left and the key days ahead, on Home and in Views › Buddhist Lent, with your merit diary ticks.
+SABBATH PRACTICE
+Keep the Five or Eight Precepts with a checklist, and meditate with a timer and bell that rings even when the app is closed. Both go into your merit diary.
 
-SUN AND MOON TIMES
-Pick your city in Settings › Location to see sunrise, sunset, moonrise and moonset for any day, and dawn on Sabbath days. No location permission needed.
+COUNTDOWNS
+Pin a holiday, event or birthday to count the days to it on Home, and show it on the Countdown widget.
 
-PEOPLE AND BIRTHDAYS
-Add family and friends with their birth dates: their age, birth sign and Mahabote, the next Western and Myanmar birthdays, and reminders for either.
+YEAR PLANNER
+Print or save one page with all twelve months, full and new moons, public holidays and Sabbath days, from Views › Year View.
 
-AUTOMATIC BACKUPS
-Pick a folder once, in iCloud Drive or on your iPhone, and a backup is saved there every week or month.
+MORE ON APPLE WATCH
+The day of Lent, sunrise and birthdays in the watch app, and new Lent and sunrise complications.
 
-HOLIDAY CALENDARS
-Subscribe to Myanmar public holidays, or every holiday plus Sabbath days, in Apple Calendar or Google Calendar, from mmcalendar.kyawzayartun.com/subscribe.
-
-A FRESH LOOK
-New, clearer icons throughout the app.
+ON YOUR MAC
+Myanmar Calendar now runs on macOS too, from the releases page on GitHub.
