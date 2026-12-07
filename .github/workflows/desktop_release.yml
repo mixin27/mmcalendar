@@ -1,0 +1,241 @@
+name: Desktop apps
+
+# Builds the macOS and Windows apps.
+#
+# - Release tags (v2.9.0, ...): builds both and attaches
+#   MyanmarCalendar-<version>-macos.dmg and MyanmarCalendar-<version>-windows.zip
+#   to the tag's GitHub release. If the release doesn't exist yet, a draft
+#   is created with the files; publish (or edit) that draft by hand.
+# - Pull requests that touch the desktop runners or this file: builds both,
+#   uploads nothing to a release (the files are kept as run artifacts).
+#
+# macOS signing is optional. With the five MACOS_* / APPLE_* secrets below
+# set, the app is signed with the Developer ID certificate and notarized.
+# Without them it is ad-hoc signed and macOS asks people to allow it once
+# (see README, "Desktop apps"). The Windows build is unsigned, so SmartScreen
+# warns on first launch.
+#
+# Secrets:
+#   FIREBASE_OPTIONS_BASE64            lib/firebase_options.dart (required). The
+#                                      macOS GoogleService-Info.plist is made from it.
+#   MACOS_CERTIFICATE_P12_BASE64       Developer ID Application certificate (.p12), optional
+#   MACOS_CERTIFICATE_PASSWORD         its password, optional
+#   APPLE_ID                           Apple ID used for notarization, optional
+#   APPLE_TEAM_ID                      team id, optional
+#   APPLE_APP_PASSWORD                 app-specific password for notarytool, optional
+on:
+  push:
+    tags:
+      - 'v*'
+  pull_request:
+    paths:
+      - 'apps/myanmar_calendar/macos/**'
+      - 'apps/myanmar_calendar/windows/**'
+      - '.github/workflows/desktop_release.yml'
+      - 'scripts/macos/**'
+  workflow_dispatch:
+
+concurrency:
+  group: desktop-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+env:
+  FLUTTER_VERSION: 3.50.0
+
+jobs:
+  macos:
+    name: macOS
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          # Pinned to the version local builds use.
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+
+      - name: Firebase config from secrets
+        env:
+          OPTIONS: ${{ secrets.FIREBASE_OPTIONS_BASE64 }}
+        run: |
+          if [ -z "$OPTIONS" ]; then
+            echo "::error::FIREBASE_OPTIONS_BASE64 must be set."
+            exit 1
+          fi
+          echo "$OPTIONS" | base64 -d > apps/myanmar_calendar/lib/firebase_options.dart
+          # The Xcode project bundles the (gitignored) plist; its values are
+          # the macos block of the options file.
+          python3 -I scripts/macos/google_service_info.py \
+            apps/myanmar_calendar/lib/firebase_options.dart \
+            apps/myanmar_calendar/macos/Runner/GoogleService-Info.plist
+
+      - name: Code generation
+        run: |
+          flutter pub get
+          ./scripts/codegen_all.sh
+
+      - name: Build
+        working-directory: apps/myanmar_calendar
+        run: flutter build macos --release
+
+      - name: Import the Developer ID certificate
+        id: signing
+        env:
+          P12: ${{ secrets.MACOS_CERTIFICATE_P12_BASE64 }}
+          P12_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          APPLE_APP_PASSWORD: ${{ secrets.APPLE_APP_PASSWORD }}
+        run: |
+          if [ -z "$P12" ] || [ -z "$P12_PASSWORD" ] || [ -z "$APPLE_ID" ] || [ -z "$APPLE_TEAM_ID" ] || [ -z "$APPLE_APP_PASSWORD" ]; then
+            echo "No Developer ID secrets: the app stays ad-hoc signed."
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          keychain="$RUNNER_TEMP/signing.keychain-db"
+          security create-keychain -p "" "$keychain"
+          security set-keychain-settings -lut 3600 "$keychain"
+          security unlock-keychain -p "" "$keychain"
+          echo "$P12" | base64 -d > "$RUNNER_TEMP/cert.p12"
+          security import "$RUNNER_TEMP/cert.p12" -k "$keychain" -P "$P12_PASSWORD" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple: -k "" "$keychain"
+          security list-keychains -d user -s "$keychain" $(security list-keychains -d user | tr -d '"')
+          rm "$RUNNER_TEMP/cert.p12"
+          echo "signed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Sign with Developer ID
+        if: steps.signing.outputs.signed == 'true'
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          app="apps/myanmar_calendar/build/macos/Build/Products/Release/Myanmar Calendar.app"
+          identity="Developer ID Application"
+          # Frameworks first, then the app with its entitlements and the
+          # hardened runtime that notarization requires.
+          find "$app/Contents/Frameworks" -maxdepth 1 \( -name '*.framework' -o -name '*.dylib' \) -print0 |
+            xargs -0 -I{} codesign --force --timestamp --options runtime --sign "$identity" "{}"
+          codesign --force --timestamp --options runtime \
+            --entitlements apps/myanmar_calendar/macos/Runner/Release.entitlements \
+            --sign "$identity" "$app"
+          codesign --verify --deep --strict "$app"
+
+      - name: Make the disk image
+        id: dmg
+        run: |
+          version=$(grep '^version:' apps/myanmar_calendar/pubspec.yaml | sed 's/version: *//; s/+.*//')
+          name="MyanmarCalendar-$version-macos.dmg"
+          staging="$RUNNER_TEMP/dmg"
+          mkdir -p "$staging"
+          cp -R "apps/myanmar_calendar/build/macos/Build/Products/Release/Myanmar Calendar.app" "$staging/"
+          ln -s /Applications "$staging/Applications"
+          hdiutil create -volname "Myanmar Calendar" -srcfolder "$staging" -ov -format UDZO "$name"
+          echo "file=$name" >> "$GITHUB_OUTPUT"
+
+      - name: Notarize
+        if: steps.signing.outputs.signed == 'true'
+        env:
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          APPLE_APP_PASSWORD: ${{ secrets.APPLE_APP_PASSWORD }}
+        run: |
+          file="${{ steps.dmg.outputs.file }}"
+          codesign --force --timestamp --sign "Developer ID Application" "$file"
+          xcrun notarytool submit "$file" --apple-id "$APPLE_ID" --team-id "$APPLE_TEAM_ID" --password "$APPLE_APP_PASSWORD" --wait
+          xcrun stapler staple "$file"
+
+      - name: Keep the disk image
+        uses: actions/upload-artifact@v4
+        with:
+          name: macos
+          path: ${{ steps.dmg.outputs.file }}
+          retention-days: 14
+
+  windows:
+    name: Windows
+    runs-on: windows-latest
+
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+
+      # The Windows app doesn't start Firebase, but main.dart imports the
+      # options file, so it must exist to compile.
+      - name: Firebase options from secret
+        env:
+          OPTIONS: ${{ secrets.FIREBASE_OPTIONS_BASE64 }}
+        run: |
+          if [ -z "$OPTIONS" ]; then
+            echo "::error::FIREBASE_OPTIONS_BASE64 must be set."
+            exit 1
+          fi
+          echo "$OPTIONS" | base64 -d > apps/myanmar_calendar/lib/firebase_options.dart
+
+      - name: Code generation
+        run: |
+          flutter pub get
+          ./scripts/codegen_all.sh
+
+      - name: Build
+        working-directory: apps/myanmar_calendar
+        run: flutter build windows --release
+
+      - name: Zip
+        id: zip
+        run: |
+          version=$(grep '^version:' apps/myanmar_calendar/pubspec.yaml | sed 's/version: *//; s/+.*//' | tr -d '\r')
+          name="MyanmarCalendar-$version-windows.zip"
+          cp -R apps/myanmar_calendar/build/windows/x64/runner/Release "MyanmarCalendar"
+          pwsh -NoProfile -Command "Compress-Archive -Path MyanmarCalendar -DestinationPath '$name'"
+          echo "file=$name" >> "$GITHUB_OUTPUT"
+
+      - name: Keep the zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: ${{ steps.zip.outputs.file }}
+          retention-days: 14
+
+  release:
+    name: Attach to the release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [macos, windows]
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download the builds
+        uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+
+      - name: Upload to the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          ls -l dist
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            gh release upload "$TAG" dist/* --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$TAG" dist/* --draft --verify-tag \
+              --title "$TAG" --notes "Desktop builds for $TAG." --repo "$GITHUB_REPOSITORY"
+          fi

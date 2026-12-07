@@ -11,15 +11,20 @@ class RemoteConfigAppUpdatePort implements AppUpdatePort {
     required String playStoreId,
     String? appStoreId,
     PackageInfo? packageInfo,
+    @visibleForTesting String? operatingSystem,
   }) : _remoteConfigPort = remoteConfigPort,
        _playStoreId = playStoreId,
        _appStoreId = appStoreId,
-       _packageInfo = packageInfo;
+       _packageInfo = packageInfo,
+       _operatingSystem = operatingSystem;
 
   final RemoteConfigPort _remoteConfigPort;
   final String _playStoreId;
   final String? _appStoreId;
   final PackageInfo? _packageInfo;
+
+  /// [Platform.operatingSystem] unless a test sets it.
+  final String? _operatingSystem;
 
   static const String _enabledKey = 'app_update_enabled';
   static const String _latestBuildNumberKey = 'app_update_latest_build_number';
@@ -34,6 +39,11 @@ class RemoteConfigAppUpdatePort implements AppUpdatePort {
   static const String _androidUrlKey = 'app_update_android_url';
   static const String _iosUrlKey = 'app_update_ios_url';
   static const String _webUrlKey = 'app_update_web_url';
+  static const String _desktopUrlKey = 'app_update_desktop_url';
+
+  /// The desktop builds are attached to each GitHub release.
+  static const String desktopReleasesUrl =
+      'https://github.com/mixin27/mmcalendar/releases/latest';
 
   @override
   Future<AppUpdateInfo> checkForUpdate({bool forceRefresh = false}) async {
@@ -179,7 +189,9 @@ class RemoteConfigAppUpdatePort implements AppUpdatePort {
       return _remoteConfigPort.getString(_webUrlKey).trim();
     }
 
-    if (Platform.isAndroid) {
+    final os = _operatingSystem ?? Platform.operatingSystem;
+
+    if (os == 'android') {
       final configured = _remoteConfigPort.getString(_androidUrlKey).trim();
       if (configured.isNotEmpty) {
         return configured;
@@ -187,7 +199,7 @@ class RemoteConfigAppUpdatePort implements AppUpdatePort {
       return 'https://play.google.com/store/apps/details?id=$_playStoreId';
     }
 
-    if (Platform.isIOS) {
+    if (os == 'ios') {
       final configured = _remoteConfigPort.getString(_iosUrlKey).trim();
       if (configured.isNotEmpty) {
         return configured;
@@ -196,6 +208,11 @@ class RemoteConfigAppUpdatePort implements AppUpdatePort {
         return 'https://apps.apple.com/app/id$_appStoreId';
       }
       return '';
+    }
+
+    if (os == 'macos' || os == 'windows' || os == 'linux') {
+      final configured = _remoteConfigPort.getString(_desktopUrlKey).trim();
+      return configured.isNotEmpty ? configured : desktopReleasesUrl;
     }
 
     return '';

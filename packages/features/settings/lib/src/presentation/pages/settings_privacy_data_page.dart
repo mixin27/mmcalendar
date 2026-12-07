@@ -35,38 +35,40 @@ class _SettingsPrivacyDataPageState extends State<SettingsPrivacyDataPage> {
     return SettingsSubPage(
       title: l10n?.privacyAndData ?? 'Privacy & Data',
       builder: (context, settings) => [
-        AppGroup(
-          footer:
-              l10n?.privacyDataUsageDescription ??
-              'This data is used only for app improvement and is never '
-                  'shared with third parties.',
-          children: [
-            AppRow.toggle(
-              title: l10n?.analytics ?? 'Analytics',
-              subtitle:
-                  l10n?.helpImproveBySharingAnalytics ??
-                  'Help improve the app by sharing usage analytics',
-              icon: AppIcons.insights,
-              iconColor: SettingsIconColors.blue,
-              value: settings.enableAnalytics,
-              onChanged: (value) => context.read<SettingsBloc>().add(
-                UpdateAnalyticsConsent(value),
+        // Windows builds have no Firebase, so nothing is collected there.
+        if (Platforms.hasFirebase)
+          AppGroup(
+            footer:
+                l10n?.privacyDataUsageDescription ??
+                'This data is used only for app improvement and is never '
+                    'shared with third parties.',
+            children: [
+              AppRow.toggle(
+                title: l10n?.analytics ?? 'Analytics',
+                subtitle:
+                    l10n?.helpImproveBySharingAnalytics ??
+                    'Help improve the app by sharing usage analytics',
+                icon: AppIcons.insights,
+                iconColor: SettingsIconColors.blue,
+                value: settings.enableAnalytics,
+                onChanged: (value) => context.read<SettingsBloc>().add(
+                  UpdateAnalyticsConsent(value),
+                ),
               ),
-            ),
-            AppRow.toggle(
-              title: l10n?.crashReports ?? 'Crash Reports',
-              subtitle:
-                  l10n?.sendCrashReportsToHelpFixIssues ??
-                  'Send crash reports to help fix issues',
-              icon: AppIcons.bug,
-              iconColor: SettingsIconColors.red,
-              value: settings.enableCrashlytics,
-              onChanged: (value) => context.read<SettingsBloc>().add(
-                UpdateCrashlyticsConsent(value),
+              AppRow.toggle(
+                title: l10n?.crashReports ?? 'Crash Reports',
+                subtitle:
+                    l10n?.sendCrashReportsToHelpFixIssues ??
+                    'Send crash reports to help fix issues',
+                icon: AppIcons.bug,
+                iconColor: SettingsIconColors.red,
+                value: settings.enableCrashlytics,
+                onChanged: (value) => context.read<SettingsBloc>().add(
+                  UpdateCrashlyticsConsent(value),
+                ),
               ),
-            ),
-          ],
-        ),
+            ],
+          ),
         AppGroup(
           children: [
             AppRow(

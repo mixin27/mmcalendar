@@ -40,7 +40,7 @@ class AppConstants {
   static const String privacyPolicyMarkdown = '''
 # Privacy Policy
 
-**Last updated: 30 November 2026** · Applies to Myanmar Calendar 2.7 and later on Android, iOS, Apple Watch, Wear OS and the web.
+**Last updated: 7 December 2026** · Applies to Myanmar Calendar 2.7 and later on Android, iOS, Apple Watch, Wear OS and the web, and 2.9 and later on macOS and Windows.
 
 Myanmar Calendar ("the app", "we") is made by Kyaw Zayar Tun. This policy explains what the app keeps on your device, what it sends and to whom, and the choices you have. In short: your events, notes and merit diary stay on your device unless you share them yourself; analytics and crash reports are off until you turn them on; there are no ads and we never sell data.
 
@@ -141,6 +141,8 @@ The web app works the same way as the phone app, with your data kept in your bro
 **Android:** internet and network state (Firebase, holiday updates); notifications, exact alarms, vibration, wake lock and "run at startup" (reminders that survive a restart); foreground and background work (refreshing widgets); and, from the Firebase libraries, the advertising ID and install referrer, used only as described in section 3.
 
 **iOS:** notifications (reminders); camera and photo library (adding photos to Calendar Studio and saving exports), only when you use those features; background refresh (widgets); and an app group shared with the app's widgets and watch app.
+
+**macOS:** notifications (reminders), and files you choose when you save an export or a backup. **Windows:** the same, and the Windows app does not include Firebase at all, so it sends no analytics or crash reports and has no Studio AI.
 
 The app does not use your location, contacts, microphone or calendar accounts.
 

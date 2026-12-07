@@ -94,21 +94,23 @@ class _SettingsAppearancePageState extends State<SettingsAppearancePage> {
           ),
         ],
       ),
-      AppGroup(
-        children: [
-          AppRow(
-            leading: _AppIconPreview(
-              assetPath: _assetForIcon(settings.appIcon),
-              iconSize: 22,
-              borderRadius: 7,
+      // Alternate app icons exist only on phones.
+      if (Platforms.isMobile)
+        AppGroup(
+          children: [
+            AppRow(
+              leading: _AppIconPreview(
+                assetPath: _assetForIcon(settings.appIcon),
+                iconSize: 22,
+                borderRadius: 7,
+              ),
+              title: l10n?.settingsAppIcon ?? 'App Icon',
+              value: _getAppIconName(l10n, settings.appIcon),
+              chevron: true,
+              onTap: () => _showAppIconDialog(context, settings),
             ),
-            title: l10n?.settingsAppIcon ?? 'App Icon',
-            value: _getAppIconName(l10n, settings.appIcon),
-            chevron: true,
-            onTap: () => _showAppIconDialog(context, settings),
-          ),
-        ],
-      ),
+          ],
+        ),
     ];
   }
 

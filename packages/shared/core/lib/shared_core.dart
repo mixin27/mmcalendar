@@ -21,6 +21,7 @@ export 'src/utils/validators.dart';
 export 'src/utils/debouncer.dart';
 export 'src/utils/throttler.dart';
 export 'src/utils/myanmar_calendar_runtime.dart';
+export 'src/utils/platforms.dart';
 export 'src/models/app_version_info.dart';
 export 'src/utils/date_query_parser.dart';
 export 'src/utils/good_days.dart';

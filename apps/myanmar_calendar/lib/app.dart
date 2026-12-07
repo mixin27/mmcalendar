@@ -80,8 +80,9 @@ class _AppContentState extends State<_AppContent> {
   void initState() {
     super.initState();
     // Widget taps open the app at the right place (mmcalendar:// links).
-    // There are no home-screen widgets on the web, and no plugin to ask.
-    if (!kIsWeb) {
+    // Home-screen widgets exist only on phones; there's no plugin to ask
+    // on the web or on desktop.
+    if (Platforms.isMobile) {
       HomeWidget.initiallyLaunchedFromHomeWidget().then(_openWidgetLink);
       _widgetClicks = HomeWidget.widgetClicked.listen(_openWidgetLink);
     }
@@ -182,11 +183,13 @@ class _AppContentState extends State<_AppContent> {
           style: appStyle,
           colorScheme: schemes.dark,
         );
-        // "Follow app" widgets use these colours.
-        getIt<WidgetSync>().updateAppPalette(
-          lightTheme.extension<AppTokens>()!,
-          darkTheme.extension<AppTokens>()!,
-        );
+        // "Follow app" widgets use these colours (phones only).
+        if (Platforms.isMobile) {
+          getIt<WidgetSync>().updateAppPalette(
+            lightTheme.extension<AppTokens>()!,
+            darkTheme.extension<AppTokens>()!,
+          );
+        }
 
         final locale = settingsState is SettingsLoaded
             ? Locale(settingsState.settings.appLanguage)
