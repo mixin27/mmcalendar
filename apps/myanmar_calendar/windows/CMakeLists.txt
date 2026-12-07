@@ -57,6 +57,15 @@ add_subdirectory("runner")
 # them to the application.
 include(flutter/generated_plugins.cmake)
 
+# The Firebase plugins come in through firebase_ai and don't build with
+# /WX on current MSVC (C4238 in firebase_auth). The app doesn't start
+# Firebase on Windows, so keep their warnings as warnings.
+foreach(plugin firebase_core firebase_app_check firebase_auth firebase_remote_config)
+  if(TARGET ${plugin}_plugin)
+    target_compile_options(${plugin}_plugin PRIVATE /WX-)
+  endif()
+endforeach(plugin)
+
 
 # === Installation ===
 # Support files are copied into place next to the executable, so that it can

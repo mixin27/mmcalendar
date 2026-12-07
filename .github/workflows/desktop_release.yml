@@ -16,8 +16,8 @@ name: Desktop apps
 # warns on first launch.
 #
 # Secrets:
-#   FIREBASE_OPTIONS_BASE64            lib/firebase_options.dart (required)
-#   MACOS_GOOGLE_SERVICE_INFO_BASE64   macos/Runner/GoogleService-Info.plist (required for macOS)
+#   FIREBASE_OPTIONS_BASE64            lib/firebase_options.dart (required). The
+#                                      macOS GoogleService-Info.plist is made from it.
 #   MACOS_CERTIFICATE_P12_BASE64       Developer ID Application certificate (.p12), optional
 #   MACOS_CERTIFICATE_PASSWORD         its password, optional
 #   APPLE_ID                           Apple ID used for notarization, optional
@@ -32,6 +32,7 @@ on:
       - 'apps/myanmar_calendar/macos/**'
       - 'apps/myanmar_calendar/windows/**'
       - '.github/workflows/desktop_release.yml'
+      - 'scripts/macos/**'
   workflow_dispatch:
 
 concurrency:
@@ -64,14 +65,17 @@ jobs:
       - name: Firebase config from secrets
         env:
           OPTIONS: ${{ secrets.FIREBASE_OPTIONS_BASE64 }}
-          PLIST: ${{ secrets.MACOS_GOOGLE_SERVICE_INFO_BASE64 }}
         run: |
-          if [ -z "$OPTIONS" ] || [ -z "$PLIST" ]; then
-            echo "::error::FIREBASE_OPTIONS_BASE64 and MACOS_GOOGLE_SERVICE_INFO_BASE64 must be set."
+          if [ -z "$OPTIONS" ]; then
+            echo "::error::FIREBASE_OPTIONS_BASE64 must be set."
             exit 1
           fi
           echo "$OPTIONS" | base64 -d > apps/myanmar_calendar/lib/firebase_options.dart
-          echo "$PLIST" | base64 -d > apps/myanmar_calendar/macos/Runner/GoogleService-Info.plist
+          # The Xcode project bundles the (gitignored) plist; its values are
+          # the macos block of the options file.
+          python3 -I scripts/macos/google_service_info.py \
+            apps/myanmar_calendar/lib/firebase_options.dart \
+            apps/myanmar_calendar/macos/Runner/GoogleService-Info.plist
 
       - name: Code generation
         run: |
