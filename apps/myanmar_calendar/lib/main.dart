@@ -135,7 +135,8 @@ Future<void> _runPostLaunchInitialization() async {
     debugPrint('⚠️ Failed to initialize timezone database: $error');
   }
 
-  if (!kIsWeb) {
+  // Background work (widget refresh, auto backup) runs on phones only.
+  if (Platforms.isMobile) {
     try {
       debugPrint('🔧 Initializing WorkManager...');
       await Workmanager().initialize(appCallbackDispatcher);
@@ -147,7 +148,7 @@ Future<void> _runPostLaunchInitialization() async {
     }
   }
 
-  if (!kIsWeb && (Platform.isAndroid || Platform.isIOS)) {
+  if (Platforms.isMobile) {
     if (Platform.isAndroid) {
       await _syncBackgroundLogs();
     }
@@ -156,6 +157,9 @@ Future<void> _runPostLaunchInitialization() async {
 }
 
 Future<bool> _initializeFirebaseWithConsent() async {
+  // There is no Firebase app for Windows or Linux: no analytics, crash
+  // reports or Studio AI there.
+  if (!Platforms.hasFirebase) return false;
   try {
     debugPrint('🔧 Initializing Firebase...');
 

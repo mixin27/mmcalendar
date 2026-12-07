@@ -117,7 +117,8 @@ Store screenshots (captioned, at App Store and Google Play sizes) are in [`store
 
 - Flutter 3.x with Dart 3.11+
 - Android Studio or VS Code with the Flutter tools
-- Xcode for iOS builds (macOS)
+- Xcode for iOS and macOS builds
+- Visual Studio 2022 with "Desktop development with C++" for Windows builds
 
 ### Run locally
 
@@ -152,7 +153,28 @@ flutter build ipa --release
 
 # Web
 flutter build web --release
+
+# macOS (on a Mac) and Windows (on Windows)
+flutter build macos --release
+flutter build windows --release
 ```
+
+### Desktop apps
+
+Each release on GitHub has a macOS `.dmg` and a Windows `.zip`, built by
+[`.github/workflows/desktop_release.yml`](.github/workflows/desktop_release.yml).
+The desktop apps have no home-screen widgets, automatic backups or app icon
+choices; manual backup and restore work. The Windows app has no Firebase, so it
+has no analytics, crash reports or Studio AI.
+
+- **macOS 12 or later:** open the `.dmg` and drag Myanmar Calendar to
+  Applications. Until the build is signed with a Developer ID, macOS says it
+  can't check the app: Control-click the app, choose **Open**, then **Open**
+  again (on macOS 15 and later: try to open it once, then go to System
+  Settings › Privacy & Security and click **Open Anyway**).
+- **Windows 10 or later (64-bit):** unzip the folder anywhere and run
+  `mmcalendar.exe`. The build is not signed, so SmartScreen may say "Windows
+  protected your PC": click **More info**, then **Run anyway**.
 
 ### Store screenshots
 

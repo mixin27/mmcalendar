@@ -37,10 +37,19 @@ class NotificationServiceImpl implements NotificationService {
       requestSoundPermission: false,
     );
 
+    // Windows needs a name, an app user model id and a fixed GUID for the
+    // toast activator.
+    const windowsSettings = WindowsInitializationSettings(
+      appName: 'Myanmar Calendar',
+      appUserModelId: 'dev.mixin27.mmcalendar',
+      guid: '8f0c2a4e-6b1d-4c3a-9e57-2d4b8a1f6c90',
+    );
+
     const initSettings = InitializationSettings(
       android: androidSettings,
       iOS: darwinSettings,
       macOS: darwinSettings,
+      windows: windowsSettings,
     );
 
     await _notificationsPlugin.initialize(
@@ -72,6 +81,20 @@ class NotificationServiceImpl implements NotificationService {
 
     if (iosPlugin != null) {
       final granted = await iosPlugin.requestPermissions(
+        alert: true,
+        badge: true,
+        sound: true,
+      );
+      return granted ?? false;
+    }
+
+    final macPlugin = _notificationsPlugin
+        .resolvePlatformSpecificImplementation<
+          MacOSFlutterLocalNotificationsPlugin
+        >();
+
+    if (macPlugin != null) {
+      final granted = await macPlugin.requestPermissions(
         alert: true,
         badge: true,
         sound: true,

@@ -1,5 +1,3 @@
-import 'dart:io';
-
 import 'package:shared_core/shared_core.dart';
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
@@ -52,7 +50,7 @@ class _SettingsPageState extends State<SettingsPage> {
         final offset = useDeviceTimezone
             ? getDeviceTimezoneOffsetHours()
             : kMyanmarTimezoneOffset;
-        final showWidgets = !kIsWeb && (Platform.isAndroid || Platform.isIOS);
+        final showWidgets = Platforms.isMobile;
 
         return AppPage(
           title: l10n?.settings ?? 'Settings',

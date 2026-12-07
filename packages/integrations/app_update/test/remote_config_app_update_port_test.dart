@@ -40,13 +40,48 @@ void main() {
     buildSignature: '',
   );
 
-  RemoteConfigAppUpdatePort buildPort(Map<String, Object> values) {
+  // A system with no store and no fallback link, unless a test picks one.
+  RemoteConfigAppUpdatePort buildPort(
+    Map<String, Object> values, {
+    String operatingSystem = 'fuchsia',
+  }) {
     return RemoteConfigAppUpdatePort(
       remoteConfigPort: _FakeRemoteConfigPort(values),
       playStoreId: 'dev.mixin27.mmcalendar',
       packageInfo: packageInfo,
+      operatingSystem: operatingSystem,
     );
   }
+
+  group('desktop', () {
+    const update = {
+      'app_update_enabled': true,
+      'app_update_latest_build_number': 300,
+      'app_update_latest_version': '3.0.0',
+      'app_update_min_supported_build_number': 150,
+    };
+
+    for (final os in ['macos', 'windows']) {
+      test('$os falls back to the GitHub releases page', () async {
+        final info = await buildPort(
+          update,
+          operatingSystem: os,
+        ).checkForUpdate();
+
+        expect(info.hasUpdate, isTrue);
+        expect(info.updateUrl, RemoteConfigAppUpdatePort.desktopReleasesUrl);
+      });
+    }
+
+    test('uses the configured desktop link when there is one', () async {
+      final info = await buildPort({
+        ...update,
+        'app_update_desktop_url': 'https://example.com/desktop',
+      }, operatingSystem: 'macos').checkForUpdate();
+
+      expect(info.updateUrl, 'https://example.com/desktop');
+    });
+  });
 
   test('returns unavailable when update checks are disabled', () async {
     final port = buildPort({'app_update_enabled': false});

@@ -2,11 +2,21 @@ import Cocoa
 import FlutterMacOS
 
 class MainFlutterWindow: NSWindow {
+  /// The phone layout needs about this much; below it the calendar grid
+  /// gets cramped.
+  static let minimumSize = NSSize(width: 400, height: 700)
+  static let defaultSize = NSSize(width: 1200, height: 800)
+
   override func awakeFromNib() {
     let flutterViewController = FlutterViewController()
-    let windowFrame = self.frame
     self.contentViewController = flutterViewController
-    self.setFrame(windowFrame, display: true)
+    self.title = "Myanmar Calendar"
+    self.contentMinSize = Self.minimumSize
+    // First launch opens at the default size, centred; after that macOS
+    // restores the size and place the person left it at.
+    self.setContentSize(Self.defaultSize)
+    self.center()
+    self.setFrameAutosaveName("MainWindow")
 
     RegisterGeneratedPlugins(registry: flutterViewController)
 

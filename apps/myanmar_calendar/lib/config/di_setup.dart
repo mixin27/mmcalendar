@@ -66,7 +66,7 @@ Future<void> initializeDependencies({bool firebaseInitialized = true}) async {
 
   // App icon switch support (Android/iOS method-channel implementation).
   getIt.registerSingleton<AppIconPort>(
-    kIsWeb ? NoopAppIconPort() : MethodChannelAppIconPort(),
+    Platforms.isMobile ? MethodChannelAppIconPort() : NoopAppIconPort(),
   );
 
   // Initialize Telegram Service (always registered, uses stub on non-web)
