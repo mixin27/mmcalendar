@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; fileRef = 1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */; };
+		23227BBC72E63241FA435683 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = F5842C0D3905002EDA6F3E96 /* GoogleService-Info.plist */; };
 		2BA78F1E7D870CAB905F2CAB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 997A69ACD82E919DDAFF4A19 /* Foundation.framework */; };
 		331C808B294A63AB00263BE5 /* RunnerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331C807B294A618700263BE5 /* RunnerTests.swift */; };
 		3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */; };
@@ -141,6 +142,7 @@
 		97C147021CF9000F007C117D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		997A69ACD82E919DDAFF4A19 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS11.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		BCD582FF75B1C502BEB32F4E /* MyanmarCalendarWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyanmarCalendarWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5842C0D3905002EDA6F3E96 /* GoogleService-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = "GoogleService-Info.plist"; path = "Runner/GoogleService-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -324,6 +326,7 @@
 				264A812CD7D6A728270C3C07 /* MyanmarCalendarWatch */,
 				B057DCAF61B9A715CE564505 /* MyanmarCalendarWatchWidgets */,
 				D3FF946D91B08A31B0ADF3D4 /* MyanmarCalendarWatchTests */,
+				F5842C0D3905002EDA6F3E96 /* GoogleService-Info.plist */,
 			);
 			sourceTree = "<group>";
 		};
@@ -589,6 +592,7 @@
 				97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */,
 				97C146FC1CF9000F007C117D /* Main.storyboard in Resources */,
 				8D2C11A02F9A00010012E9DA /* InfoPlist.strings in Resources */,
+				23227BBC72E63241FA435683 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

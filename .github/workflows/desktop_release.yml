@@ -82,9 +82,14 @@ jobs:
           flutter pub get
           ./scripts/codegen_all.sh
 
+      # The project keeps the team for local Xcode builds. CI has no
+      # development certificate, so build ad-hoc here; the Developer ID step
+      # below signs the app when its secrets are set.
       - name: Build
         working-directory: apps/myanmar_calendar
-        run: flutter build macos --release
+        run: |
+          sed -i '' 's/DEVELOPMENT_TEAM = [A-Z0-9]*;/DEVELOPMENT_TEAM = "";/' macos/Runner.xcodeproj/project.pbxproj
+          flutter build macos --release
 
       - name: Import the Developer ID certificate
         id: signing
