@@ -151,16 +151,18 @@ class _WatchHomeState extends State<WatchHome> {
               );
             },
           ),
-          Positioned(
-            right: 7,
-            top: 0,
-            bottom: 0,
-            child: Center(
-              child: ExcludeSemantics(
-                child: _PageDots(count: count, current: _page),
+          // Coming up has its own scroll bar on the right edge.
+          if (_page < WatchHome.dayPages)
+            Positioned(
+              right: 7,
+              top: 0,
+              bottom: 0,
+              child: Center(
+                child: ExcludeSemantics(
+                  child: _PageDots(count: count, current: _page),
+                ),
               ),
             ),
-          ),
         ],
       ),
     );
