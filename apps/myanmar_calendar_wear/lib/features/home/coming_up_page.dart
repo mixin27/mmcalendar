@@ -3,6 +3,7 @@ import '../../app/watch_icons.dart';
 import 'package:myanmar_calendar_wear/app/watch_colors.dart';
 import 'package:myanmar_calendar_wear/features/home/watch_strings.dart';
 import 'package:shared_localizations/shared_localizations.dart';
+import 'package:myanmar_calendar_wear/shared/watch_scroll_indicator.dart';
 
 /// One entry of the payload's `upcoming`: a holiday, Sabbath, full or new
 /// moon, with its day; or a birthday from the payload's days.
@@ -58,64 +59,66 @@ class ComingUpPage extends StatelessWidget {
         }
         return false;
       },
-      child: ListView(
-        key: const ValueKey('watch-coming-up'),
-        physics: const ClampingScrollPhysics(),
-        padding: const EdgeInsets.fromLTRB(24, 30, 24, 44),
-        children: [
-          Text(
-            strings.comingUp,
-            textAlign: TextAlign.center,
-            style: const TextStyle(
-              fontSize: 13,
-              fontWeight: FontWeight.w600,
-              color: WatchColors.accent,
+      child: WatchScrollIndicator(
+        child: ListView(
+          key: const ValueKey('watch-coming-up'),
+          physics: const ClampingScrollPhysics(),
+          padding: const EdgeInsets.fromLTRB(24, 30, 24, 44),
+          children: [
+            Text(
+              strings.comingUp,
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w600,
+                color: WatchColors.accent,
+              ),
             ),
-          ),
-          const SizedBox(height: 8),
-          if (list == null)
-            const Padding(
-              padding: EdgeInsets.all(16),
-              child: Center(
-                child: SizedBox.square(
-                  dimension: 18,
-                  child: CircularProgressIndicator(
-                    strokeWidth: 2,
-                    color: WatchColors.secondary,
+            const SizedBox(height: 8),
+            if (list == null)
+              const Padding(
+                padding: EdgeInsets.all(16),
+                child: Center(
+                  child: SizedBox.square(
+                    dimension: 18,
+                    child: CircularProgressIndicator(
+                      strokeWidth: 2,
+                      color: WatchColors.secondary,
+                    ),
                   ),
                 ),
-              ),
-            )
-          else
-            for (final item in list.take(10))
-              Padding(
-                padding: const EdgeInsets.only(bottom: 6),
-                child: _UpcomingTile(
-                  item: item,
-                  countdown: strings.countdown(
-                    item.date.difference(today).inDays,
+              )
+            else
+              for (final item in list.take(10))
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 6),
+                  child: _UpcomingTile(
+                    item: item,
+                    countdown: strings.countdown(
+                      item.date.difference(today).inDays,
+                    ),
                   ),
                 ),
-              ),
-          const SizedBox(height: 6),
-          _SettingButton(
-            key: const ValueKey('watch-language'),
-            icon: WatchIcons.globe,
-            label: l10n.language,
-            value: languageName,
-            onTap: onLanguage,
-          ),
-          if (onCity case final onCity?) ...[
             const SizedBox(height: 6),
             _SettingButton(
-              key: const ValueKey('watch-city'),
-              icon: WatchIcons.location,
-              label: l10n.location,
-              value: cityName ?? l10n.location,
-              onTap: onCity,
+              key: const ValueKey('watch-language'),
+              icon: WatchIcons.globe,
+              label: l10n.language,
+              value: languageName,
+              onTap: onLanguage,
             ),
+            if (onCity case final onCity?) ...[
+              const SizedBox(height: 6),
+              _SettingButton(
+                key: const ValueKey('watch-city'),
+                icon: WatchIcons.location,
+                label: l10n.location,
+                value: cityName ?? l10n.location,
+                onTap: onCity,
+              ),
+            ],
           ],
-        ],
+        ),
       ),
     );
   }

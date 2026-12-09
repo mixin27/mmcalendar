@@ -6,6 +6,7 @@
 - Apple Watch and Wear OS: the day of Lent, sunrise and sunset, and birthdays in the day pages and Coming up, plus new Lent and sunrise complications on Apple Watch. Wear OS gets birthdays and your city from the phone app, and you can pick a city on the watch.
 - Desktop apps for macOS (12 or later) and Windows (10 or later), from the GitHub releases page. Widgets, automatic backups and app icons are phone-only; the Windows app has no analytics, crash reports or Studio AI.
 - Fixed the Apple Watch app sometimes hanging at launch.
+- Wear OS: every list (day details, Coming up, Language, City) shows a scroll bar along the edge of the screen (Wear 1000291).
 
 ## [2.8.0+280] - 2026-11-30
 
