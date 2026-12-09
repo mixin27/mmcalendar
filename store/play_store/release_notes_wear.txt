@@ -3,10 +3,12 @@
 • Birthdays and your city come from the phone app
 • Pick a city on the watch for sunrise times
 • Lists show a scroll bar
+• New, clearer icons
 </en-US>
 <my-MM>
 • နေ့စာမျက်နှာနှင့် Coming up တွင် ဝါတွင်းရက်၊ နေထွက်ချိန်နှင့် မွေးနေ့များ
 • မွေးနေ့များနှင့် မြို့ကို ဖုန်းအက်ပ်မှ ရယူပါသည်
 • နေထွက်ချိန်အတွက် နာရီတွင် မြို့ ရွေးနိုင်
 • စာရင်းများတွင် scroll bar ပြပါသည်
+• ပိုရှင်းလင်းသော အိုင်ကွန်အသစ်များ
 </my-MM>
