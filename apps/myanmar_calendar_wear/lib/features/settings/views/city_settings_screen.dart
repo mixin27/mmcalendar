@@ -4,6 +4,7 @@ import 'package:myanmar_calendar_wear/app/watch_icons.dart';
 import 'package:myanmar_calendar_wear/shared/watch_shape.dart';
 import 'package:shared_core/shared_core.dart';
 import 'package:shared_localizations/shared_localizations.dart';
+import 'package:myanmar_calendar_wear/shared/watch_scroll_indicator.dart';
 
 /// Picks the city for sunrise and sunset: the phone's (the default) or one
 /// of the cities the phone app offers.
@@ -37,38 +38,40 @@ class CitySettingsScreen extends StatelessWidget {
         builder: (context, shape, child) {
           final isRound = shape == WearShape.round;
           final edge = isRound ? 28.0 : 12.0;
-          return ListView(
-            key: const ValueKey('watch-cities'),
-            padding: EdgeInsets.fromLTRB(edge, isRound ? 28 : 12, edge, 32),
-            children: [
-              Padding(
-                padding: const EdgeInsets.only(bottom: 8),
-                child: Text(
-                  l10n.location,
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(
-                    fontSize: 13,
-                    color: WatchColors.accent,
-                    fontWeight: FontWeight.w600,
+          return WatchScrollIndicator(
+            child: ListView(
+              key: const ValueKey('watch-cities'),
+              padding: EdgeInsets.fromLTRB(edge, isRound ? 28 : 12, edge, 32),
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 8),
+                  child: Text(
+                    l10n.location,
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(
+                      fontSize: 13,
+                      color: WatchColors.accent,
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
                 ),
-              ),
-              _CityTile(
-                key: const ValueKey('watch-city-phone'),
-                name: phoneCity == null
-                    ? l10n.watchCityFromPhone
-                    : l10n.watchCityFromPhoneNamed(phoneCity!.name(code)),
-                selected: current == null,
-                onTap: () => pick(null),
-              ),
-              for (final city in SkyCities.all)
                 _CityTile(
-                  key: ValueKey('watch-city-${city.id}'),
-                  name: city.name(code),
-                  selected: city == current,
-                  onTap: () => pick(city),
+                  key: const ValueKey('watch-city-phone'),
+                  name: phoneCity == null
+                      ? l10n.watchCityFromPhone
+                      : l10n.watchCityFromPhoneNamed(phoneCity!.name(code)),
+                  selected: current == null,
+                  onTap: () => pick(null),
                 ),
-            ],
+                for (final city in SkyCities.all)
+                  _CityTile(
+                    key: ValueKey('watch-city-${city.id}'),
+                    name: city.name(code),
+                    selected: city == current,
+                    onTap: () => pick(city),
+                  ),
+              ],
+            ),
           );
         },
       ),

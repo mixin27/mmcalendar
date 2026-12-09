@@ -77,6 +77,31 @@ void main() {
     expect(find.text('Nagahle'), findsOneWidget);
   });
 
+  testWidgets('every list shows a scroll bar (Wear app quality)', (
+    tester,
+  ) async {
+    const indicator = ValueKey('watch-scroll-indicator');
+    await pump(tester);
+    await tester.tap(find.byKey(const ValueKey('watch-day-0')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(indicator), findsOneWidget);
+    Navigator.of(
+      tester.element(find.byKey(const ValueKey('watch-day-detail'))),
+    ).pop();
+    await tester.pumpAndSettle();
+
+    await toComingUp(tester);
+    expect(find.byKey(indicator), findsOneWidget);
+    await tester.dragUntilVisible(
+      find.byKey(const ValueKey('watch-language')),
+      find.byKey(const ValueKey('watch-coming-up')),
+      const Offset(0, -100),
+    );
+    await tester.tap(find.byKey(const ValueKey('watch-language')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(indicator), findsOneWidget);
+  });
+
   testWidgets('Coming up lists the next days, with countdowns', (tester) async {
     await pump(tester);
     await toComingUp(tester);

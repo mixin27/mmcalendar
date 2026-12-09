@@ -5,6 +5,7 @@ import 'package:myanmar_calendar_wear/app/watch_colors.dart';
 import 'package:myanmar_calendar_wear/settings/watch_settings.dart';
 import 'package:shared_localizations/shared_localizations.dart';
 import 'package:myanmar_calendar_wear/shared/watch_shape.dart';
+import 'package:myanmar_calendar_wear/shared/watch_scroll_indicator.dart';
 
 /// Picks the calendar language. Interface words follow it: Myanmar for
 /// Myanmar, English otherwise.
@@ -37,34 +38,36 @@ class LanguageSettingsScreen extends StatelessWidget {
         builder: (context, shape, child) {
           final isRound = shape == WearShape.round;
           final edge = isRound ? 28.0 : 12.0;
-          return ListView(
-            padding: EdgeInsets.fromLTRB(edge, isRound ? 28 : 12, edge, 32),
-            children: [
-              Padding(
-                padding: const EdgeInsets.only(bottom: 8),
-                child: Text(
-                  l10n.language,
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(
-                    fontSize: 13,
-                    color: WatchColors.accent,
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
-              ),
-              for (final language in WatchSettings.languages)
+          return WatchScrollIndicator(
+            child: ListView(
+              padding: EdgeInsets.fromLTRB(edge, isRound ? 28 : 12, edge, 32),
+              children: [
                 Padding(
                   padding: const EdgeInsets.only(bottom: 8),
-                  child: _LanguageTile(
-                    name: nameOf(language),
-                    selected: language == currentLanguage,
-                    onTap: () {
-                      onLanguageChanged(language);
-                      Navigator.pop(context);
-                    },
+                  child: Text(
+                    l10n.language,
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(
+                      fontSize: 13,
+                      color: WatchColors.accent,
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
                 ),
-            ],
+                for (final language in WatchSettings.languages)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 8),
+                    child: _LanguageTile(
+                      name: nameOf(language),
+                      selected: language == currentLanguage,
+                      onTap: () {
+                        onLanguageChanged(language);
+                        Navigator.pop(context);
+                      },
+                    ),
+                  ),
+              ],
+            ),
           );
         },
       ),
